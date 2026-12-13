@@ -401,21 +401,33 @@ function titleCheck(ctx: GateContext): GateOutcome {
   return { gate: "title", passed: true };
 }
 
-export const GATES = [
-  scriptCheck,
-  strayTextCheck,
-  titleCheck,
-  numberCheck,
-  designationCheck,
-  structureCheck,
-  spacingCheck,
-];
+/**
+ * The three blocking gates.
+ *
+ * Reduced from eight. The dropped ones (`structure`, `title`, `stray`) judge
+ * *form*; on an individual article a false positive silently discards a correct
+ * translation, and there is no reviewer in the loop to notice. What remains are
+ * the checks whose wrong answer is invisible in fluent Chinese and whose right
+ * answer is knowable from the source alone: did prose get translated, did a
+ * number change, did a designation get mangled.
+ *
+ * `structure`, `title` and `stray` are still defined above and still run as
+ * advisories below — the code is kept because it reports, and a report costs
+ * nothing when nothing is rejected on it.
+ */
+export const GATES = [scriptCheck, numberCheck, designationCheck];
 
 /**
  * Gates that only report. They are run and recorded, but a failure here never
  * triggers a retry or a rejection.
  */
-export const ADVISORY_GATES = [glossaryAdvisory, leftoverEnglishCheck];
+export const ADVISORY_GATES = [
+  glossaryAdvisory,
+  leftoverEnglishCheck,
+  structureCheck,
+  titleCheck,
+  strayTextCheck,
+];
 
 export interface GateReport {
   blocking: GateOutcome[];

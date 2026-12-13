@@ -19,7 +19,9 @@
     "glossary": "node glossary/extract.ts && node glossary/sample.ts && node glossary/discover.ts && node glossary/merge.ts",
     "glossary:final": "node glossary/finalize.ts",
     "glossary:md": "node tools/glossary_md.ts",
-    "translate": "node --env-file=glossary/.env translate/run.ts"
+    "translate": "node --env-file=glossary/.env translate/run.ts",
+    "backfill": "node tools/backfill.ts",
+    "merge-backfill": "node tools/merge_backfill.ts"
   },
   "dependencies": {
     "linkedom": "^0.18.15",

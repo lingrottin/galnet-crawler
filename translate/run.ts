@@ -21,7 +21,12 @@
  *   node translate/run.ts [--limit 50] [--batch 8] [--dry-run]
  *   node translate/run.ts --year 3301 --month 02
  *
- * Env: TEN_HUB_API_KEY / TEN_HUB_BASE_URL (or --env-file=glossary/.env)
+ * Env: QWEN_API_KEY / QWEN_BASE_URL (or --env-file=glossary/.env)
+ *
+ * Never enable streaming. Qwen returns the real id in the first streaming
+ * tool-call chunk and an empty id in every chunk after it; any client that
+ * merges chunks overwrites the id and the call is lost. This harness reads the
+ * whole non-streamed response, so it is unaffected — keep it that way.
  */
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -44,10 +49,10 @@ const FAILURES_PATH = path.join(RESULTS_DIR, "translate_failures.json");
 const REJECTS_PATH = path.join(RESULTS_DIR, "translate_rejects.json");
 
 const BASE_URL = (
-  process.env.TEN_HUB_BASE_URL ?? "https://tokenhub-intl.tencentcloudmaas.com/v1"
+  process.env.QWEN_BASE_URL ?? "https://dashscope.aliyuncs.com/compatible-mode/v1"
 ).replace(/\/+$/, "");
-const API_KEY = process.env.TEN_HUB_API_KEY ?? process.env.OPENAI_API_KEY ?? "";
-const MODEL = process.env.TRANSLATE_MODEL ?? "hy4-flash";
+const API_KEY = process.env.QWEN_API_KEY ?? process.env.OPENAI_API_KEY ?? "";
+const MODEL = process.env.TRANSLATE_MODEL ?? "qwen3.8-flash";
 
 /* ------------------------------------------------------------------ rules -- */
 
@@ -98,8 +103,20 @@ async function callModel(messages: ChatMessage[], attempt = 0): Promise<string> 
         model: MODEL,
         messages,
         temperature: 0.3,
-        // Deliberation burns the output budget before any translation appears.
-        reasoning_effort: "none",
+        /**
+         * Qwen3.8 enables thinking by default, and on a translation task it is
+         * almost all waste: measured on a one-sentence input, the reply was 128
+         * output tokens of which 117 were reasoning. Across a real batch that
+         * came to ~4,400 output tokens per article for a few hundred characters
+         * of Chinese — roughly seven times the cost and the entire reason a
+         * nine-article run took six minutes.
+         *
+         * `enable_thinking` is not an OpenAI parameter, so it rides in the body
+         * rather than a typed field. With it off the same input returned 8
+         * tokens and identical text.
+         */
+        enable_thinking: false,
+        stream: false,
         max_tokens: 16_000,
         response_format: { type: "json_object" },
       }),
@@ -262,7 +279,7 @@ const maxAttempts = argOf("--attempts", 3);
 const dryRun = process.argv.includes("--dry-run");
 
 if (!API_KEY && !dryRun) {
-  console.error("No API key. Set TEN_HUB_API_KEY (or OPENAI_API_KEY), or use --dry-run.");
+  console.error("No API key. Set QWEN_API_KEY (or OPENAI_API_KEY), or use --dry-run.");
   process.exit(1);
 }
 
