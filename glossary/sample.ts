@@ -127,7 +127,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   for (const g of groups) {
     const first = g.articles[0]?.published;
     const last = g.articles.at(-1)?.published;
-    console.log(`  ${g.year}: ${String(g.articles.length).padStart(2)} articles, ${first} .. ${last}`);
+    console.log(
+      `  ${g.year}: ${String(g.articles.length).padStart(2)} articles, ${first} .. ${last}`,
+    );
   }
   console.log(`Wrote ${SAMPLE_PATH}`);
 }

@@ -44,7 +44,11 @@ try {
   const hashes = [];
   for (const url of urls) hashes.push(await store.ensure(url, limiter, 2));
 
-  check("identical bytes share one hash", new Set(hashes).size === 1, `${new Set(hashes).size} hash(es)`);
+  check(
+    "identical bytes share one hash",
+    new Set(hashes).size === 1,
+    `${new Set(hashes).size} hash(es)`,
+  );
 
   // Re-requesting a known URL must not hit the network again.
   const before = store.stats;
@@ -74,7 +78,10 @@ try {
   </body></html>`);
   const content = renderBody(document.querySelector("body") as unknown as Element);
 
-  check("paragraphs become blank-line separated", content.includes("Intro paragraph.\n\nSecond paragraph"));
+  check(
+    "paragraphs become blank-line separated",
+    content.includes("Intro paragraph.\n\nSecond paragraph"),
+  );
   check("entities are decoded", content.includes("& an entity"));
   check("heading survives", content.includes("## Sub heading"));
   check("list items survive", /^-\s+one$/m.test(content) && /^-\s+two$/m.test(content), content);
@@ -84,10 +91,16 @@ try {
   // Hard breaks are the reason Markdown alone suffices: <br> must survive.
   const br = parseHTML(`<html><body><p>line one<br>line two</p></body></html>`);
   const brContent = renderBody(br.document.querySelector("body") as unknown as Element);
-  check("hard break preserved as two-space newline", brContent === "line one  \nline two", JSON.stringify(brContent));
+  check(
+    "hard break preserved as two-space newline",
+    brContent === "line one  \nline two",
+    JSON.stringify(brContent),
+  );
 
   // Bodies are prose only by design: no image markup may ever appear.
-  const withImage = parseHTML(`<html><body><p>Text</p><img src="${base}/x.webp" alt="stray"></body></html>`);
+  const withImage = parseHTML(
+    `<html><body><p>Text</p><img src="${base}/x.webp" alt="stray"></body></html>`,
+  );
   const stray = renderBody(withImage.document.querySelector("body") as unknown as Element);
   check("stray <img> leaves no Markdown image", !stray.includes("!["));
   check("renderer emits no remote URLs", !stray.includes("http"));

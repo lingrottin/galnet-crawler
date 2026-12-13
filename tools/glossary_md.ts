@@ -13,7 +13,18 @@ for (const t of data.terms) {
   byCat.get(t.category)!.push(t);
 }
 
-const order = ["faction", "organisation", "species", "person", "place", "ship", "technology", "title", "jargon", "other"];
+const order = [
+  "faction",
+  "organisation",
+  "species",
+  "person",
+  "place",
+  "ship",
+  "technology",
+  "title",
+  "jargon",
+  "other",
+];
 
 const lines: string[] = [
   "# GalNet 最终术语表",
@@ -36,5 +47,7 @@ for (const cat of order) {
   lines.push("");
 }
 
-await (await import("node:fs/promises")).writeFile("results/glossary/terms-final.md", lines.join("\n"), "utf8");
+await (
+  await import("node:fs/promises")
+).writeFile("results/glossary/terms-final.md", lines.join("\n"), "utf8");
 console.log(`Wrote results/glossary/terms-final.md (${data.terms.length} terms)`);

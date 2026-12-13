@@ -183,9 +183,7 @@ if (opts.year !== null) articles = articles.filter((a) => publishedDate(a.date).
 if (opts.retryFailed) articles = articles.filter((a) => failedUrls.has(a.article_url));
 articles = [...articles].sort((a, b) => a.date - b.date || a.title.localeCompare(b.title));
 
-const pending = opts.retryFailed
-  ? articles
-  : articles.filter((a) => !doneUrls.has(a.article_url));
+const pending = opts.retryFailed ? articles : articles.filter((a) => !doneUrls.has(a.article_url));
 const selected = pending.slice(0, opts.limit);
 
 console.log(`Articles in index: ${all.length}`);

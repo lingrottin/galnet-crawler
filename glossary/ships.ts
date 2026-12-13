@@ -88,15 +88,21 @@ export const SHIP_SUPERSEDES: Record<string, string> = {
   Sidewinder: "Sidewinder Mk I — mark prefix added",
   Kestrel: "Kestrel Mk II — mark prefix added",
   "Panther Clipper": "Panther Clipper Mk II — mark prefix added",
-  "Diamondback Explorer": 'the old 响尾蛇探索者 was wrong; the ship is 菱斑探索者级',
+  "Diamondback Explorer": "the old 响尾蛇探索者 was wrong; the ship is 菱斑探索者级",
   "Type-11 Prospector": "11 式探矿舰 replaces 11 型勘探者 (式 for Type-N hulls, 舰 ending)",
   Corsair: "海盗船级 replaces 海盗级 (the old rendering read as the Arch-Corsair rank)",
 };
 
 /** Build FinalTerm rows for the ship list, preserving corpus statistics if known. */
-export function shipTerms(knownByTerm: Map<string, { articles: number; yearSpread: number; firstYear: number; lastYear: number }>): FinalTerm[] {
+export function shipTerms(
+  knownByTerm: Map<
+    string,
+    { articles: number; yearSpread: number; firstYear: number; lastYear: number }
+  >,
+): FinalTerm[] {
   return SHIPS.map((s) => {
-    const info = knownByTerm.get(s.en) ?? (s.aliases ?? []).map((a) => knownByTerm.get(a)).find(Boolean);
+    const info =
+      knownByTerm.get(s.en) ?? (s.aliases ?? []).map((a) => knownByTerm.get(a)).find(Boolean);
     return {
       term: s.en,
       zh: s.zh,

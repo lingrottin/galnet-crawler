@@ -49,9 +49,7 @@
       "yearSpread": 12,
       "firstYear": 3301,
       "lastYear": 3312,
-      "aliases": [
-        "Thargoids"
-      ]
+      "aliases": ["Thargoids"]
     },
     {
       "term": "Alliance",
@@ -281,9 +279,7 @@
       "yearSpread": 11,
       "firstYear": 3301,
       "lastYear": 3312,
-      "aliases": [
-        "Guardians"
-      ]
+      "aliases": ["Guardians"]
     },
     {
       "term": "NMLA",
@@ -403,9 +399,7 @@
       "yearSpread": 4,
       "firstYear": 3306,
       "lastYear": 3309,
-      "aliases": [
-        "Marlinists"
-      ]
+      "aliases": ["Marlinists"]
     },
     {
       "term": "Imperial Herald",
@@ -635,9 +629,7 @@
       "yearSpread": 4,
       "firstYear": 3301,
       "lastYear": 3311,
-      "aliases": [
-        "Titans"
-      ]
+      "aliases": ["Titans"]
     },
     {
       "term": "FIA",
@@ -827,9 +819,7 @@
       "yearSpread": 3,
       "firstYear": 3308,
       "lastYear": 3310,
-      "aliases": [
-        "Maelstrom"
-      ]
+      "aliases": ["Maelstrom"]
     },
     {
       "term": "Edmund Mahon",
@@ -1769,9 +1759,7 @@
       "yearSpread": 4,
       "firstYear": 3301,
       "lastYear": 3308,
-      "aliases": [
-        "Sidewinder"
-      ]
+      "aliases": ["Sidewinder"]
     },
     {
       "term": "The Tau Ceti Journal",
@@ -2011,9 +1999,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Type-8"
-      ]
+      "aliases": ["Type-8"]
     },
     {
       "term": "Anaconda Mk II",
@@ -2063,9 +2049,7 @@
       "yearSpread": 1,
       "firstYear": 3312,
       "lastYear": 3312,
-      "aliases": [
-        "Kestrel"
-      ]
+      "aliases": ["Kestrel"]
     },
     {
       "term": "Live Hecate Sea Worms",
@@ -2085,9 +2069,7 @@
       "yearSpread": 1,
       "firstYear": 3312,
       "lastYear": 3312,
-      "aliases": [
-        "Lynx"
-      ]
+      "aliases": ["Lynx"]
     },
     {
       "term": "megaship",
@@ -2137,9 +2119,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Type-11"
-      ]
+      "aliases": ["Type-11"]
     },
     {
       "term": "Witch Head Enclave",
@@ -2269,9 +2249,7 @@
       "yearSpread": 1,
       "firstYear": 3311,
       "lastYear": 3311,
-      "aliases": [
-        "Panther Clipper"
-      ]
+      "aliases": ["Panther Clipper"]
     },
     {
       "term": "TAP",
@@ -2381,9 +2359,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Beluga"
-      ]
+      "aliases": ["Beluga"]
     },
     {
       "term": "Cobra Mk III",
@@ -2393,9 +2369,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Cobra"
-      ]
+      "aliases": ["Cobra"]
     },
     {
       "term": "Cobra Mk IV",
@@ -2445,9 +2419,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Eagle"
-      ]
+      "aliases": ["Eagle"]
     },
     {
       "term": "Federal Assault Ship",
@@ -2557,9 +2529,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Krait"
-      ]
+      "aliases": ["Krait"]
     },
     {
       "term": "Krait Phantom",
@@ -2609,9 +2579,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Type-10"
-      ]
+      "aliases": ["Type-10"]
     },
     {
       "term": "Type-6 Transporter",
@@ -2621,9 +2589,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Type-6"
-      ]
+      "aliases": ["Type-6"]
     },
     {
       "term": "Type-7 Transporter",
@@ -2633,9 +2599,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Type-7"
-      ]
+      "aliases": ["Type-7"]
     },
     {
       "term": "Type-9 Heavy",
@@ -2645,9 +2609,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Type-9"
-      ]
+      "aliases": ["Type-9"]
     },
     {
       "term": "Viper Mk III",
@@ -2657,9 +2619,7 @@
       "yearSpread": 0,
       "firstYear": 0,
       "lastYear": 0,
-      "aliases": [
-        "Viper"
-      ]
+      "aliases": ["Viper"]
     },
     {
       "term": "Viper Mk IV",

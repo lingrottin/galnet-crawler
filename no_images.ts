@@ -56,8 +56,14 @@ async function collectMarkdownRecords(): Promise<CrawledRecord[]> {
     return records;
   }
   for (const year of years.sort()) {
-    for (const file of (await readdir(path.join(MARKDOWN_DIR, year))).filter((f) => f.endsWith(".json")).sort()) {
-      records.push(...(JSON.parse(await readFile(path.join(MARKDOWN_DIR, year, file), "utf8")) as CrawledRecord[]));
+    for (const file of (await readdir(path.join(MARKDOWN_DIR, year)))
+      .filter((f) => f.endsWith(".json"))
+      .sort()) {
+      records.push(
+        ...(JSON.parse(
+          await readFile(path.join(MARKDOWN_DIR, year, file), "utf8"),
+        ) as CrawledRecord[]),
+      );
     }
   }
   return records;
@@ -111,13 +117,13 @@ const lines: string[] = [
   "",
   "| Year | Count |",
   "| ---: | ----: |",
-  ...[...byYear.entries()].sort(([a], [b]) => a - b).map(([year, count]) => `| ${year} | ${count} |`),
+  ...[...byYear.entries()]
+    .sort(([a], [b]) => a - b)
+    .map(([year, count]) => `| ${year} | ${count} |`),
   "",
   "| Published | Title | Link |",
   "| --- | --- | --- |",
-  ...rows.map(
-    (r) => `| ${r.published} | ${r.title.replace(/\|/g, "\\|")} | <${r.url}> |`,
-  ),
+  ...rows.map((r) => `| ${r.published} | ${r.title.replace(/\|/g, "\\|")} | <${r.url}> |`),
   "",
 ];
 

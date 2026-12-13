@@ -17,10 +17,25 @@ import type { Glossary, FinalTerm } from "./types.ts";
  * cheaper than re-sending them in every batch prompt.
  */
 export const CORE_TERMS = [
-  "Thargoid", "Thargoids", "GalNet", "Federation", "Empire", "Alliance",
-  "Aegis", "Pilots Federation", "Commander", "starport", "Supercruise",
-  "Frame Shift Drive", "Sol", "Colonia", "Powerplay", "Superpower",
-  "community goal", "bounty", "credit",
+  "Thargoid",
+  "Thargoids",
+  "GalNet",
+  "Federation",
+  "Empire",
+  "Alliance",
+  "Aegis",
+  "Pilots Federation",
+  "Commander",
+  "starport",
+  "Supercruise",
+  "Frame Shift Drive",
+  "Sol",
+  "Colonia",
+  "Powerplay",
+  "Superpower",
+  "community goal",
+  "bounty",
+  "credit",
 ];
 
 /** Longest-first so "Pilots Federation ALERT" wins over "Pilots Federation". */
@@ -36,7 +51,11 @@ export function sortedKeys(glossary: Glossary): string[] {
  * "Federal" the faction share a spelling, but glossary membership is decided by
  * the reviewer, and a lowercase "federal" in prose is a different decision.
  */
-export function matchTerms(text: string, glossary: Glossary, keys = sortedKeys(glossary)): string[] {
+export function matchTerms(
+  text: string,
+  glossary: Glossary,
+  keys = sortedKeys(glossary),
+): string[] {
   const hit: string[] = [];
   const lowerText = text.toLowerCase();
   for (const key of keys) {

@@ -67,11 +67,7 @@ const argOf = (name: string, fallback: string): string => {
 
 /** Fold typographic apostrophes and trailing plurals so variants group. */
 const variantKey = (term: string): string =>
-  term
-    .replace(/[’‘]/g, "'")
-    .toLowerCase()
-    .replace(/\s+/g, " ")
-    .trim();
+  term.replace(/[’‘]/g, "'").toLowerCase().replace(/\s+/g, " ").trim();
 
 const pluralKey = (term: string): string => {
   const k = variantKey(term);
@@ -165,8 +161,15 @@ for (const s of SHIPS) {
  * they are rendered …号 and refer to one hull in the lore, not a model line.
  */
 const NAMED_VESSELS = new Set([
-  "proteus", "starship one", "alexandria", "bright sentinel",
-  "dedicant", "hesperus", "kingfisher", "testament", "chariot of rhea",
+  "proteus",
+  "starship one",
+  "alexandria",
+  "bright sentinel",
+  "dedicant",
+  "hesperus",
+  "kingfisher",
+  "testament",
+  "chariot of rhea",
   "perdition",
 ]);
 
@@ -207,7 +210,15 @@ const keptTerms = terms.filter((t) => {
 });
 
 const knownStats = new Map(
-  known.terms.map((k) => [k.term, { articles: k.articles, yearSpread: k.yearSpread, firstYear: k.firstYear, lastYear: k.lastYear }]),
+  known.terms.map((k) => [
+    k.term,
+    {
+      articles: k.articles,
+      yearSpread: k.yearSpread,
+      firstYear: k.firstYear,
+      lastYear: k.lastYear,
+    },
+  ]),
 );
 const shipRows = shipTerms(knownStats);
 terms.length = 0;
@@ -248,15 +259,21 @@ const output = {
 await writeFile(OUT_PATH, JSON.stringify(output, null, 2) + "\n", "utf8");
 
 // --- report ------------------------------------------------------------------
-const emptyZh = accepted.filter((d) => !(d.final_zh ?? "").trim() && !(d.suggested_zh ?? "").trim());
+const emptyZh = accepted.filter(
+  (d) => !(d.final_zh ?? "").trim() && !(d.suggested_zh ?? "").trim(),
+);
 const aliasGroups = terms.filter((t) => t.aliases.length > 0);
 
-console.log(`Accepted ${accepted.length} -> ${terms.length} glossary entries (${aliasGroups.length} merged variants)`);
+console.log(
+  `Accepted ${accepted.length} -> ${terms.length} glossary entries (${aliasGroups.length} merged variants)`,
+);
 console.log(`Rejected ${rejected.length}, pending ${pending.length}`);
 if (emptyZh.length) console.log(`WARNING: ${emptyZh.length} accepted term(s) have no Chinese text`);
 
 if (removedShips.length) {
-  console.log(`\nReplaced ${removedShips.length} model-derived ship class entries with the authoritative list:`);
+  console.log(
+    `\nReplaced ${removedShips.length} model-derived ship class entries with the authoritative list:`,
+  );
   for (const r of removedShips) console.log(`  dropped ${r}`);
 }
 console.log(`\nShip list: ${shipRows.length} entries (authoritative)`);
@@ -272,7 +289,8 @@ if (renameLog.length) {
 
 if (aliasGroups.length) {
   console.log("\nAliases folded:");
-  for (const t of aliasGroups) console.log(`  ${t.term} -> ${t.zh}  (aliases: ${t.aliases.join(", ")})`);
+  for (const t of aliasGroups)
+    console.log(`  ${t.term} -> ${t.zh}  (aliases: ${t.aliases.join(", ")})`);
 }
 
 // Same Chinese text used for different English terms in different categories is

@@ -1,7 +1,8 @@
 {
-  "name": "galnet-crawl",
+  "name": "galnet-crawler",
   "version": "1.0.0",
   "description": "Elite Dangerous GalNet archive crawler and translator",
+  "type": "module",
   "scripts": {
     "index": "node years_index.ts",
     "aggregate": "node aggregate.ts",
@@ -20,15 +21,6 @@
     "glossary:md": "node tools/glossary_md.ts",
     "translate": "node --env-file=glossary/.env translate/run.ts"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.29.0",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.29.0",
-  "type": "module",
   "dependencies": {
     "linkedom": "^0.18.15",
     "turndown": "^7.2.5"
@@ -36,6 +28,15 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/turndown": "^5.0.6",
-    "gpt-tokenizer": "^4.1.2"
-  }
+    "gpt-tokenizer": "^4.1.2",
+    "oxfmt": "^0.82.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0"
 }

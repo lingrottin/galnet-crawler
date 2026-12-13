@@ -22,9 +22,13 @@ let words = 0;
 const seen = new Set<string>();
 const banners = new Set<string>();
 
-const years = readdirSync("results/markdown").filter((d) => /^\d{4}$/.test(d)).sort();
+const years = readdirSync("results/markdown")
+  .filter((d) => /^\d{4}$/.test(d))
+  .sort();
 for (const year of years) {
-  for (const file of readdirSync(path.join("results/markdown", year)).filter((f) => f.endsWith(".json")).sort()) {
+  for (const file of readdirSync(path.join("results/markdown", year))
+    .filter((f) => f.endsWith(".json"))
+    .sort()) {
     const rows = JSON.parse(readFileSync(path.join("results/markdown", year, file), "utf8"));
     files++;
     for (const r of rows) {

@@ -40,8 +40,14 @@ export interface GateOutcome {
 
 /** Scale words that legitimately fold into a numeral ("4 million" -> 400 万). */
 const SCALE: Record<string, number> = {
-  hundred: 100, thousand: 1e3, million: 1e6, billion: 1e9,
-  "万": 1e4, "亿": 1e8, "千": 1e3, "百": 100,
+  hundred: 100,
+  thousand: 1e3,
+  million: 1e6,
+  billion: 1e9,
+  万: 1e4,
+  亿: 1e8,
+  千: 1e3,
+  百: 100,
 };
 
 /**
@@ -68,7 +74,9 @@ function numberCheck(ctx: GateContext): GateOutcome {
     // The ordinal suffix is consumed rather than left behind: a trailing \b
     // cannot match between "20," and "000th", so "20,000th" used to parse as
     // "20," and the article failed with a phantom missing 20 on every attempt.
-    for (const m of text.matchAll(/\b(\d[\d,]*(?:\.\d+)?)(?:st|nd|rd|th)?\b(?:\s*(hundred|thousand|million|billion|万|亿|千|百))?/gi)) {
+    for (const m of text.matchAll(
+      /\b(\d[\d,]*(?:\.\d+)?)(?:st|nd|rd|th)?\b(?:\s*(hundred|thousand|million|billion|万|亿|千|百))?/gi,
+    )) {
       const num = Number((m[1] ?? "").replace(/,/g, ""));
       if (!Number.isFinite(num)) continue;
       const mult = SCALE[(m[2] ?? "").trim().toLowerCase()] ?? 1;
@@ -89,7 +97,17 @@ function numberCheck(ctx: GateContext): GateOutcome {
   // handful of characters with no other common meaning; a wide mapping would
   // make "一百" satisfy a source "1" and hide real omissions.
   const CN_SMALL: Record<string, number> = {
-    一: 1, 二: 2, 两: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10,
+    一: 1,
+    二: 2,
+    两: 2,
+    三: 3,
+    四: 4,
+    五: 5,
+    六: 6,
+    七: 7,
+    八: 8,
+    九: 9,
+    十: 10,
   };
   for (const ch of stripSpans(ctx.translation)) {
     const v = CN_SMALL[ch];
@@ -101,7 +119,11 @@ function numberCheck(ctx: GateContext): GateOutcome {
     if (!dstValues.has(value)) missing.push(String(value));
   }
   if (missing.length) {
-    return { gate: "numbers", passed: false, detail: `missing/changed: ${missing.slice(0, 8).join(", ")}` };
+    return {
+      gate: "numbers",
+      passed: false,
+      detail: `missing/changed: ${missing.slice(0, 8).join(", ")}`,
+    };
   }
   return { gate: "numbers", passed: true };
 }
@@ -136,7 +158,11 @@ function structureCheck(ctx: GateContext): GateOutcome {
     return { gate: "structure", passed: false, detail: `${dst} paragraph(s) vs ${src} in source` };
   }
   if (dst > src + Math.ceil(src * 0.5) + 2) {
-    return { gate: "structure", passed: false, detail: `${dst} paragraph(s) vs ${src} in source (over-split)` };
+    return {
+      gate: "structure",
+      passed: false,
+      detail: `${dst} paragraph(s) vs ${src} in source (over-split)`,
+    };
   }
   return { gate: "structure", passed: true };
 }
@@ -219,12 +245,39 @@ function leftoverEnglishCheck(ctx: GateContext): GateOutcome {
   for (const t of ctx.glossary.terms) {
     if (ctx.translation.includes(t.term) && t.term === t.zh) legit.push(t.term);
   }
-  legit.push("Mk", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
-             "SCO", "FSD", "CR", "SRV", "AX",
-             // Catalogue prefixes: they travel with their number, so a bare
-             // prefix is legitimate when the rest of the designation is present.
-             "HIP", "LHS", "LTT", "HR", "HD", "BD", "CD", "CPD", "Gliese", "GJ",
-             "Sector", "IC", "NGC");
+  legit.push(
+    "Mk",
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "SCO",
+    "FSD",
+    "CR",
+    "SRV",
+    "AX",
+    // Catalogue prefixes: they travel with their number, so a bare
+    // prefix is legitimate when the rest of the designation is present.
+    "HIP",
+    "LHS",
+    "LTT",
+    "HR",
+    "HD",
+    "BD",
+    "CD",
+    "CPD",
+    "Gliese",
+    "GJ",
+    "Sector",
+    "IC",
+    "NGC",
+  );
   legit.sort((a, b) => b.length - a.length);
   for (const token of legit) {
     if (token.length < 2 && !/^[IVX]+$/.test(token)) continue;
@@ -239,7 +292,8 @@ function leftoverEnglishCheck(ctx: GateContext): GateOutcome {
   // fails and untranslated words slip through. Use explicit lookarounds against
   // Latin letters instead.
   const violations: string[] = [];
-  const latinRun = /(?<![A-Za-z])[A-Za-z][A-Za-z'’-]{2,}(?:[ ][A-Za-z][A-Za-z'’-]{2,})*(?![A-Za-z])/g;
+  const latinRun =
+    /(?<![A-Za-z])[A-Za-z][A-Za-z'’-]{2,}(?:[ ][A-Za-z][A-Za-z'’-]{2,})*(?![A-Za-z])/g;
   for (const m of body.matchAll(latinRun)) {
     violations.push(m[0]);
     if (violations.length >= 5) break;
@@ -283,7 +337,11 @@ function scriptCheck(ctx: GateContext): GateOutcome {
     return { gate: "script", passed: false, detail: "empty output" };
   }
   if (ctx.source.length >= 200 && cjk === 0) {
-    return { gate: "script", passed: false, detail: "no Chinese characters at all (source echoed)" };
+    return {
+      gate: "script",
+      passed: false,
+      detail: "no Chinese characters at all (source echoed)",
+    };
   }
   return { gate: "script", passed: true };
 }
@@ -303,8 +361,10 @@ function strayTextCheck(ctx: GateContext): GateOutcome {
   const bad: string[] = [];
   if (/^```/.test(ctx.translation.trim())) bad.push("markdown fence");
   // A wrapper that names the deliverable in third person is never source prose.
-  if (/^(?:译文|Translation|Chinese translation)\s*[:：]/.test(ctx.translation.trim())) bad.push("preamble");
-  if (/(?:^|\n)\s*(?:译注|译者注|Note:|Translator)/.test(ctx.translation)) bad.push("translator note");
+  if (/^(?:译文|Translation|Chinese translation)\s*[:：]/.test(ctx.translation.trim()))
+    bad.push("preamble");
+  if (/(?:^|\n)\s*(?:译注|译者注|Note:|Translator)/.test(ctx.translation))
+    bad.push("translator note");
   if (bad.length) return { gate: "stray", passed: false, detail: bad.join(", ") };
   return { gate: "stray", passed: true };
 }

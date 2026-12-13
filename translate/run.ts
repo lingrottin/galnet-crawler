@@ -29,7 +29,13 @@ import { RESULTS_DIR } from "../lib.ts";
 import { runGates, allOutcomes, failureHint, type GateOutcome } from "./gates.ts";
 import { findProtectedSpans } from "./protect.ts";
 import { coreTermLines, glossaryFor } from "./select.ts";
-import type { Article, GateResult, Glossary, TranslateFailure, TranslatedArticle } from "./types.ts";
+import type {
+  Article,
+  GateResult,
+  Glossary,
+  TranslateFailure,
+  TranslatedArticle,
+} from "./types.ts";
 
 const GLOSSARY_PATH = path.join(RESULTS_DIR, "glossary", "terms-final.json");
 const OUT_DIR = path.join(RESULTS_DIR, "translated");
@@ -37,7 +43,9 @@ const FAILURES_PATH = path.join(RESULTS_DIR, "translate_failures.json");
 /** Rejected drafts, kept so a gate can be audited after the fact. */
 const REJECTS_PATH = path.join(RESULTS_DIR, "translate_rejects.json");
 
-const BASE_URL = (process.env.TEN_HUB_BASE_URL ?? "https://tokenhub-intl.tencentcloudmaas.com/v1").replace(/\/+$/, "");
+const BASE_URL = (
+  process.env.TEN_HUB_BASE_URL ?? "https://tokenhub-intl.tencentcloudmaas.com/v1"
+).replace(/\/+$/, "");
 const API_KEY = process.env.TEN_HUB_API_KEY ?? process.env.OPENAI_API_KEY ?? "";
 const MODEL = process.env.TRANSLATE_MODEL ?? "hy4-flash";
 
@@ -114,7 +122,11 @@ async function callModel(messages: ChatMessage[], attempt = 0): Promise<string> 
 
     const data = (await res.json()) as {
       choices?: { message?: { content?: string }; finish_reason?: string }[];
-      usage?: { prompt_tokens?: number; completion_tokens?: number; prompt_tokens_details?: { cached_tokens?: number } };
+      usage?: {
+        prompt_tokens?: number;
+        completion_tokens?: number;
+        prompt_tokens_details?: { cached_tokens?: number };
+      };
     };
     const choice = data.choices?.[0];
     if (choice?.finish_reason === "length") {
@@ -136,7 +148,11 @@ async function callModel(messages: ChatMessage[], attempt = 0): Promise<string> 
   }
 }
 
-let lastUsage: { prompt_tokens?: number; completion_tokens?: number; prompt_tokens_details?: { cached_tokens?: number } } | null = null;
+let lastUsage: {
+  prompt_tokens?: number;
+  completion_tokens?: number;
+  prompt_tokens_details?: { cached_tokens?: number };
+} | null = null;
 
 /* ------------------------------------------------------------------ json --- */
 
@@ -189,7 +205,9 @@ interface BatchItem {
 
 function userPrompt(items: BatchItem[], terms: Record<string, string>): string {
   const termBlock = Object.keys(terms).length
-    ? `\nGLOSSARY FOR THIS BATCH (authoritative; use these exact renderings)\n${Object.entries(terms)
+    ? `\nGLOSSARY FOR THIS BATCH (authoritative; use these exact renderings)\n${Object.entries(
+        terms,
+      )
         .map(([en, zh]) => `${en} = ${zh}`)
         .join("\n")}\n`
     : "";
@@ -250,7 +268,9 @@ if (!API_KEY && !dryRun) {
 
 /* --- load articles --- */
 const articles: Article[] = [];
-const years = (await readdir(path.join(RESULTS_DIR, "markdown"))).filter((d) => /^\d{4}$/.test(d)).sort();
+const years = (await readdir(path.join(RESULTS_DIR, "markdown")))
+  .filter((d) => /^\d{4}$/.test(d))
+  .sort();
 for (const year of years) {
   const dir = path.join(RESULTS_DIR, "markdown", year);
   for (const file of (await readdir(dir)).filter((f) => f.endsWith(".json")).sort()) {
@@ -271,7 +291,9 @@ for (const year of years) {
   const dir = path.join(OUT_DIR, year);
   try {
     for (const file of (await readdir(dir)).filter((f) => f.endsWith(".json"))) {
-      for (const record of JSON.parse(await readFile(path.join(dir, file), "utf8")) as TranslatedArticle[]) {
+      for (const record of JSON.parse(
+        await readFile(path.join(dir, file), "utf8"),
+      ) as TranslatedArticle[]) {
         done.add(record.url);
       }
     }
@@ -311,13 +333,22 @@ for (const article of queue) {
 }
 if (current.length) batches.push(current);
 
-console.log(`Batches:          ${batches.length} (≤${batchSize} articles, ~${BATCH_TOKEN_BUDGET} input tokens each)`);
+console.log(
+  `Batches:          ${batches.length} (≤${batchSize} articles, ~${BATCH_TOKEN_BUDGET} input tokens each)`,
+);
 if (dryRun) {
   for (const [i, batch] of batches.slice(0, 3).entries()) {
-    const terms = glossaryFor(batch.map((a) => a.title + "\n" + a.content), glossary);
-    console.log(`\nbatch ${i + 1}: ${batch.length} articles, ${Object.keys(terms).length} glossary terms`);
+    const terms = glossaryFor(
+      batch.map((a) => a.title + "\n" + a.content),
+      glossary,
+    );
+    console.log(
+      `\nbatch ${i + 1}: ${batch.length} articles, ${Object.keys(terms).length} glossary terms`,
+    );
     console.log(`  articles: ${batch.map((a) => a.published).join(", ")}`);
-    console.log(`  terms: ${Object.keys(terms).slice(0, 12).join(", ")}${Object.keys(terms).length > 12 ? " …" : ""}`);
+    console.log(
+      `  terms: ${Object.keys(terms).slice(0, 12).join(", ")}${Object.keys(terms).length > 12 ? " …" : ""}`,
+    );
   }
   process.exit(0);
 }
@@ -346,7 +377,9 @@ async function saveRecords(records: TranslatedArticle[]): Promise<void> {
     }
     const merged = new Map(existing.map((r) => [r.url, r]));
     for (const r of list) merged.set(r.url, r);
-    const ordered = [...merged.values()].sort((a, b) => a.published.localeCompare(b.published) || a.url.localeCompare(b.url));
+    const ordered = [...merged.values()].sort(
+      (a, b) => a.published.localeCompare(b.published) || a.url.localeCompare(b.url),
+    );
     await mkdir(path.dirname(file), { recursive: true });
     await writeFile(file, JSON.stringify(ordered, null, 2) + "\n", "utf8");
   }
@@ -380,12 +413,17 @@ async function archiveRejects(
     title_zh: f.entry?.title ?? null,
     content_en: f.item.article.content,
     content_zh: f.entry?.content ?? null,
-    char_ratio: f.entry ? +(f.entry.content.length / f.item.article.content.length).toFixed(3) : null,
-    failed_gates: f.outcomes.filter((o) => !o.passed).map((o) => ({ gate: o.gate, detail: o.detail ?? null })),
+    char_ratio: f.entry
+      ? +(f.entry.content.length / f.item.article.content.length).toFixed(3)
+      : null,
+    failed_gates: f.outcomes
+      .filter((o) => !o.passed)
+      .map((o) => ({ gate: o.gate, detail: o.detail ?? null })),
     at: new Date().toISOString(),
   }));
   const merged = new Map<string, Record<string, unknown>>();
-  for (const r of prior) merged.set(`${r.url}#${(r.failed_gates as { gate: string }[])?.[0]?.gate ?? ""}`, r);
+  for (const r of prior)
+    merged.set(`${r.url}#${(r.failed_gates as { gate: string }[])?.[0]?.gate ?? ""}`, r);
   for (const r of records) merged.set(`${r.url}#${r.failed_gates[0]?.gate ?? ""}`, r);
   await writeFile(REJECTS_PATH, JSON.stringify([...merged.values()], null, 2) + "\n", "utf8");
 }
@@ -395,7 +433,10 @@ for (const [batchIndex, batch] of batches.entries()) {
     article,
     spans: findProtectedSpans(article.content, glossary),
   }));
-  const terms = glossaryFor(batch.map((a) => a.title + "\n" + a.content), glossary);
+  const terms = glossaryFor(
+    batch.map((a) => a.title + "\n" + a.content),
+    glossary,
+  );
 
   const messages: ChatMessage[] = [
     { role: "system", content: systemPrompt(glossary) },
@@ -430,17 +471,29 @@ for (const [batchIndex, batch] of batches.entries()) {
     } catch (err) {
       console.error(`  batch ${batchIndex + 1} attempt ${attempt}: ${(err as Error).message}`);
       messages.push({ role: "assistant", content: reply });
-      messages.push({ role: "user", content: "That was not valid JSON. Return the required JSON object only." });
+      messages.push({
+        role: "user",
+        content: "That was not valid JSON. Return the required JSON object only.",
+      });
       continue;
     }
 
     const byId = new Map(entries.map((e) => [e.id, e]));
-    const gateReport: { item: BatchItem; ok: boolean; outcomes: GateOutcome[]; entry?: BatchReplyEntry }[] = [];
+    const gateReport: {
+      item: BatchItem;
+      ok: boolean;
+      outcomes: GateOutcome[];
+      entry?: BatchReplyEntry;
+    }[] = [];
 
     for (const item of items) {
       const entry = byId.get(item.article.url);
       if (!entry) {
-        gateReport.push({ item, ok: false, outcomes: [{ gate: "missing", passed: false, detail: "article absent from reply" }] });
+        gateReport.push({
+          item,
+          ok: false,
+          outcomes: [{ gate: "missing", passed: false, detail: "article absent from reply" }],
+        });
         continue;
       }
       const report = runGates({
@@ -477,24 +530,36 @@ for (const [batchIndex, batch] of batches.entries()) {
       translated += items.length;
       accepted = true;
       await saveRecords(pendingRecords.splice(0, pendingRecords.length));
-      console.log(`[batch ${batchIndex + 1}/${batches.length}] ${items.length} articles ok (attempt ${attempt})`);
+      console.log(
+        `[batch ${batchIndex + 1}/${batches.length}] ${items.length} articles ok (attempt ${attempt})`,
+      );
     } else {
-      console.warn(`  batch ${batchIndex + 1} attempt ${attempt}: ${failed.length}/${items.length} failed gates`);
+      console.warn(
+        `  batch ${batchIndex + 1} attempt ${attempt}: ${failed.length}/${items.length} failed gates`,
+      );
       for (const f of failed) {
         const blocking = f.outcomes.filter((o) => !o.passed && !o.advisory);
         const advisory = f.outcomes.filter((o) => !o.passed && o.advisory);
-        console.warn(`    ${f.item.article.title.slice(0, 40)}: ${blocking.map((o) => `${o.gate}(${o.detail ?? ""})`).join(", ")}`);
+        console.warn(
+          `    ${f.item.article.title.slice(0, 40)}: ${blocking.map((o) => `${o.gate}(${o.detail ?? ""})`).join(", ")}`,
+        );
         for (const a of advisory) console.warn(`      note: ${a.detail}`);
       }
       if (attempt < maxAttempts) {
         messages.push({ role: "assistant", content: reply });
-        messages.push({ role: "user", content: failureHint([...new Set(failed.flatMap((f) => f.outcomes))]) });
+        messages.push({
+          role: "user",
+          content: failureHint([...new Set(failed.flatMap((f) => f.outcomes))]),
+        });
       } else {
         for (const f of failed) {
           failures.push({
             url: f.item.article.url,
             published: f.item.article.published,
-            error: f.outcomes.filter((o) => !o.passed).map((o) => `${o.gate}: ${o.detail}`).join("; "),
+            error: f.outcomes
+              .filter((o) => !o.passed)
+              .map((o) => `${o.gate}: ${o.detail}`)
+              .join("; "),
             gate: f.outcomes.find((o) => !o.passed)?.gate,
             at: new Date().toISOString(),
           });
@@ -542,11 +607,21 @@ const existingFailures: TranslateFailure[] = await (async () => {
 const failMap = new Map(existingFailures.map((f) => [f.url, f]));
 for (const f of failures) failMap.set(f.url, f);
 for (const record of done) failMap.delete(record);
-await writeFile(FAILURES_PATH, JSON.stringify([...failMap.values()].sort((a, b) => a.url.localeCompare(b.url)), null, 2) + "\n", "utf8");
+await writeFile(
+  FAILURES_PATH,
+  JSON.stringify(
+    [...failMap.values()].sort((a, b) => a.url.localeCompare(b.url)),
+    null,
+    2,
+  ) + "\n",
+  "utf8",
+);
 
 const secs = (Date.now() - started) / 1000;
 console.log(`\nTranslated ${translated} article(s) in ${secs.toFixed(0)}s`);
-console.log(`Tokens: ${totalPrompt.toLocaleString()} in (${totalCached.toLocaleString()} cached) / ${totalCompletion.toLocaleString()} out`);
+console.log(
+  `Tokens: ${totalPrompt.toLocaleString()} in (${totalCached.toLocaleString()} cached) / ${totalCompletion.toLocaleString()} out`,
+);
 console.log(`Failures this run: ${failures.length}, on record: ${failMap.size}`);
 console.log(`Output: ${OUT_DIR}/<year>/<month>.json`);
 if (failures.length) process.exitCode = 1;

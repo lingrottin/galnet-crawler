@@ -36,8 +36,9 @@ export const RENAMES: RenameRule[] = [
   {
     term: "Thargoid",
     zh: "塔族",
-    reason: 'Reviewer: prefers 塔族 throughout. It was inconsistent with the ' +
-      'already-accepted compounds (Thargoid Sensor = 塔族探测器, Second Thargoid War = 第二次塔族战争).',
+    reason:
+      "Reviewer: prefers 塔族 throughout. It was inconsistent with the " +
+      "already-accepted compounds (Thargoid Sensor = 塔族探测器, Second Thargoid War = 第二次塔族战争).",
   },
   {
     term: "Thargoids",
@@ -57,21 +58,21 @@ export const RENAMES: RenameRule[] = [
   {
     term: "starport",
     zh: "星港",
-    reason: 'Reviewer: fix as 星港. Compound terms must follow.',
+    reason: "Reviewer: fix as 星港. Compound terms must follow.",
   },
   {
     term: "Supercruise",
     zh: "超巡",
-    reason: 'Reviewer: fix as 超巡, not 超级巡航.',
+    reason: "Reviewer: fix as 超巡, not 超级巡航.",
   },
   {
     term: "powers",
     zh: "势力",
     reason:
-      'Reviewer: 领袖 names the holder, not the thing. A Power is one of the twelve ' +
-      'factions pledged to in Powerplay, so 势力 also matches Powerplay = 势力博弈. ' +
+      "Reviewer: 领袖 names the holder, not the thing. A Power is one of the twelve " +
+      "factions pledged to in Powerplay, so 势力 also matches Powerplay = 势力博弈. " +
       'Note the corpus has a second sense ("major/galactic powers" = the superpowers), ' +
-      'where 国家 reads better; the translator must still judge that from context.',
+      "where 国家 reads better; the translator must still judge that from context.",
   },
 ];
 
@@ -82,11 +83,20 @@ export const RENAMES: RenameRule[] = [
  * real problems would be buried.
  */
 export const KNOWN_SEPARATE: { term: string; reason: string }[] = [
-  { term: "Archon", reason: 'Also the title/name Delaine took ("the legend of Archon"); 20 standalone uses.' },
+  {
+    term: "Archon",
+    reason: 'Also the title/name Delaine took ("the legend of Archon"); 20 standalone uses.',
+  },
   { term: "Archon Delaine", reason: "Full name: surname transliterated, not the title." },
   { term: "Proteus", reason: "An Anaconda vessel (船名), unrelated to the Proteus Wave weapon." },
-  { term: "Proteus Wave", reason: "The superweapon; shares the name of the Proteus but is a different thing." },
-  { term: "Distant Worlds", reason: "Base name of the expedition; numbered editions differ by prefix." },
+  {
+    term: "Proteus Wave",
+    reason: "The superweapon; shares the name of the Proteus but is a different thing.",
+  },
+  {
+    term: "Distant Worlds",
+    reason: "Base name of the expedition; numbered editions differ by prefix.",
+  },
   { term: "Distant Worlds II", reason: "Second expedition — ordinal prefix." },
   { term: "Distant Worlds 3", reason: "Third expedition — ordinal prefix." },
   { term: "Panther Clipper", reason: "Base model; Mk II is a variant designation." },
@@ -94,12 +104,26 @@ export const KNOWN_SEPARATE: { term: string; reason: string }[] = [
   { term: "Corsair", reason: "Ship class (海盗级)." },
   { term: "Arch-Corsair", reason: "A rank in the Kumo Crew, not a ship." },
   { term: "Engineer", reason: "The role/profession." },
-  { term: "Federal Navy Engineering Corps", reason: "Engineering corps is a unit name, not the Engineer profession." },
+  {
+    term: "Federal Navy Engineering Corps",
+    reason: "Engineering corps is a unit name, not the Engineer profession.",
+  },
   { term: "Colonia", reason: "The region." },
   { term: "Colonia Council", reason: "Governing body whose name contains the region name." },
-  { term: "powers", reason: "A Powerplay faction (势力). Distinct from 国家 (superpower) and from the Powerplay game mode." },
-  { term: "Superpowers", reason: "The three superpowers only — rendered 国家 deliberately: 超级大国 reads as flippant in serious prose, and only these three qualify as states." },
-  { term: "Pilots Federation", reason: "Organisation name; 'Federation' inside it is not the superpower." },
+  {
+    term: "powers",
+    reason:
+      "A Powerplay faction (势力). Distinct from 国家 (superpower) and from the Powerplay game mode.",
+  },
+  {
+    term: "Superpowers",
+    reason:
+      "The three superpowers only — rendered 国家 deliberately: 超级大国 reads as flippant in serious prose, and only these three qualify as states.",
+  },
+  {
+    term: "Pilots Federation",
+    reason: "Organisation name; 'Federation' inside it is not the superpower.",
+  },
   { term: "Pilots’ Federation", reason: "Apostrophe variant of the same organisation." },
   { term: "Federation", reason: "The superpower." },
 ];

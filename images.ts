@@ -90,14 +90,18 @@ if (opts.verifyOnly) {
   process.exit(0);
 }
 
-const alreadyMapped = new Set(Object.keys(await readJson<Record<string, string>>(IMAGE_MAP_PATH, {})));
+const alreadyMapped = new Set(
+  Object.keys(await readJson<Record<string, string>>(IMAGE_MAP_PATH, {})),
+);
 const indexed = await readJson<IndexedArticle[]>(ALL_INDEX_PATH, []);
 if (indexed.length === 0) {
   const rows = await loadIndexEntries();
   console.log(`No ${ALL_INDEX_PATH}; falling back to ${rows.length} index rows`);
 }
 
-const bannerUrls = indexed.map((a) => a.banner).filter((u): u is string => typeof u === "string" && u.length > 0);
+const bannerUrls = indexed
+  .map((a) => a.banner)
+  .filter((u): u is string => typeof u === "string" && u.length > 0);
 const markdownUrls = await collectMarkdownImageUrls();
 
 const urlSet = new Set<string>([...bannerUrls, ...markdownUrls, ...alreadyMapped]);
@@ -144,7 +148,9 @@ const bannerHashes = new Set(
 console.log(`\nDownloaded in ${formatDuration(Date.now() - started)}`);
 console.log(`URL -> hash entries:   ${stats.urls}`);
 console.log(`Unique image files:    ${stats.files} (${(stats.bytes / 1e6).toFixed(1)} MB)`);
-console.log(`URL-level duplicates:  ${(stats.urls / Math.max(1, stats.files)).toFixed(2)} URLs per file`);
+console.log(
+  `URL-level duplicates:  ${(stats.urls / Math.max(1, stats.files)).toFixed(2)} URLs per file`,
+);
 console.log(`Banners: ${totalBannerUrls} URLs -> ${bannerHashes.size} distinct images`);
 console.log(`Failed URLs:           ${failed}`);
 console.log(`Wrote ${IMAGE_MAP_PATH}, ${path.join(RESULTS_DIR, "image_files.json")}`);

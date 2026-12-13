@@ -42,21 +42,30 @@ interface Sniffed {
 
 /** Identify the image type from magic bytes, falling back to Content-Type. */
 export function sniffImage(bytes: Buffer, contentType: string | null): Sniffed {
-  if (bytes.length >= 8 && bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])))
+  if (
+    bytes.length >= 8 &&
+    bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))
+  )
     return { ext: "png", mime: "image/png" };
   if (bytes.length >= 3 && bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff)
     return { ext: "jpg", mime: "image/jpeg" };
-  if (bytes.length >= 12 && bytes.toString("latin1", 0, 4) === "RIFF" && bytes.toString("latin1", 8, 12) === "WEBP")
+  if (
+    bytes.length >= 12 &&
+    bytes.toString("latin1", 0, 4) === "RIFF" &&
+    bytes.toString("latin1", 8, 12) === "WEBP"
+  )
     return { ext: "webp", mime: "image/webp" };
   if (bytes.length >= 6 && bytes.toString("latin1", 0, 4) === "GIF8")
     return { ext: "gif", mime: "image/gif" };
-  if (bytes.length >= 2 && bytes[0] === 0x42 && bytes[1] === 0x4d) return { ext: "bmp", mime: "image/bmp" };
+  if (bytes.length >= 2 && bytes[0] === 0x42 && bytes[1] === 0x4d)
+    return { ext: "bmp", mime: "image/bmp" };
   if (bytes.length >= 12 && bytes.toString("latin1", 4, 8) === "ftyp") {
     const brand = bytes.toString("latin1", 8, 12);
     if (brand === "avif" || brand === "avis") return { ext: "avif", mime: "image/avif" };
     return { ext: "heic", mime: "image/heic" };
   }
-  if (bytes.length >= 4 && bytes.toString("latin1", 0, 4) === "<svg") return { ext: "svg", mime: "image/svg+xml" };
+  if (bytes.length >= 4 && bytes.toString("latin1", 0, 4) === "<svg")
+    return { ext: "svg", mime: "image/svg+xml" };
   const ct = (contentType ?? "").split(";")[0].trim().toLowerCase();
   const known: Record<string, Sniffed> = {
     "image/png": { ext: "png", mime: "image/png" },
@@ -166,7 +175,11 @@ export class ImageStore {
       let result: HttpResult;
       try {
         result = await withRetry(
-          () => httpGet(url, limiter, { timeoutMs: 45_000, headers: { Accept: "image/avif,image/webp,image/*,*/*;q=0.8" } }),
+          () =>
+            httpGet(url, limiter, {
+              timeoutMs: 45_000,
+              headers: { Accept: "image/avif,image/webp,image/*,*/*;q=0.8" },
+            }),
           { attempts },
         );
       } catch (err) {

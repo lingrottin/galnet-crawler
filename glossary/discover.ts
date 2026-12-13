@@ -22,7 +22,9 @@ const GLOSSARY_DIR = path.join(RESULTS_DIR, "glossary");
 const OUT_PATH = path.join(GLOSSARY_DIR, "proposals.json");
 const PER_YEAR_DIR = path.join(GLOSSARY_DIR, "proposals");
 
-const BASE_URL = (process.env.TEN_HUB_BASE_URL ?? "https://tokenhub-intl.tencentcloudmaas.com/v1").replace(/\/+$/, "");
+const BASE_URL = (
+  process.env.TEN_HUB_BASE_URL ?? "https://tokenhub-intl.tencentcloudmaas.com/v1"
+).replace(/\/+$/, "");
 const API_KEY = process.env.TEN_HUB_API_KEY ?? process.env.OPENAI_API_KEY ?? "";
 const MODEL = process.env.GLOSSARY_MODEL ?? "hy4-flash";
 
@@ -64,17 +66,44 @@ const TOOL = {
             type: "object",
             properties: {
               term: { type: "string", description: "The English term exactly as it appears." },
-              is_proper: { type: "boolean", description: "True if this is a proper noun in this universe." },
+              is_proper: {
+                type: "boolean",
+                description: "True if this is a proper noun in this universe.",
+              },
               category: {
                 type: "string",
-                enum: ["faction", "organisation", "person", "place", "ship", "technology", "species", "title", "jargon", "other"],
+                enum: [
+                  "faction",
+                  "organisation",
+                  "person",
+                  "place",
+                  "ship",
+                  "technology",
+                  "species",
+                  "title",
+                  "jargon",
+                  "other",
+                ],
               },
-              suggested_zh: { type: "string", description: "Suggested Simplified Chinese rendering." },
+              suggested_zh: {
+                type: "string",
+                description: "Suggested Simplified Chinese rendering.",
+              },
               rationale: { type: "string", description: "Why it needs a fixed translation." },
               needs_review: { type: "boolean", description: "True when a human should decide." },
-              example: { type: "string", description: "Short verbatim excerpt containing the term." },
+              example: {
+                type: "string",
+                description: "Short verbatim excerpt containing the term.",
+              },
             },
-            required: ["term", "is_proper", "category", "suggested_zh", "rationale", "needs_review"],
+            required: [
+              "term",
+              "is_proper",
+              "category",
+              "suggested_zh",
+              "rationale",
+              "needs_review",
+            ],
           },
         },
       },
@@ -96,8 +125,16 @@ interface ChatResponse {
 }
 
 const CATEGORIES = new Set([
-  "faction", "organisation", "person", "place", "ship",
-  "technology", "species", "title", "jargon", "other",
+  "faction",
+  "organisation",
+  "person",
+  "place",
+  "ship",
+  "technology",
+  "species",
+  "title",
+  "jargon",
+  "other",
 ]);
 
 /**
@@ -140,7 +177,8 @@ function normalizeProposals(raw: unknown): { proposals: Proposal[]; rejected: nu
       rejected++;
       continue;
     }
-    const category = typeof o.category === "string" && CATEGORIES.has(o.category) ? o.category : "other";
+    const category =
+      typeof o.category === "string" && CATEGORIES.has(o.category) ? o.category : "other";
     out.push({
       term,
       is_proper: o.is_proper !== false,
@@ -200,7 +238,10 @@ async function callModel(messages: unknown[], attempt = 0): Promise<Proposal[]> 
     }
 
     const data = (await res.json()) as ChatResponse & {
-      usage?: { completion_tokens?: number; completion_tokens_details?: { reasoning_tokens?: number } };
+      usage?: {
+        completion_tokens?: number;
+        completion_tokens_details?: { reasoning_tokens?: number };
+      };
     };
     if (data.error) throw new Error(data.error.message ?? "model error");
 
@@ -244,7 +285,11 @@ async function callModel(messages: unknown[], attempt = 0): Promise<Proposal[]> 
   }
 }
 
-function userPrompt(year: number, articles: { published: string; title: string; content: string }[], candidates: Candidate[]): string {
+function userPrompt(
+  year: number,
+  articles: { published: string; title: string; content: string }[],
+  candidates: Candidate[],
+): string {
   const body = articles
     .map((a, i) => `--- Article ${i + 1} (${a.published}) ${a.title}\n${a.content}`)
     .join("\n\n");
@@ -276,7 +321,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const sample = JSON.parse(await readFile(SAMPLE_PATH, "utf8")) as {
     groups: { year: number; articles: { published: string; title: string; content: string }[] }[];
   };
-  const candRaw = JSON.parse(await readFile(CANDIDATES_PATH, "utf8")) as { candidates: Candidate[] };
+  const candRaw = JSON.parse(await readFile(CANDIDATES_PATH, "utf8")) as {
+    candidates: Candidate[];
+  };
 
   // Seed the model with high-signal candidates. Ranking by raw frequency alone
   // favours generic nouns ("Data", "Order"); ranking by year-spread alone drops
@@ -311,10 +358,17 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     }
   };
 
-  const saveYear = async (year: number, proposals: (Proposal & { year: number })[]): Promise<void> => {
+  const saveYear = async (
+    year: number,
+    proposals: (Proposal & { year: number })[],
+  ): Promise<void> => {
     await writeFile(
       yearPath(year),
-      JSON.stringify({ year, generated_at: new Date().toISOString(), model: MODEL, proposals }, null, 2) + "\n",
+      JSON.stringify(
+        { year, generated_at: new Date().toISOString(), model: MODEL, proposals },
+        null,
+        2,
+      ) + "\n",
       "utf8",
     );
   };

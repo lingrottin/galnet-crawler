@@ -69,12 +69,7 @@ function phrasesIn(text: string, sink: Map<string, number>): void {
       const seq: string[] = [tokens[i]];
       let j = i + 1;
       // A phrase cannot cross clause punctuation that ended token j-1.
-      while (
-        j < tokens.length &&
-        seq.length < 5 &&
-        tokens[j] &&
-        !endsClause(raw[j - 1] ?? "")
-      ) {
+      while (j < tokens.length && seq.length < 5 && tokens[j] && !endsClause(raw[j - 1] ?? "")) {
         if (isCapitalised(tokens[j]) && !STOP.has(tokens[j])) {
           seq.push(tokens[j]);
           j++;
@@ -148,10 +143,18 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
 
   const candidates = extractCandidates(articles);
-  await (await import("node:fs/promises")).mkdir(path.dirname(CANDIDATES_PATH), { recursive: true });
-  await (await import("node:fs/promises")).writeFile(
+  await (
+    await import("node:fs/promises")
+  ).mkdir(path.dirname(CANDIDATES_PATH), { recursive: true });
+  await (
+    await import("node:fs/promises")
+  ).writeFile(
     CANDIDATES_PATH,
-    JSON.stringify({ generated_at: new Date().toISOString(), articles: articles.length, candidates }, null, 2) + "\n",
+    JSON.stringify(
+      { generated_at: new Date().toISOString(), articles: articles.length, candidates },
+      null,
+      2,
+    ) + "\n",
     "utf8",
   );
 
@@ -162,7 +165,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     atLeast10: candidates.filter((c) => c.articles >= 10).length,
     crossYear: candidates.filter((c) => c.yearSpread >= 2).length,
   };
-  console.log(`Scanned ${articles.length} articles -> ${counts.total.toLocaleString()} distinct phrases`);
+  console.log(
+    `Scanned ${articles.length} articles -> ${counts.total.toLocaleString()} distinct phrases`,
+  );
   console.log(counts);
   console.log(`Wrote ${CANDIDATES_PATH}`);
   void ALL_INDEX_PATH;

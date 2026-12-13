@@ -30,13 +30,18 @@ const csvEscape = (v: unknown): string => {
 // --- CLI ---------------------------------------------------------------------
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const candRaw = JSON.parse(await readFile(CANDIDATES_PATH, "utf8")) as { candidates: Candidate[] };
+  const candRaw = JSON.parse(await readFile(CANDIDATES_PATH, "utf8")) as {
+    candidates: Candidate[];
+  };
   const stats = new Map(candRaw.candidates.map((c) => [c.term, c]));
 
   // Capitalisation-based extraction cannot see lowercase jargon ("megaship",
   // "starport"). Count those case-insensitively so the review sheet shows why
   // they matter instead of implying they never occur.
-  const lowerCounts = new Map<string, { articles: number; firstYear: number; lastYear: number; years: Set<number> }>();
+  const lowerCounts = new Map<
+    string,
+    { articles: number; firstYear: number; lastYear: number; years: Set<number> }
+  >();
   try {
     const articles = await loadAllArticles();
     for (const a of articles) {
@@ -49,7 +54,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         seen.add(seed.term);
       }
       for (const term of seen) {
-        const rec = lowerCounts.get(term) ?? { articles: 0, firstYear: year, lastYear: year, years: new Set<number>() };
+        const rec = lowerCounts.get(term) ?? {
+          articles: 0,
+          firstYear: year,
+          lastYear: year,
+          years: new Set<number>(),
+        };
         rec.articles++;
         rec.firstYear = Math.min(rec.firstYear, year);
         rec.lastYear = Math.max(rec.lastYear, year);
@@ -89,7 +99,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   // list entirely, so scan the corpus for it instead.
   const corpusText: string[] = [];
   try {
-    for (const a of await loadAllArticles()) corpusText.push(`${a.title}\n${a.content}`.toLowerCase());
+    for (const a of await loadAllArticles())
+      corpusText.push(`${a.title}\n${a.content}`.toLowerCase());
   } catch {
     // no markdown available
   }
@@ -236,7 +247,11 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   );
 
   await mkdir(GLOSSARY_DIR, { recursive: true });
-  await writeFile(TERMS_PATH, JSON.stringify({ generated_at: new Date().toISOString(), terms }, null, 2) + "\n", "utf8");
+  await writeFile(
+    TERMS_PATH,
+    JSON.stringify({ generated_at: new Date().toISOString(), terms }, null, 2) + "\n",
+    "utf8",
+  );
 
   const header = [
     "term",
@@ -264,7 +279,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       "proposed",
       "",
       t.rationale,
-    ].map(csvEscape).join(","),
+    ]
+      .map(csvEscape)
+      .join(","),
   );
   await writeFile(REVIEW_CSV, [header.join(","), ...rows].join("\n") + "\n", "utf8");
 
@@ -287,13 +304,18 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     "| --- | ---: | --- | --- | --- |",
     ...reviewNeeded
       .slice(0, 300)
-      .map((t) => `| ${t.term} | ${t.articles} | ${t.yearSpread} | ${t.suggested_zh} | ${t.category} |`),
+      .map(
+        (t) =>
+          `| ${t.term} | ${t.articles} | ${t.yearSpread} | ${t.suggested_zh} | ${t.category} |`,
+      ),
     "",
     "## Settled core terms",
     "",
     "| Term | Articles | Chinese | Note |",
     "| --- | ---: | --- | --- |",
-    ...settled.map((t) => `| ${t.term} | ${t.articles} | ${t.final_zh || t.suggested_zh} | ${t.rationale} |`),
+    ...settled.map(
+      (t) => `| ${t.term} | ${t.articles} | ${t.final_zh || t.suggested_zh} | ${t.rationale} |`,
+    ),
     "",
   ].join("\n");
   await writeFile(SUMMARY_MD, md, "utf8");

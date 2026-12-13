@@ -32,7 +32,9 @@ let srcChars = 0;
 let titleTokens = 0;
 
 for (const year of readdirSync("results/markdown").filter((d) => /^\d{4}$/.test(d))) {
-  for (const file of readdirSync(path.join("results/markdown", year)).filter((f) => f.endsWith(".json"))) {
+  for (const file of readdirSync(path.join("results/markdown", year)).filter((f) =>
+    f.endsWith(".json"),
+  )) {
     for (const r of JSON.parse(readFileSync(path.join("results/markdown", year, file), "utf8"))) {
       articles++;
       srcTokens += encode(r.content).length;
@@ -59,7 +61,9 @@ const usd = (n: number): string => `$${n.toFixed(2)}`;
 console.log(`articles:             ${fmt(articles)}`);
 console.log(`source tokens:        ${fmt(srcTokens)} (bodies) + ${fmt(titleTokens)} (titles)`);
 console.log(`source characters:    ${fmt(srcChars)}`);
-console.log(`chinese output est.:  ${fmt(outTokens)} tokens  (shrink ${(shrink * 100).toFixed(0)}%, ${ZH_TOKENS_PER_CHAR} tok/char)`);
+console.log(
+  `chinese output est.:  ${fmt(outTokens)} tokens  (shrink ${(shrink * 100).toFixed(0)}%, ${ZH_TOKENS_PER_CHAR} tok/char)`,
+);
 console.log(`prompt overhead:      ${fmt(overheadTokens)} tokens (${promptOverhead}/article)`);
 console.log();
 console.log(`TOTAL INPUT:          ${fmt(totalIn)} tokens`);
