@@ -40,3 +40,4 @@ glossary/.env
 .DS_Store
 *.swp
 *.log
+backfill.json
