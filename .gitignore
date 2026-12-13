@@ -1,0 +1,42 @@
+# Everything under results/ is pipeline output and is not committed. The crawler
+# and renderer are deterministic and the source is public, so the articles and
+# banners rebuild from a re-run; the translations are model output that costs
+# money to reproduce. All of it is published to D1 and backed up separately —
+# this repository is the code, not the corpus.
+#
+# The one exception is the glossary: it is small, and it records decisions made
+# by hand that no re-run reproduces. See the negation at the bottom.
+results/*.json
+results/markdown/
+results/images/
+results/translated/
+results/no-images.md
+results/no-images.json
+results/glossary/candidates.json
+results/glossary/sample.json
+results/glossary/proposals.json
+results/glossary/proposals/
+results/glossary/review.csv
+results/glossary/review.html
+results/glossary/summary.md
+results/glossary/terms.json
+
+# --- Tracked despite sitting under results/ ------------------------------
+!glossary-review.json
+!results/glossary/terms-final.json
+!results/glossary/terms-final.md
+
+# --- Node ---------------------------------------------------------------
+node_modules/
+pnpm-debug.log*
+
+# --- Secrets ------------------------------------------------------------
+glossary/.env
+.env
+.env.*
+!.env.example
+
+# --- Editor / OS --------------------------------------------------------
+.DS_Store
+*.swp
+*.log

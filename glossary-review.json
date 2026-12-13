@@ -1,0 +1,4686 @@
+{
+  "generated_at": "2026-12-13T00:28:39.835Z",
+  "source_generated_at": "2026-12-12",
+  "total_terms": 494,
+  "accepted": 228,
+  "rejected": 125,
+  "pending": 141,
+  "glossary": {
+    "Empire": "帝国",
+    "minor factions": "次级势力",
+    "Thargoid": "盗贼",
+    "Alliance": "联盟",
+    "Federation": "联邦",
+    "Thargoids": "盗贼",
+    "Commander": "指挥官",
+    "President": "总统",
+    "Senator": "参议员",
+    "Emperor": "皇帝",
+    "Pilots Federation": "飞行员联盟",
+    "Princess": "公主",
+    "Commanders": "指挥官",
+    "Sirius Corporation": "天狼星公司",
+    "Community Goal": "社区目标",
+    "Federal Times": "联邦时报",
+    "credit": "信用点",
+    "Federal Navy": "联邦海军",
+    "Prime Minister": "首相",
+    "Guardian": "守护者",
+    "Sol": "太阳系",
+    "starport": "星港",
+    "Congress": "联邦国会",
+    "Colonia": "科洛尼亚区",
+    "Federal Intelligence Agency": "联邦情报局（FIA）",
+    "Senate": "帝国参议院",
+    "Marlinist": "马林主义者",
+    "Imperial Herald": "帝国先驱报",
+    "bounty": "赏金",
+    "Alliance Defence Force": "联盟防卫军",
+    "Guardians": "守护者",
+    "Assembly": "联盟议会",
+    "Imperial Navy": "帝国海军",
+    "Neo-Marlinist": "新马林主义",
+    "Nova Imperium": "新星帝国",
+    "Starship One": "星舰一号",
+    "Chancellor": "总理",
+    "Core Dynamics": "核心动力",
+    "Alliance Assembly": "联盟议会",
+    "Federal President": "联邦总统",
+    "Emperor's Dawn": "皇帝黎明",
+    "Titan": "泰坦",
+    "FIA": "联邦情报局（FIA）",
+    "Alliance Tribune": "联盟论坛报",
+    "Unknown-Artefact": "未知神器",
+    "Unknown Artefacts": "未知神器",
+    "Titans": "泰坦",
+    "Council of Admirals": "海军上将委员会",
+    "Galactic Summit": "银河峰会",
+    "Colonia Council": "科洛尼亚议会",
+    "Brewer Corporation": "布鲁尔公司",
+    "Imperial Senate": "帝国参议院",
+    "League of Reparation": "赔偿同盟",
+    "Marlinism": "马林主义",
+    "Marlinists": "马林主义者",
+    "Imperial Internal Security Service": "帝国内部安全局",
+    "Federal Security Service": "联邦安全局",
+    "Federal Congress": "联邦国会",
+    "Lakon Spaceways": "莱康航运公司",
+    "Imperial Intelligence": "帝国情报局",
+    "Liberal Party": "自由党",
+    "Cerberus Plague": "刻耳柏洛斯瘟疫",
+    "Superpowers": "国家",
+    "Federal Accord": "联邦协定",
+    "FSS": "联邦安全局/全光谱扫描（根据上下文而定）",
+    "Republican Party": "共和党",
+    "Supratech": "超科技公司",
+    "Neo-Marlinist Liberation Army": "新马林主义解放军（NMLA）",
+    "Neo-Marlinist Order of Mudhrid": "穆德里德新马林主义秩序团",
+    "The Mars Tribune": "火星论坛报",
+    "Gutamaya": "古塔玛亚公司",
+    "Second Thargoid War": "第二次塔族战争",
+    "Achilles Corporation": "阿喀琉斯公司",
+    "Federal Free Press": "联邦自由报",
+    "Alliance Festival of Culture": "联盟文化节",
+    "Imperial Guard": "帝国卫队",
+    "Jupiter Division": "木星师（Jupiter Division）",
+    "White House": "白宫",
+    "Aegis Core": "神盾核心",
+    "Alliance Interpol": "联盟刑警",
+    "Duval family": "杜瓦尔家族",
+    "Eagle Eye": "鹰眼",
+    "Marlinist Consulate": "马林主义领事馆",
+    "Neomedical Industries": "新医疗工业公司",
+    "Marlinism Reformation Party": "马林主义改革党",
+    "ADF": "联盟防卫军（ADF）",
+    "Federal High Court": "联邦高等法院",
+    "Anaconda": "巨蟒级",
+    "Neo-Marlinism": "新马林主义",
+    "Sidewinder": "响尾蛇级",
+    "Frame Shift Drive": "空间折叠引擎",
+    "Supercruise": "超级巡航",
+    "hyperspace": "超空间",
+    "Galactic News": "银河新闻",
+    "Aegis": "宙斯盾",
+    "GalNet": "GalNet",
+    "Pilots’ Federation": "飞行员联盟",
+    "Vox Galactica": "银河之声",
+    "GalNet Weekly": "GalNet 周刊",
+    "Pleiades": "昴星团",
+    "vouchers": "赏金券",
+    "NMLA": "新马林主义解放军（NMLA）",
+    "Salvation": "救赎者",
+    "Archon": "执政官",
+    "Kumo Crew": "库莫帮",
+    "Far God": "远神教",
+    "Powerplay": "势力博弈",
+    "Aisling Duval": "艾斯林·杜瓦尔",
+    "Archon Delaine": "阿尔康·德莱恩",
+    "Azimuth Biotech": "方位角生物科技",
+    "Proteus": "普罗透斯号",
+    "Li Yong-Rui": "李永瑞",
+    "Marlinist Colonies": "马林主义殖民地",
+    "ACT": "联合反恐部队（ACT）",
+    "Simguru": "西姆古鲁",
+    "Proteus Wave": "普罗透斯波",
+    "Felicia Winters": "费利西亚·温特斯",
+    "Arissa Lavigny-Duval": "阿里萨·拉维尼-杜瓦尔",
+    "AX": "反异形",
+    "Proactive Detection Bureau": "主动侦测局（PDB）",
+    "Thargoid Sensor": "塔族探测器",
+    "Maelstroms": "风暴眼",
+    "Edmund Mahon": "埃德蒙·马洪",
+    "Rackham Capital Investments": "拉卡姆资本投资公司",
+    "Distant Worlds": "“遥远世界”远征行动",
+    "Zemina Torval": "泽米娜·托瓦尔",
+    "Alexandria": "亚历山大号",
+    "INRA": "星际海军预备军（INRA）",
+    "Denton Patreus": "登顿·帕特雷乌斯",
+    "Taurus Mining Ventures": "金牛座矿业投资公司（Taurus Mining Ventures）",
+    "Pranav Antal": "普拉纳夫·安塔尔",
+    "Universal Cartographics": "环宇制图",
+    "Sol Today": "太阳系日报",
+    "Bright Sentinel": "光明哨兵号",
+    "Yuri Grom": "尤里·格罗姆",
+    "Azimuth Biochemicals": "方位角生化",
+    "Rewired": "重联",
+    "The Sovereign": "君主报",
+    "Maelstrom": "风暴眼",
+    "Taranis": "塔拉尼斯",
+    "Zachary Hudson": "扎卡里·哈德森",
+    "fleet carrier": "航空母舰",
+    "IISS": "帝国内部安全局（IISS）",
+    "Order of the Far God": "远神教团",
+    "Red Family": "红帮",
+    "Interstellar Press": "星际出版社",
+    "Jerome Archer": "杰罗姆·阿彻",
+    "Faulcon DeLacy": "福康•帝莱希公司",
+    "Marlinist Parliament": "马林主义议会",
+    "The Witch": "女巫",
+    "Radicoida": "根形木",
+    "Dedicant": "奉献者号",
+    "Thargoid Advocacy Project": "塔族倡导计划",
+    "The Empirical": "经验报",
+    "True Chapters": "真经会",
+    "Alioth Independents": "阿利奥斯独立派",
+    "Distant Worlds II": "第二次“遥远世界”远征",
+    "Project Seraph": "炽天使计划",
+    "SRV": "地面侦察车",
+    "Hesperus": "赫斯珀洛斯号",
+    "IHO": "星际卫生组织（IHO）",
+    "Kingfisher": "翠鸟号",
+    "powers": "领袖",
+    "Zorgon Peterson": "佐贡·彼得森公司",
+    "Ocellus starport": "奥塞勒斯型太空港",
+    "Pegasi Sentinel": "飞马哨兵报",
+    "Autonomy": "自治会",
+    "Frontline": "前线解决方案公司",
+    "Safeguard Interstellar": "护卫星际",
+    "Unchain": "解锁会",
+    "Angeli Imperial": "安杰利帝国派",
+    "Federal Attorney’s Office": "联邦检察署",
+    "Landgrave": "领地伯爵（Landgrave）",
+    "Testament": "圣约号",
+    "Corsair": "海盗级",
+    "Lords of Restoration": "复辟勋爵团",
+    "Nakato Kaine": "纳卡托·凯恩",
+    "Sirius Atmospherics": "天狼星大气公司",
+    "Thargoid pulse neutraliser": "塔族脉冲中和器",
+    "Chariot of Rhea": "瑞亚战车号",
+    "Fire Lotus Coalition": "火莲联盟",
+    "First Apostle": "第一使徒",
+    "Paresa News Network": "帕雷萨新闻网",
+    "The Tau Ceti Journal": "鲸鱼座τ",
+    "Vodel": "沃德尔",
+    "Arch-Corsair": "大海盗",
+    "Diamondback Explorer": "响尾蛇探索者",
+    "Exogene Sciences": "异源科学",
+    "Turner Research Group": "特纳研究集团",
+    "Vista Genomics": "远景基因公司",
+    "Dukes of Mikunn": "米昆公爵团",
+    "Engineer": "工程师",
+    "Frontline Solutions": "前线解决方案公司",
+    "Operation Tyndareus": "廷达瑞俄斯行动",
+    "Perdition": "永罚号（Perdition）",
+    "Black Flight": "黑色飞行队",
+    "Distant Worlds 3": "第三次“遥远世界”远征",
+    "Esuseku Caviar": "埃苏塞库鱼子酱",
+    "Panther Clipper": "黑豹快船级",
+    "Alliance Expeditionary Pact": "联盟远征协定",
+    "Citizens’ Chronicle": "公民纪事报",
+    "Deep Space Surveys": "深空勘测局",
+    "outpost": "前哨站",
+    "Praetorian Guard": "禁卫军",
+    "Supercruise Overcharge": "超巡加速（SCO）",
+    "Anaconda Mk II": "II 型巨蟒级",
+    "Caspian Explorer": "里海探索者级",
+    "Indra": "因陀罗",
+    "Kestrel": "游隼级",
+    "Live Hecate Sea Worms": "活体赫卡忒海虫",
+    "megaship": "巨舰",
+    "Radicoida unica": "独特根形木",
+    "Rhino": "犀牛型",
+    "Type-11 Prospector": "11 型勘探者",
+    "Witch Head Enclave": "女巫头飞地",
+    "Colonisation contacts": "殖民中介",
+    "Dodec": "十二面体空间站",
+    "DSS": "深空勘测局（DSS）",
+    "Federal Navy Engineering Corps": "联邦海军工程兵团",
+    "Human Tech Broker": "出售人类科技的技术中介",
+    "Kessel Run": "凯塞尔航线",
+    "Leigong": "雷公",
+    "Nomad": "游牧者级",
+    "Oya": "奥亚",
+    "Panther Clipper Mk II": "II 型黑豹快船",
+    "TAP": "塔族倡导计划（TAP）",
+    "UGT": "银河通用时间",
+    "XSF": "异形打击部队（XSF）"
+  },
+  "decisions": [
+    {
+      "term": "Federal",
+      "category": "faction",
+      "articles": 741,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "联邦的",
+      "seed": false
+    },
+    {
+      "term": "Imperial",
+      "category": "faction",
+      "articles": 623,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "帝国的",
+      "seed": false
+    },
+    {
+      "term": "Empire",
+      "category": "faction",
+      "articles": 586,
+      "status": "accepted",
+      "final_zh": "帝国",
+      "suggested_zh": "帝国",
+      "seed": true
+    },
+    {
+      "term": "minor factions",
+      "category": "jargon",
+      "articles": 586,
+      "status": "accepted",
+      "final_zh": "次级势力",
+      "suggested_zh": "小型势力",
+      "seed": false
+    },
+    {
+      "term": "Thargoid",
+      "category": "species",
+      "articles": 573,
+      "status": "accepted",
+      "final_zh": "盗贼",
+      "suggested_zh": "盗贼",
+      "seed": true
+    },
+    {
+      "term": "pilots",
+      "category": "jargon",
+      "articles": 530,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "飞行员",
+      "seed": false
+    },
+    {
+      "term": "Alliance",
+      "category": "faction",
+      "articles": 492,
+      "status": "accepted",
+      "final_zh": "联盟",
+      "suggested_zh": "联盟",
+      "seed": true
+    },
+    {
+      "term": "influence",
+      "category": "jargon",
+      "articles": 488,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "影响力",
+      "seed": false
+    },
+    {
+      "term": "wealth",
+      "category": "jargon",
+      "articles": 455,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "财富",
+      "seed": false
+    },
+    {
+      "term": "Federation",
+      "category": "faction",
+      "articles": 448,
+      "status": "accepted",
+      "final_zh": "联邦",
+      "suggested_zh": "联邦",
+      "seed": true
+    },
+    {
+      "term": "Thargoids",
+      "category": "species",
+      "articles": 401,
+      "status": "accepted",
+      "final_zh": "盗贼",
+      "suggested_zh": "盗贼",
+      "seed": true
+    },
+    {
+      "term": "Commander",
+      "category": "title",
+      "articles": 303,
+      "status": "accepted",
+      "final_zh": "指挥官",
+      "suggested_zh": "指挥官",
+      "seed": true
+    },
+    {
+      "term": "standard of living",
+      "category": "jargon",
+      "articles": 268,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "生活水平",
+      "seed": false
+    },
+    {
+      "term": "President",
+      "category": "title",
+      "articles": 256,
+      "status": "accepted",
+      "final_zh": "总统",
+      "suggested_zh": "总统",
+      "seed": true
+    },
+    {
+      "term": "Senator",
+      "category": "title",
+      "articles": 247,
+      "status": "accepted",
+      "final_zh": "参议员",
+      "suggested_zh": "参议员",
+      "seed": true
+    },
+    {
+      "term": "Emperor",
+      "category": "title",
+      "articles": 210,
+      "status": "accepted",
+      "final_zh": "皇帝",
+      "suggested_zh": "皇帝",
+      "seed": true
+    },
+    {
+      "term": "Pilots Federation",
+      "category": "organisation",
+      "articles": 208,
+      "status": "accepted",
+      "final_zh": "飞行员联盟",
+      "suggested_zh": "飞行员联盟",
+      "seed": true
+    },
+    {
+      "term": "Pilots’ Federation ALERT",
+      "category": "other",
+      "articles": 181,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "飞行员联合会警报",
+      "seed": false
+    },
+    {
+      "term": "Princess",
+      "category": "title",
+      "articles": 175,
+      "status": "accepted",
+      "final_zh": "公主",
+      "suggested_zh": "公主",
+      "seed": false
+    },
+    {
+      "term": "Commanders",
+      "category": "jargon",
+      "articles": 169,
+      "status": "accepted",
+      "final_zh": "指挥官",
+      "suggested_zh": "指挥官",
+      "seed": false
+    },
+    {
+      "term": "Allied",
+      "category": "faction",
+      "articles": 162,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "联盟的",
+      "seed": false
+    },
+    {
+      "term": "development level",
+      "category": "jargon",
+      "articles": 159,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "发展水平",
+      "seed": false
+    },
+    {
+      "term": "Sirius Corporation",
+      "category": "organisation",
+      "articles": 151,
+      "status": "accepted",
+      "final_zh": "天狼星公司",
+      "suggested_zh": "天狼星公司",
+      "seed": true
+    },
+    {
+      "term": "Community Goal",
+      "category": "jargon",
+      "articles": 146,
+      "status": "accepted",
+      "final_zh": "社区目标",
+      "suggested_zh": "社区目标",
+      "seed": true
+    },
+    {
+      "term": "Pilots Federation ALERT",
+      "category": "other",
+      "articles": 129,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "飞行员联合会警报",
+      "seed": false
+    },
+    {
+      "term": "Federal Times",
+      "category": "organisation",
+      "articles": 126,
+      "status": "accepted",
+      "final_zh": "联邦时报",
+      "suggested_zh": "联邦时报",
+      "seed": false
+    },
+    {
+      "term": "credit",
+      "category": "jargon",
+      "articles": 125,
+      "status": "accepted",
+      "final_zh": "信用点",
+      "suggested_zh": "信用点",
+      "seed": true
+    },
+    {
+      "term": "Federal Navy",
+      "category": "organisation",
+      "articles": 122,
+      "status": "accepted",
+      "final_zh": "联邦海军",
+      "suggested_zh": "联邦海军",
+      "seed": false
+    },
+    {
+      "term": "Prime Minister",
+      "category": "title",
+      "articles": 122,
+      "status": "accepted",
+      "final_zh": "首相",
+      "suggested_zh": "首相",
+      "seed": true
+    },
+    {
+      "term": "Guardian",
+      "category": "species",
+      "articles": 119,
+      "status": "accepted",
+      "final_zh": "守护者",
+      "suggested_zh": "守护者",
+      "seed": true
+    },
+    {
+      "term": "lockdown",
+      "category": "jargon",
+      "articles": 119,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "封锁",
+      "seed": false
+    },
+    {
+      "term": "civil unrest",
+      "category": "jargon",
+      "articles": 117,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "内乱",
+      "seed": false
+    },
+    {
+      "term": "Shadow President",
+      "category": "title",
+      "articles": 117,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "影子总统",
+      "seed": false
+    },
+    {
+      "term": "Sol",
+      "category": "place",
+      "articles": 111,
+      "status": "accepted",
+      "final_zh": "太阳系",
+      "suggested_zh": "太阳系",
+      "seed": true
+    },
+    {
+      "term": "ceasefire",
+      "category": "jargon",
+      "articles": 109,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "停火",
+      "seed": false
+    },
+    {
+      "term": "security rating",
+      "category": "jargon",
+      "articles": 105,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "安全等级",
+      "seed": false
+    },
+    {
+      "term": "economic boom",
+      "category": "jargon",
+      "articles": 102,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "经济繁荣",
+      "seed": false
+    },
+    {
+      "term": "elections",
+      "category": "jargon",
+      "articles": 99,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "选举",
+      "seed": false
+    },
+    {
+      "term": "GMT",
+      "category": "other",
+      "articles": 99,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "格林尼治标准时间",
+      "seed": false
+    },
+    {
+      "term": "outbreak",
+      "category": "jargon",
+      "articles": 99,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "疫情爆发",
+      "seed": false
+    },
+    {
+      "term": "starport",
+      "category": "jargon",
+      "articles": 99,
+      "status": "accepted",
+      "final_zh": "星港",
+      "suggested_zh": "星港",
+      "seed": true
+    },
+    {
+      "term": "Congress",
+      "category": "organisation",
+      "articles": 95,
+      "status": "accepted",
+      "final_zh": "联邦国会",
+      "suggested_zh": "联邦国会",
+      "seed": false
+    },
+    {
+      "term": "Colonia",
+      "category": "place",
+      "articles": 94,
+      "status": "accepted",
+      "final_zh": "科洛尼亚区",
+      "suggested_zh": "科洛尼亚",
+      "seed": true
+    },
+    {
+      "term": "Federal Intelligence Agency",
+      "category": "organisation",
+      "articles": 88,
+      "status": "accepted",
+      "final_zh": "联邦情报局（FIA）",
+      "suggested_zh": "联邦情报局",
+      "seed": false
+    },
+    {
+      "term": "Starport Status Update",
+      "category": "other",
+      "articles": 85,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "太空港状态更新",
+      "seed": false
+    },
+    {
+      "term": "economic bust",
+      "category": "jargon",
+      "articles": 84,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "经济衰退",
+      "seed": false
+    },
+    {
+      "term": "Senate",
+      "category": "organisation",
+      "articles": 81,
+      "status": "accepted",
+      "final_zh": "帝国参议院",
+      "suggested_zh": "帝国参议院",
+      "seed": false
+    },
+    {
+      "term": "Marlinist",
+      "category": "jargon",
+      "articles": 79,
+      "status": "accepted",
+      "final_zh": "马林主义者",
+      "suggested_zh": "马林主义者",
+      "seed": false
+    },
+    {
+      "term": "Week in Review",
+      "category": "other",
+      "articles": 78,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "本周回顾",
+      "seed": false
+    },
+    {
+      "term": "Imperial Herald",
+      "category": "organisation",
+      "articles": 77,
+      "status": "accepted",
+      "final_zh": "帝国先驱报",
+      "suggested_zh": "帝国先驱报",
+      "seed": false
+    },
+    {
+      "term": "bounty",
+      "category": "jargon",
+      "articles": 76,
+      "status": "accepted",
+      "final_zh": "赏金",
+      "suggested_zh": "赏金",
+      "seed": true
+    },
+    {
+      "term": "Weekly Conflict Report",
+      "category": "other",
+      "articles": 73,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "每周冲突报告",
+      "seed": false
+    },
+    {
+      "term": "Utopia",
+      "category": "faction",
+      "articles": 72,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "乌托邦",
+      "seed": false
+    },
+    {
+      "term": "Alliance Defence Force",
+      "category": "organisation",
+      "articles": 68,
+      "status": "accepted",
+      "final_zh": "联盟防卫军",
+      "suggested_zh": "联盟防卫军",
+      "seed": false
+    },
+    {
+      "term": "Guardians",
+      "category": "species",
+      "articles": 67,
+      "status": "accepted",
+      "final_zh": "守护者",
+      "suggested_zh": "守护者",
+      "seed": false
+    },
+    {
+      "term": "Weekly Security Report",
+      "category": "other",
+      "articles": 67,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "每周安全报告",
+      "seed": false
+    },
+    {
+      "term": "Assembly",
+      "category": "organisation",
+      "articles": 64,
+      "status": "accepted",
+      "final_zh": "联盟议会",
+      "suggested_zh": "联盟议会",
+      "seed": false
+    },
+    {
+      "term": "Imperial Navy",
+      "category": "organisation",
+      "articles": 61,
+      "status": "accepted",
+      "final_zh": "帝国海军",
+      "suggested_zh": "帝国海军",
+      "seed": false
+    },
+    {
+      "term": "Neo-Marlinist",
+      "category": "jargon",
+      "articles": 60,
+      "status": "accepted",
+      "final_zh": "新马林主义",
+      "suggested_zh": "新马林主义",
+      "seed": false
+    },
+    {
+      "term": "Nova Imperium",
+      "category": "faction",
+      "articles": 59,
+      "status": "accepted",
+      "final_zh": "新星帝国",
+      "suggested_zh": "新星帝国",
+      "seed": false
+    },
+    {
+      "term": "Starship One",
+      "category": "ship",
+      "articles": 59,
+      "status": "accepted",
+      "final_zh": "星舰一号",
+      "suggested_zh": "星舰一号",
+      "seed": false
+    },
+    {
+      "term": "Chancellor",
+      "category": "title",
+      "articles": 58,
+      "status": "accepted",
+      "final_zh": "总理",
+      "suggested_zh": "总理（Chancellor）",
+      "seed": false
+    },
+    {
+      "term": "Core Dynamics",
+      "category": "organisation",
+      "articles": 56,
+      "status": "accepted",
+      "final_zh": "核心动力",
+      "suggested_zh": "核心动力",
+      "seed": false
+    },
+    {
+      "term": "Weekly Expansion Report",
+      "category": "other",
+      "articles": 56,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "每周扩张报告",
+      "seed": false
+    },
+    {
+      "term": "Alliance Assembly",
+      "category": "organisation",
+      "articles": 54,
+      "status": "accepted",
+      "final_zh": "联盟议会",
+      "suggested_zh": "联盟议会",
+      "seed": false
+    },
+    {
+      "term": "Federal President",
+      "category": "title",
+      "articles": 53,
+      "status": "accepted",
+      "final_zh": "联邦总统",
+      "suggested_zh": "联邦总统",
+      "seed": false
+    },
+    {
+      "term": "Weekly Health Report",
+      "category": "other",
+      "articles": 52,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "每周健康报告",
+      "seed": false
+    },
+    {
+      "term": "Emperor's Dawn",
+      "category": "faction",
+      "articles": 51,
+      "status": "accepted",
+      "final_zh": "皇帝黎明",
+      "suggested_zh": "皇帝黎明",
+      "seed": false
+    },
+    {
+      "term": "Titan",
+      "category": "ship",
+      "articles": 50,
+      "status": "accepted",
+      "final_zh": "泰坦",
+      "suggested_zh": "泰坦",
+      "seed": false
+    },
+    {
+      "term": "FIA",
+      "category": "organisation",
+      "articles": 49,
+      "status": "accepted",
+      "final_zh": "联邦情报局（FIA）",
+      "suggested_zh": "联邦情报局",
+      "seed": false
+    },
+    {
+      "term": "Alliance Tribune",
+      "category": "organisation",
+      "articles": 48,
+      "status": "accepted",
+      "final_zh": "联盟论坛报",
+      "suggested_zh": "联盟论坛报",
+      "seed": false
+    },
+    {
+      "term": "Vice President",
+      "category": "title",
+      "articles": 47,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "副总统",
+      "seed": false
+    },
+    {
+      "term": "Unknown-Artefact",
+      "category": "technology",
+      "articles": 44,
+      "status": "accepted",
+      "final_zh": "未知神器",
+      "suggested_zh": "未知神器",
+      "seed": false
+    },
+    {
+      "term": "Canonn Interstellar Research Group",
+      "category": "organisation",
+      "articles": 43,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "卡农星际研究组",
+      "seed": false
+    },
+    {
+      "term": "Unknown Artefacts",
+      "category": "technology",
+      "articles": 43,
+      "status": "accepted",
+      "final_zh": "未知神器",
+      "suggested_zh": "未知神器",
+      "seed": false
+    },
+    {
+      "term": "Titans",
+      "category": "ship",
+      "articles": 41,
+      "status": "accepted",
+      "final_zh": "泰坦",
+      "suggested_zh": "泰坦",
+      "seed": false
+    },
+    {
+      "term": "Council of Admirals",
+      "category": "organisation",
+      "articles": 40,
+      "status": "accepted",
+      "final_zh": "海军上将委员会",
+      "suggested_zh": "海军上将委员会（Council of Admirals）",
+      "seed": false
+    },
+    {
+      "term": "Galactic Summit",
+      "category": "organisation",
+      "articles": 40,
+      "status": "accepted",
+      "final_zh": "银河峰会",
+      "suggested_zh": "银河峰会（Galactic Summit）",
+      "seed": false
+    },
+    {
+      "term": "Colonia Council",
+      "category": "organisation",
+      "articles": 38,
+      "status": "accepted",
+      "final_zh": "科洛尼亚议会",
+      "suggested_zh": "科洛尼亚议会",
+      "seed": false
+    },
+    {
+      "term": "Brewer Corporation",
+      "category": "organisation",
+      "articles": 37,
+      "status": "accepted",
+      "final_zh": "布鲁尔公司",
+      "suggested_zh": "布鲁尔公司",
+      "seed": false
+    },
+    {
+      "term": "Imperial Palace",
+      "category": "organisation",
+      "articles": 37,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "帝国宫殿",
+      "seed": false
+    },
+    {
+      "term": "Imperial Senate",
+      "category": "organisation",
+      "articles": 37,
+      "status": "accepted",
+      "final_zh": "帝国参议院",
+      "suggested_zh": "帝国参议院",
+      "seed": false
+    },
+    {
+      "term": "League of Reparation",
+      "category": "faction",
+      "articles": 37,
+      "status": "accepted",
+      "final_zh": "赔偿同盟",
+      "suggested_zh": "赔偿同盟",
+      "seed": false
+    },
+    {
+      "term": "Marlinism",
+      "category": "jargon",
+      "articles": 37,
+      "status": "accepted",
+      "final_zh": "马林主义",
+      "suggested_zh": "马林主义",
+      "seed": false
+    },
+    {
+      "term": "Marlinists",
+      "category": "jargon",
+      "articles": 37,
+      "status": "accepted",
+      "final_zh": "马林主义者",
+      "suggested_zh": "马林主义者",
+      "seed": false
+    },
+    {
+      "term": "Imperial Internal Security Service",
+      "category": "organisation",
+      "articles": 36,
+      "status": "accepted",
+      "final_zh": "帝国内部安全局",
+      "suggested_zh": "帝国内部安全局",
+      "seed": false
+    },
+    {
+      "term": "Federal Security Service",
+      "category": "organisation",
+      "articles": 31,
+      "status": "accepted",
+      "final_zh": "联邦安全局",
+      "suggested_zh": "联邦安全局",
+      "seed": false
+    },
+    {
+      "term": "First Minister",
+      "category": "title",
+      "articles": 30,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "首席部长（First Minister）",
+      "seed": false
+    },
+    {
+      "term": "GalNet Weekly Powers Update",
+      "category": "other",
+      "articles": 30,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "GalNet每周势力领袖更新",
+      "seed": false
+    },
+    {
+      "term": "Federal Congress",
+      "category": "organisation",
+      "articles": 27,
+      "status": "accepted",
+      "final_zh": "联邦国会",
+      "suggested_zh": "联邦国会",
+      "seed": false
+    },
+    {
+      "term": "Justice Party",
+      "category": "faction",
+      "articles": 27,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "正义党",
+      "seed": false
+    },
+    {
+      "term": "Lakon Spaceways",
+      "category": "organisation",
+      "articles": 26,
+      "status": "accepted",
+      "final_zh": "莱康航运公司",
+      "suggested_zh": "拉康太空航运",
+      "seed": false
+    },
+    {
+      "term": "Imperial Intelligence",
+      "category": "organisation",
+      "articles": 24,
+      "status": "accepted",
+      "final_zh": "帝国情报局",
+      "suggested_zh": "帝国情报局",
+      "seed": false
+    },
+    {
+      "term": "Liberal Party",
+      "category": "faction",
+      "articles": 24,
+      "status": "accepted",
+      "final_zh": "自由党",
+      "suggested_zh": "自由党",
+      "seed": false
+    },
+    {
+      "term": "Cerberus Plague",
+      "category": "jargon",
+      "articles": 23,
+      "status": "accepted",
+      "final_zh": "刻耳柏洛斯瘟疫",
+      "suggested_zh": "刻耳柏洛斯瘟疫",
+      "seed": false
+    },
+    {
+      "term": "Imperial Family",
+      "category": "organisation",
+      "articles": 22,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "皇室",
+      "seed": false
+    },
+    {
+      "term": "Imperial Senator",
+      "category": "title",
+      "articles": 22,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "帝国参议员",
+      "seed": false
+    },
+    {
+      "term": "Federal-Imperial",
+      "category": "faction",
+      "articles": 21,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "联邦—帝国",
+      "seed": false
+    },
+    {
+      "term": "Superpowers",
+      "category": "faction",
+      "articles": 21,
+      "status": "accepted",
+      "final_zh": "国家",
+      "suggested_zh": "超级强权",
+      "seed": false
+    },
+    {
+      "term": "Colonia Bridge",
+      "category": "technology",
+      "articles": 20,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "科洛尼亚桥（Colonia Bridge）",
+      "seed": false
+    },
+    {
+      "term": "Pleiades Resource Enterprise",
+      "category": "organisation",
+      "articles": 20,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "昴宿星资源企业",
+      "seed": false
+    },
+    {
+      "term": "Federal Accord",
+      "category": "other",
+      "articles": 19,
+      "status": "accepted",
+      "final_zh": "联邦协定",
+      "suggested_zh": "联邦协定",
+      "seed": false
+    },
+    {
+      "term": "FSS",
+      "category": "organisation",
+      "articles": 19,
+      "status": "accepted",
+      "final_zh": "联邦安全局/全光谱扫描（根据上下文而定）",
+      "suggested_zh": "联邦安全局",
+      "seed": false
+    },
+    {
+      "term": "Patron's Principles",
+      "category": "faction",
+      "articles": 19,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "赞助者原则",
+      "seed": false
+    },
+    {
+      "term": "Republican Party",
+      "category": "faction",
+      "articles": 19,
+      "status": "accepted",
+      "final_zh": "共和党",
+      "suggested_zh": "共和党",
+      "seed": false
+    },
+    {
+      "term": "starports",
+      "category": "jargon",
+      "articles": 19,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "太空港",
+      "seed": false
+    },
+    {
+      "term": "Supratech",
+      "category": "organisation",
+      "articles": 19,
+      "status": "accepted",
+      "final_zh": "超科技公司",
+      "suggested_zh": "超科技公司",
+      "seed": false
+    },
+    {
+      "term": "Children of Tothos",
+      "category": "faction",
+      "articles": 18,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "托索斯之子",
+      "seed": false
+    },
+    {
+      "term": "Golconda",
+      "category": "ship",
+      "articles": 18,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "戈孔达号",
+      "seed": false
+    },
+    {
+      "term": "Neo-Marlinist Liberation Army",
+      "category": "organisation",
+      "articles": 18,
+      "status": "accepted",
+      "final_zh": "新马林主义解放军（NMLA）",
+      "suggested_zh": "新马林主义解放阵线",
+      "seed": false
+    },
+    {
+      "term": "Neo-Marlinist Order of Mudhrid",
+      "category": "faction",
+      "articles": 18,
+      "status": "accepted",
+      "final_zh": "穆德里德新马林主义秩序团",
+      "suggested_zh": "穆德里德新马林主义秩序团（Neo-Marlinist Order of Mudhrid）",
+      "seed": false
+    },
+    {
+      "term": "The Mars Tribune",
+      "category": "organisation",
+      "articles": 18,
+      "status": "accepted",
+      "final_zh": "火星论坛报",
+      "suggested_zh": "火星论坛报",
+      "seed": false
+    },
+    {
+      "term": "Vitadyne Labs",
+      "category": "organisation",
+      "articles": 18,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "维塔达因实验室",
+      "seed": false
+    },
+    {
+      "term": "war",
+      "category": "jargon",
+      "articles": 18,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "战争",
+      "seed": false
+    },
+    {
+      "term": "Gutamaya",
+      "category": "organisation",
+      "articles": 17,
+      "status": "accepted",
+      "final_zh": "古塔玛亚公司",
+      "suggested_zh": "古塔玛亚",
+      "seed": false
+    },
+    {
+      "term": "Second Thargoid War",
+      "category": "other",
+      "articles": 17,
+      "status": "accepted",
+      "final_zh": "第二次塔族战争",
+      "suggested_zh": "第二次萨戈伊德战争",
+      "seed": false
+    },
+    {
+      "term": "Achilles Corporation",
+      "category": "organisation",
+      "articles": 16,
+      "status": "accepted",
+      "final_zh": "阿喀琉斯公司",
+      "suggested_zh": "阿喀琉斯公司",
+      "seed": false
+    },
+    {
+      "term": "Mastopolos Mining",
+      "category": "organisation",
+      "articles": 16,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "马斯托波洛斯矿业公司（Mastopolos Mining）",
+      "seed": false
+    },
+    {
+      "term": "Federal Free Press",
+      "category": "organisation",
+      "articles": 15,
+      "status": "accepted",
+      "final_zh": "联邦自由报",
+      "suggested_zh": "联邦自由报",
+      "seed": false
+    },
+    {
+      "term": "Lucifer Device",
+      "category": "technology",
+      "articles": 15,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "路西法装置",
+      "seed": false
+    },
+    {
+      "term": "Torval Mining Ltd",
+      "category": "organisation",
+      "articles": 15,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "托瓦尔矿业有限公司（Torval Mining Ltd）",
+      "seed": false
+    },
+    {
+      "term": "Alliance Festival of Culture",
+      "category": "organisation",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "联盟文化节",
+      "suggested_zh": "联盟文化节",
+      "seed": false
+    },
+    {
+      "term": "Imperial Guard",
+      "category": "organisation",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "帝国卫队",
+      "suggested_zh": "帝国卫队",
+      "seed": false
+    },
+    {
+      "term": "Interstellar Association for Agriculture",
+      "category": "organisation",
+      "articles": 14,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "星际农业协会",
+      "seed": false
+    },
+    {
+      "term": "Jupiter Division",
+      "category": "faction",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "木星师（Jupiter Division）",
+      "suggested_zh": "木星师（Jupiter Division）",
+      "seed": false
+    },
+    {
+      "term": "White House",
+      "category": "organisation",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "白宫",
+      "suggested_zh": "白宫",
+      "seed": false
+    },
+    {
+      "term": "Aegis Core",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "神盾核心",
+      "suggested_zh": "神盾核心",
+      "seed": false
+    },
+    {
+      "term": "Alliance Interpol",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "联盟刑警",
+      "suggested_zh": "联盟国际刑警",
+      "seed": false
+    },
+    {
+      "term": "Duval family",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "杜瓦尔家族",
+      "suggested_zh": "杜瓦尔家族",
+      "seed": false
+    },
+    {
+      "term": "Eagle Eye",
+      "category": "technology",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "鹰眼",
+      "suggested_zh": "鹰眼",
+      "seed": false
+    },
+    {
+      "term": "Marlinist Consulate",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "马林主义领事馆",
+      "suggested_zh": "马林主义领事馆（Marlinist Consulate）",
+      "seed": false
+    },
+    {
+      "term": "Neomedical Industries",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "新医疗工业公司",
+      "suggested_zh": "新医疗工业公司",
+      "seed": false
+    },
+    {
+      "term": "Alliance of Independent Systems",
+      "category": "faction",
+      "articles": 12,
+      "status": "pending",
+      "final_zh": "独立星系联盟",
+      "suggested_zh": "独立星系联盟",
+      "seed": false
+    },
+    {
+      "term": "Baumann Report",
+      "category": "organisation",
+      "articles": 12,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "鲍曼报告",
+      "seed": false
+    },
+    {
+      "term": "Marlinism Reformation Party",
+      "category": "faction",
+      "articles": 12,
+      "status": "accepted",
+      "final_zh": "马林主义改革党",
+      "suggested_zh": "马林主义改革党（Marlinism Reformation Party）",
+      "seed": false
+    },
+    {
+      "term": "Sim-Archive",
+      "category": "technology",
+      "articles": 12,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "模拟档案",
+      "seed": false
+    },
+    {
+      "term": "Sirius Navy",
+      "category": "organisation",
+      "articles": 12,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "天狼星海军",
+      "seed": false
+    },
+    {
+      "term": "Theta Group",
+      "category": "faction",
+      "articles": 12,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "西塔小组（Theta Group）",
+      "seed": false
+    },
+    {
+      "term": "Adamastor",
+      "category": "ship",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "阿达马斯特号（Adamastor）",
+      "seed": false
+    },
+    {
+      "term": "ADF",
+      "category": "organisation",
+      "articles": 11,
+      "status": "accepted",
+      "final_zh": "联盟防卫军（ADF）",
+      "suggested_zh": "联盟防卫军",
+      "seed": false
+    },
+    {
+      "term": "Lave Jet Family",
+      "category": "faction",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "拉维喷气家族",
+      "seed": false
+    },
+    {
+      "term": "prime consul",
+      "category": "title",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "首席领事（prime consul）",
+      "seed": false
+    },
+    {
+      "term": "Trailblazer",
+      "category": "technology",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "开拓者",
+      "seed": false
+    },
+    {
+      "term": "Vandermeer Corporation",
+      "category": "organisation",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "范德米尔公司",
+      "seed": false
+    },
+    {
+      "term": "Duval bloodline",
+      "category": "faction",
+      "articles": 10,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "杜瓦尔血脉",
+      "seed": false
+    },
+    {
+      "term": "Federal High Court",
+      "category": "organisation",
+      "articles": 10,
+      "status": "accepted",
+      "final_zh": "联邦高等法院",
+      "suggested_zh": "联邦高等法院",
+      "seed": false
+    },
+    {
+      "term": "Sacrosanct",
+      "category": "ship",
+      "articles": 10,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "至圣号（Sacrosanct）",
+      "seed": false
+    },
+    {
+      "term": "Zende Partners",
+      "category": "organisation",
+      "articles": 10,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "泽德伙伴公司",
+      "seed": false
+    },
+    {
+      "term": "Anaconda",
+      "category": "ship",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "巨蟒级",
+      "suggested_zh": "蟒蛇",
+      "seed": false
+    },
+    {
+      "term": "Domestic Counter-Terrorism Act",
+      "category": "organisation",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "国内反恐法案（Domestic Counter-Terrorism Act）",
+      "seed": false
+    },
+    {
+      "term": "Imperial Citizen",
+      "category": "organisation",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "帝国公民报",
+      "seed": false
+    },
+    {
+      "term": "Neo-Marlinism",
+      "category": "jargon",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "新马林主义",
+      "suggested_zh": "新马林主义",
+      "seed": false
+    },
+    {
+      "term": "Reorte Mining Coalition",
+      "category": "faction",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "里奥特矿业联盟",
+      "seed": false
+    },
+    {
+      "term": "The Palin Institute",
+      "category": "organisation",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "帕林研究所",
+      "seed": false
+    },
+    {
+      "term": "Achilles Aerospace",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "阿喀琉斯航空航天公司",
+      "seed": false
+    },
+    {
+      "term": "Guardians of Harmony",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "和谐守护者",
+      "seed": false
+    },
+    {
+      "term": "IAA",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "星际农业协会",
+      "seed": false
+    },
+    {
+      "term": "Lave Radio",
+      "category": "organisation",
+      "articles": 8,
+      "status": "pending",
+      "final_zh": "拉维广播",
+      "suggested_zh": "拉维广播",
+      "seed": false
+    },
+    {
+      "term": "Nine Martyrs",
+      "category": "organisation",
+      "articles": 8,
+      "status": "pending",
+      "final_zh": "九烈士事件（Nine Martyrs）",
+      "suggested_zh": "九烈士事件（Nine Martyrs）",
+      "seed": false
+    },
+    {
+      "term": "Rockforth Corporation",
+      "category": "organisation",
+      "articles": 8,
+      "status": "pending",
+      "final_zh": "罗克福斯公司",
+      "suggested_zh": "罗克福斯公司",
+      "seed": false
+    },
+    {
+      "term": "Sidewinder",
+      "category": "ship",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "响尾蛇级",
+      "suggested_zh": "响尾蛇",
+      "seed": false
+    },
+    {
+      "term": "Sirius Treaty",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "天狼星条约",
+      "seed": false
+    },
+    {
+      "term": "77th amendment",
+      "category": "other",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "第七十七修正案",
+      "suggested_zh": "第七十七修正案",
+      "seed": false
+    },
+    {
+      "term": "anti-xeno",
+      "category": "jargon",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "反异形",
+      "suggested_zh": "反异形",
+      "seed": false
+    },
+    {
+      "term": "Blue Hand",
+      "category": "faction",
+      "articles": 7,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "蓝手帮",
+      "seed": false
+    },
+    {
+      "term": "Epsilon Fornacis Empire Group",
+      "category": "faction",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "天炉座ε帝国集团（Epsilon Fornacis Empire Group）",
+      "suggested_zh": "天炉座ε帝国集团（Epsilon Fornacis Empire Group）",
+      "seed": false
+    },
+    {
+      "term": "Far God cult",
+      "category": "faction",
+      "articles": 7,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "远神教派",
+      "seed": false
+    },
+    {
+      "term": "Farragut Battle Cruiser",
+      "category": "ship",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "法拉格特级战列巡洋舰",
+      "suggested_zh": "法拉格特级战列巡洋舰",
+      "seed": false
+    },
+    {
+      "term": "Guardian nanite torpedo",
+      "category": "technology",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "守护者纳米鱼雷",
+      "suggested_zh": "守护者纳米鱼雷",
+      "seed": false
+    },
+    {
+      "term": "Guardian Nanite Torpedo Pylon",
+      "category": "technology",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "守护者纳米鱼雷挂架",
+      "suggested_zh": "守护者纳米鱼雷挂架",
+      "seed": false
+    },
+    {
+      "term": "Intergalactic Naval Reserve Arm",
+      "category": "organisation",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "星际海军预备军",
+      "suggested_zh": "星际海军预备军",
+      "seed": false
+    },
+    {
+      "term": "Lave Radio Network",
+      "category": "organisation",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "拉维广播网络",
+      "suggested_zh": "拉维广播网络",
+      "seed": false
+    },
+    {
+      "term": "Marlinist Constabulary",
+      "category": "organisation",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "马林主义治安队（Marlinist Constabulary）",
+      "suggested_zh": "马林主义治安队（Marlinist Constabulary）",
+      "seed": false
+    },
+    {
+      "term": "Pride of Bitterwood",
+      "category": "ship",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "苦木骄傲号（Pride of Bitterwood）",
+      "suggested_zh": "苦木骄傲号（Pride of Bitterwood）",
+      "seed": false
+    },
+    {
+      "term": "Segnen Exchange",
+      "category": "organisation",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "塞格南交易所",
+      "suggested_zh": "塞格南交易所",
+      "seed": false
+    },
+    {
+      "term": "Torval-Mastopolos Mining",
+      "category": "organisation",
+      "articles": 7,
+      "status": "pending",
+      "final_zh": "托瓦尔-马斯托波洛斯矿业公司（Torval-Mastopolos Mining）",
+      "suggested_zh": "托瓦尔-马斯托波洛斯矿业公司（Torval-Mastopolos Mining）",
+      "seed": false
+    },
+    {
+      "term": "Bonespire Publishing",
+      "category": "organisation",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "骨峰出版社",
+      "suggested_zh": "骨峰出版社",
+      "seed": false
+    },
+    {
+      "term": "Cornelius-Lasky Convention",
+      "category": "organisation",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "科尼利厄斯-拉斯基公约（Cornelius-Lasky Convention）",
+      "suggested_zh": "科尼利厄斯-拉斯基公约（Cornelius-Lasky Convention）",
+      "seed": false
+    },
+    {
+      "term": "East India Company",
+      "category": "organisation",
+      "articles": 6,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "东印度公司",
+      "seed": false
+    },
+    {
+      "term": "Frame Shift Drive",
+      "category": "technology",
+      "articles": 6,
+      "status": "accepted",
+      "final_zh": "空间折叠引擎",
+      "suggested_zh": "空间折叠引擎",
+      "seed": true
+    },
+    {
+      "term": "House of Duval",
+      "category": "faction",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "杜瓦尔家族",
+      "suggested_zh": "杜瓦尔家族",
+      "seed": false
+    },
+    {
+      "term": "Imperial auxiliaries",
+      "category": "organisation",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "帝国辅助部队（Imperial auxiliaries）",
+      "suggested_zh": "帝国辅助部队（Imperial auxiliaries）",
+      "seed": false
+    },
+    {
+      "term": "Nemesis Failsafe",
+      "category": "technology",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "复仇女神保险机制",
+      "suggested_zh": "复仇女神保险机制",
+      "seed": false
+    },
+    {
+      "term": "PA912",
+      "category": "technology",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "PA912",
+      "suggested_zh": "PA912",
+      "seed": false
+    },
+    {
+      "term": "Zlota Federal Holdings",
+      "category": "organisation",
+      "articles": 6,
+      "status": "pending",
+      "final_zh": "兹洛塔联邦控股公司",
+      "suggested_zh": "兹洛塔联邦控股公司",
+      "seed": false
+    },
+    {
+      "term": "anti-Guardian field",
+      "category": "technology",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "反守护者场",
+      "suggested_zh": "反守护者场",
+      "seed": false
+    },
+    {
+      "term": "Farragut-class Battlecruisers",
+      "category": "ship",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "法拉格特级战列巡洋舰",
+      "suggested_zh": "法拉格特级战列巡洋舰",
+      "seed": false
+    },
+    {
+      "term": "Federal Grand Lottery",
+      "category": "organisation",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "联邦大奖彩票",
+      "suggested_zh": "联邦大奖彩票",
+      "seed": false
+    },
+    {
+      "term": "Imperial Science Academy",
+      "category": "organisation",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "帝国科学院",
+      "suggested_zh": "帝国科学院",
+      "seed": false
+    },
+    {
+      "term": "Supercruise",
+      "category": "technology",
+      "articles": 5,
+      "status": "accepted",
+      "final_zh": "超级巡航",
+      "suggested_zh": "超级巡航",
+      "seed": true
+    },
+    {
+      "term": "Thargoid Sensors",
+      "category": "technology",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "异形传感器",
+      "suggested_zh": "异形传感器",
+      "seed": false
+    },
+    {
+      "term": "Upaniklis Vision Incorporated",
+      "category": "organisation",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "乌帕尼克利斯愿景公司",
+      "suggested_zh": "乌帕尼克利斯愿景公司",
+      "seed": false
+    },
+    {
+      "term": "Yum Kamcabi Purple Life Industry",
+      "category": "faction",
+      "articles": 5,
+      "status": "pending",
+      "final_zh": "尤姆坎卡比紫色生命工业",
+      "suggested_zh": "尤姆坎卡比紫色生命工业",
+      "seed": false
+    },
+    {
+      "term": "barnacles",
+      "category": "technology",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "藤壶",
+      "suggested_zh": "藤壶",
+      "seed": false
+    },
+    {
+      "term": "Close Encounters Corps",
+      "category": "organisation",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "近距离接触军团",
+      "suggested_zh": "近距离接触军团",
+      "seed": false
+    },
+    {
+      "term": "Colonia Co-operative",
+      "category": "organisation",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "科洛尼亚合作社",
+      "suggested_zh": "科洛尼亚合作社",
+      "seed": false
+    },
+    {
+      "term": "Darkwater Inc.",
+      "category": "organisation",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "黑水公司",
+      "suggested_zh": "黑水公司",
+      "seed": false
+    },
+    {
+      "term": "Earth Defence Fleet",
+      "category": "organisation",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "地球防卫舰队",
+      "suggested_zh": "地球防卫舰队",
+      "seed": false
+    },
+    {
+      "term": "First Thargoid War",
+      "category": "organisation",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "第一次异形战争",
+      "seed": false
+    },
+    {
+      "term": "Gallite",
+      "category": "other",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "镓矿",
+      "seed": false
+    },
+    {
+      "term": "Omega Mining Corporation",
+      "category": "organisation",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "欧米伽矿业公司",
+      "suggested_zh": "欧米伽矿业公司",
+      "seed": false
+    },
+    {
+      "term": "Pleiades Concordat",
+      "category": "organisation",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "昴宿星团协定组织（Pleiades Concordat）",
+      "suggested_zh": "昴宿星团协定组织（Pleiades Concordat）",
+      "seed": false
+    },
+    {
+      "term": "Probes",
+      "category": "technology",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "探测器",
+      "suggested_zh": "探测器",
+      "seed": false
+    },
+    {
+      "term": "Type-8",
+      "category": "ship",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "8型",
+      "suggested_zh": "8型",
+      "seed": false
+    },
+    {
+      "term": "Unknown Probe",
+      "category": "technology",
+      "articles": 4,
+      "status": "pending",
+      "final_zh": "未知探测器",
+      "suggested_zh": "未知探测器",
+      "seed": false
+    },
+    {
+      "term": "Atlas Corporation",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "阿特拉斯公司",
+      "suggested_zh": "阿特拉斯公司",
+      "seed": false
+    },
+    {
+      "term": "Battle for Sol",
+      "category": "other",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "太阳系之战",
+      "suggested_zh": "太阳系之战",
+      "seed": false
+    },
+    {
+      "term": "Canonn Institute",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "卡农研究所",
+      "suggested_zh": "卡农研究所",
+      "seed": false
+    },
+    {
+      "term": "Cartoq Purple Major Organisation",
+      "category": "faction",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "卡托克紫色主要组织",
+      "suggested_zh": "卡托克紫色主要组织",
+      "seed": false
+    },
+    {
+      "term": "Coalition of Othime",
+      "category": "faction",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "奥西姆联盟",
+      "suggested_zh": "奥西姆联盟",
+      "seed": false
+    },
+    {
+      "term": "Federal Liberal Command",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "联邦自由军指挥部",
+      "suggested_zh": "联邦自由军指挥部",
+      "seed": false
+    },
+    {
+      "term": "Future of Segovan",
+      "category": "faction",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "塞戈万未来党",
+      "suggested_zh": "塞戈万未来党",
+      "seed": false
+    },
+    {
+      "term": "Glaive",
+      "category": "ship",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "镰刀",
+      "suggested_zh": "镰刀",
+      "seed": false
+    },
+    {
+      "term": "Guardian artefacts",
+      "category": "technology",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "守护者遗物",
+      "suggested_zh": "守护者遗物",
+      "seed": false
+    },
+    {
+      "term": "hyperspace",
+      "category": "technology",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "超空间",
+      "suggested_zh": "超空间",
+      "seed": true
+    },
+    {
+      "term": "Imperial Court",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "帝国宫廷",
+      "suggested_zh": "帝国宫廷",
+      "seed": false
+    },
+    {
+      "term": "Imperial Mother",
+      "category": "title",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "帝国太后",
+      "suggested_zh": "帝国太后",
+      "seed": false
+    },
+    {
+      "term": "Koontz Asylum",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "库恩茨精神病院",
+      "suggested_zh": "库恩茨精神病院",
+      "seed": false
+    },
+    {
+      "term": "Methanol Monohydrate Crystals",
+      "category": "other",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "甲醇一水合物晶体",
+      "suggested_zh": "甲醇一水合物晶体",
+      "seed": false
+    },
+    {
+      "term": "Nemesis protocol",
+      "category": "technology",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "复仇女神协议",
+      "suggested_zh": "复仇女神协议",
+      "seed": false
+    },
+    {
+      "term": "Operation Andronicus",
+      "category": "other",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "安德罗尼库斯行动",
+      "suggested_zh": "安德罗尼库斯行动",
+      "seed": false
+    },
+    {
+      "term": "Operation Wych Hunt",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "女巫狩猎行动",
+      "suggested_zh": "女巫狩猎行动",
+      "seed": false
+    },
+    {
+      "term": "Python Mk II",
+      "category": "ship",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "蟒蛇 Mk II",
+      "suggested_zh": "蟒蛇 Mk II",
+      "seed": false
+    },
+    {
+      "term": "Revolutionary Jotunheim Resistance",
+      "category": "faction",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "约顿海姆革命抵抗组织",
+      "suggested_zh": "约顿海姆革命抵抗组织",
+      "seed": false
+    },
+    {
+      "term": "Tilbery Construction",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "蒂尔伯里建筑公司",
+      "suggested_zh": "蒂尔伯里建筑公司",
+      "seed": false
+    },
+    {
+      "term": "Titan Drive Component",
+      "category": "technology",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "泰坦驱动组件",
+      "suggested_zh": "泰坦驱动组件",
+      "seed": false
+    },
+    {
+      "term": "Trailblazer Echo",
+      "category": "ship",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "开拓者回声号",
+      "suggested_zh": "开拓者回声号",
+      "seed": false
+    },
+    {
+      "term": "Trailblazer fleet",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "开拓者舰队",
+      "suggested_zh": "开拓者舰队",
+      "seed": false
+    },
+    {
+      "term": "United Research Council",
+      "category": "organisation",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "联合研究委员会",
+      "suggested_zh": "联合研究委员会",
+      "seed": false
+    },
+    {
+      "term": "Affiliated Counter-Terrorism unit",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "联合反恐部队（Affiliated Counter-Terrorism unit）",
+      "suggested_zh": "联合反恐部队（Affiliated Counter-Terrorism unit）",
+      "seed": false
+    },
+    {
+      "term": "Aida",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "艾达号",
+      "suggested_zh": "艾达号",
+      "seed": false
+    },
+    {
+      "term": "Altair Purple Mob",
+      "category": "faction",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "牛郎星紫帮",
+      "suggested_zh": "牛郎星紫帮",
+      "seed": false
+    },
+    {
+      "term": "Autocracy of Jotunheim",
+      "category": "faction",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "约顿海姆独裁政权",
+      "suggested_zh": "约顿海姆独裁政权",
+      "seed": false
+    },
+    {
+      "term": "Brewer Corp",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "布鲁尔集团",
+      "suggested_zh": "布鲁尔集团",
+      "seed": false
+    },
+    {
+      "term": "Caustic Sink Launcher",
+      "category": "technology",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "腐蚀汇发射器",
+      "suggested_zh": "腐蚀汇发射器",
+      "seed": false
+    },
+    {
+      "term": "Cutter",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "切割者",
+      "suggested_zh": "切割者",
+      "seed": false
+    },
+    {
+      "term": "Defence Party of Nespeleve",
+      "category": "faction",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "内斯佩莱夫防务党",
+      "suggested_zh": "内斯佩莱夫防务党",
+      "seed": false
+    },
+    {
+      "term": "Detailed Surface Scanner",
+      "category": "technology",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "详细地表扫描仪",
+      "suggested_zh": "详细地表扫描仪",
+      "seed": false
+    },
+    {
+      "term": "Drake-class Carrier",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "德拉克级航母（Drake-class Carrier）",
+      "suggested_zh": "德拉克级航母（Drake-class Carrier）",
+      "seed": false
+    },
+    {
+      "term": "Free Marlinist Movement",
+      "category": "faction",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "自由马林主义运动（Free Marlinist Movement）",
+      "suggested_zh": "自由马林主义运动（Free Marlinist Movement）",
+      "seed": false
+    },
+    {
+      "term": "Glaives",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "镰刀",
+      "suggested_zh": "镰刀",
+      "seed": false
+    },
+    {
+      "term": "Hand in the Head",
+      "category": "other",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "手中之头",
+      "suggested_zh": "手中之头",
+      "seed": false
+    },
+    {
+      "term": "Imperial Cutter",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "帝国切割者",
+      "suggested_zh": "帝国切割者",
+      "seed": false
+    },
+    {
+      "term": "Joint Security Taskforce",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "联合安全特遣队",
+      "suggested_zh": "联合安全特遣队",
+      "seed": false
+    },
+    {
+      "term": "Mandalay",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "曼陀罗",
+      "suggested_zh": "曼陀罗",
+      "seed": false
+    },
+    {
+      "term": "Meene General Industries",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "米恩通用工业",
+      "suggested_zh": "米恩通用工业",
+      "seed": false
+    },
+    {
+      "term": "nav beacon",
+      "category": "technology",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "导航信标",
+      "suggested_zh": "导航信标",
+      "seed": false
+    },
+    {
+      "term": "People's Rakapila Progressive Party",
+      "category": "faction",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "拉卡皮拉人民进步党",
+      "suggested_zh": "拉卡皮拉人民进步党",
+      "seed": false
+    },
+    {
+      "term": "Secoya Emperor's Grace",
+      "category": "faction",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "塞科亚皇帝恩典",
+      "suggested_zh": "塞科亚皇帝恩典",
+      "seed": false
+    },
+    {
+      "term": "Seeker Missile Rack",
+      "category": "technology",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "追踪导弹发射架（Seeker Missile Rack）",
+      "suggested_zh": "追踪导弹发射架（Seeker Missile Rack）",
+      "seed": false
+    },
+    {
+      "term": "Sigma Summit",
+      "category": "other",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "西格玛峰会",
+      "suggested_zh": "西格玛峰会",
+      "seed": false
+    },
+    {
+      "term": "Sim Archive",
+      "category": "technology",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "模拟档案库",
+      "suggested_zh": "模拟档案库",
+      "seed": false
+    },
+    {
+      "term": "Thargoid Scout",
+      "category": "species",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "异形侦察机",
+      "suggested_zh": "异形侦察机",
+      "seed": false
+    },
+    {
+      "term": "Unknown Artefacts and Probes",
+      "category": "technology",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "未知神器与探测器",
+      "suggested_zh": "未知神器与探测器",
+      "seed": false
+    },
+    {
+      "term": "Yupini Limited",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "尤皮尼有限公司",
+      "suggested_zh": "尤皮尼有限公司",
+      "seed": false
+    },
+    {
+      "term": "Acheron Interface",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "阿刻戎接口",
+      "suggested_zh": "阿刻戎接口",
+      "seed": false
+    },
+    {
+      "term": "Allied News Service",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "联盟新闻社",
+      "suggested_zh": "联盟新闻社",
+      "seed": false
+    },
+    {
+      "term": "bounty hunting",
+      "category": "jargon",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "赏金狩猎",
+      "suggested_zh": "赏金狩猎",
+      "seed": false
+    },
+    {
+      "term": "Citizens Chronicle",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "公民纪事报",
+      "suggested_zh": "公民纪事报",
+      "seed": false
+    },
+    {
+      "term": "civil war",
+      "category": "jargon",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "内战",
+      "suggested_zh": "内战",
+      "seed": false
+    },
+    {
+      "term": "Congressional Oversight Committee",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "国会监督委员会",
+      "suggested_zh": "国会监督委员会",
+      "seed": false
+    },
+    {
+      "term": "Dervish-Foss Literary Agency",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "德尔维什-福斯文学经纪公司",
+      "suggested_zh": "德尔维什-福斯文学经纪公司",
+      "seed": false
+    },
+    {
+      "term": "Distant Worlds Initiative",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "遥远世界计划",
+      "suggested_zh": "遥远世界计划",
+      "seed": false
+    },
+    {
+      "term": "Drevlyada League",
+      "category": "faction",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "德雷夫利亚达联盟",
+      "suggested_zh": "德雷夫利亚达联盟",
+      "seed": false
+    },
+    {
+      "term": "Elite Racers",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "精英赛车手协会",
+      "suggested_zh": "精英赛车手协会",
+      "seed": false
+    },
+    {
+      "term": "famine",
+      "category": "jargon",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "饥荒",
+      "suggested_zh": "饥荒",
+      "seed": false
+    },
+    {
+      "term": "Federal Republican Party",
+      "category": "faction",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "联邦共和党",
+      "suggested_zh": "联邦共和党",
+      "seed": false
+    },
+    {
+      "term": "Galactic Welfare Trust",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "银河福利信托基金",
+      "suggested_zh": "银河福利信托基金",
+      "seed": false
+    },
+    {
+      "term": "Gateway Laboratories",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "门户实验室",
+      "suggested_zh": "门户实验室",
+      "seed": false
+    },
+    {
+      "term": "Imperial Fleet Admiral",
+      "category": "title",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "帝国舰队上将",
+      "suggested_zh": "帝国舰队上将",
+      "seed": false
+    },
+    {
+      "term": "Imperial justice system",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "帝国司法体系",
+      "suggested_zh": "帝国司法体系",
+      "seed": false
+    },
+    {
+      "term": "Kraken Shield Specialists",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "海妖护盾专家",
+      "suggested_zh": "海妖护盾专家",
+      "seed": false
+    },
+    {
+      "term": "Kuiper Mining Inc.",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "柯伊伯矿业公司",
+      "suggested_zh": "柯伊伯矿业公司",
+      "seed": false
+    },
+    {
+      "term": "Lady of the Empire",
+      "category": "title",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "帝国女爵",
+      "suggested_zh": "帝国女爵",
+      "seed": false
+    },
+    {
+      "term": "Namab Purple Brothers",
+      "category": "faction",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "纳马布紫兄弟会",
+      "suggested_zh": "纳马布紫兄弟会",
+      "seed": false
+    },
+    {
+      "term": "Old World Hustle",
+      "category": "other",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "旧世界竞速赛",
+      "suggested_zh": "旧世界竞速赛",
+      "seed": false
+    },
+    {
+      "term": "Orulas Blue Hand Gang",
+      "category": "faction",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "奥鲁拉斯蓝手帮",
+      "suggested_zh": "奥鲁拉斯蓝手帮",
+      "seed": false
+    },
+    {
+      "term": "Point Defence",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "点防御",
+      "suggested_zh": "点防御",
+      "seed": false
+    },
+    {
+      "term": "Prism Hall of Justice",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "棱镜司法大厅",
+      "suggested_zh": "棱镜司法大厅",
+      "seed": false
+    },
+    {
+      "term": "Rescue Rangers",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "救援游骑兵",
+      "suggested_zh": "救援游骑兵",
+      "seed": false
+    },
+    {
+      "term": "Task Force Athena",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "雅典娜特遣队",
+      "suggested_zh": "雅典娜特遣队",
+      "seed": false
+    },
+    {
+      "term": "Zlota Executive Council",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "兹洛塔执行委员会",
+      "suggested_zh": "兹洛塔执行委员会",
+      "seed": false
+    },
+    {
+      "term": "Galactic News",
+      "category": "organisation",
+      "articles": 768,
+      "status": "accepted",
+      "final_zh": "银河新闻",
+      "suggested_zh": "银河新闻",
+      "seed": false
+    },
+    {
+      "term": "Aegis",
+      "category": "organisation",
+      "articles": 297,
+      "status": "accepted",
+      "final_zh": "宙斯盾",
+      "suggested_zh": "埃癸斯",
+      "seed": true
+    },
+    {
+      "term": "GalNet",
+      "category": "organisation",
+      "articles": 291,
+      "status": "accepted",
+      "final_zh": "GalNet",
+      "suggested_zh": "银河系新闻",
+      "seed": true
+    },
+    {
+      "term": "Pilots’ Federation",
+      "category": "organisation",
+      "articles": 211,
+      "status": "accepted",
+      "final_zh": "飞行员联盟",
+      "suggested_zh": "飞行员联合会",
+      "seed": false
+    },
+    {
+      "term": "Vox Galactica",
+      "category": "organisation",
+      "articles": 204,
+      "status": "accepted",
+      "final_zh": "银河之声",
+      "suggested_zh": "银河之声",
+      "seed": false
+    },
+    {
+      "term": "GalNet Weekly",
+      "category": "organisation",
+      "articles": 175,
+      "status": "accepted",
+      "final_zh": "GalNet 周刊",
+      "suggested_zh": "银河网络周刊",
+      "seed": false
+    },
+    {
+      "term": "Pleiades",
+      "category": "place",
+      "articles": 163,
+      "status": "accepted",
+      "final_zh": "昴星团",
+      "suggested_zh": "昴星团",
+      "seed": true
+    },
+    {
+      "term": "vouchers",
+      "category": "jargon",
+      "articles": 152,
+      "status": "accepted",
+      "final_zh": "赏金券",
+      "suggested_zh": "凭证",
+      "seed": false
+    },
+    {
+      "term": "NMLA",
+      "category": "organisation",
+      "articles": 116,
+      "status": "accepted",
+      "final_zh": "新马林主义解放军（NMLA）",
+      "suggested_zh": "NMLA",
+      "seed": true
+    },
+    {
+      "term": "Salvation",
+      "category": "faction",
+      "articles": 96,
+      "status": "accepted",
+      "final_zh": "救赎者",
+      "suggested_zh": "救赎",
+      "seed": false
+    },
+    {
+      "term": "Archon",
+      "category": "title",
+      "articles": 86,
+      "status": "accepted",
+      "final_zh": "执政官",
+      "suggested_zh": "执政官",
+      "seed": false
+    },
+    {
+      "term": "Kumo Crew",
+      "category": "faction",
+      "articles": 84,
+      "status": "accepted",
+      "final_zh": "库莫帮",
+      "suggested_zh": "库莫帮",
+      "seed": false
+    },
+    {
+      "term": "Far God",
+      "category": "faction",
+      "articles": 83,
+      "status": "accepted",
+      "final_zh": "远神教",
+      "suggested_zh": "远神教",
+      "seed": false
+    },
+    {
+      "term": "Powerplay",
+      "category": "jargon",
+      "articles": 77,
+      "status": "accepted",
+      "final_zh": "势力博弈",
+      "suggested_zh": "势力博弈",
+      "seed": true
+    },
+    {
+      "term": "Aisling Duval",
+      "category": "person",
+      "articles": 68,
+      "status": "accepted",
+      "final_zh": "艾斯林·杜瓦尔",
+      "suggested_zh": "艾斯林·杜瓦尔",
+      "seed": true
+    },
+    {
+      "term": "Archon Delaine",
+      "category": "person",
+      "articles": 68,
+      "status": "accepted",
+      "final_zh": "阿尔康·德莱恩",
+      "suggested_zh": "阿尔康·德莱恩",
+      "seed": true
+    },
+    {
+      "term": "Azimuth Biotech",
+      "category": "organisation",
+      "articles": 65,
+      "status": "accepted",
+      "final_zh": "方位角生物科技",
+      "suggested_zh": "方位生物科技公司",
+      "seed": false
+    },
+    {
+      "term": "Proteus",
+      "category": "ship",
+      "articles": 61,
+      "status": "accepted",
+      "final_zh": "普罗透斯号",
+      "suggested_zh": "普罗透斯号",
+      "seed": false
+    },
+    {
+      "term": "Li Yong-Rui",
+      "category": "person",
+      "articles": 55,
+      "status": "accepted",
+      "final_zh": "李永瑞",
+      "suggested_zh": "李永瑞",
+      "seed": true
+    },
+    {
+      "term": "Marlinist Colonies",
+      "category": "organisation",
+      "articles": 55,
+      "status": "accepted",
+      "final_zh": "马林主义殖民地",
+      "suggested_zh": "马林主义殖民地",
+      "seed": false
+    },
+    {
+      "term": "ACT",
+      "category": "organisation",
+      "articles": 51,
+      "status": "accepted",
+      "final_zh": "联合反恐部队（ACT）",
+      "suggested_zh": "联合反恐部队（ACT）",
+      "seed": false
+    },
+    {
+      "term": "Simguru",
+      "category": "title",
+      "articles": 51,
+      "status": "accepted",
+      "final_zh": "西姆古鲁",
+      "suggested_zh": "西姆古鲁",
+      "seed": false
+    },
+    {
+      "term": "Proteus Wave",
+      "category": "technology",
+      "articles": 49,
+      "status": "accepted",
+      "final_zh": "普罗透斯波",
+      "suggested_zh": "普罗透斯波",
+      "seed": false
+    },
+    {
+      "term": "Felicia Winters",
+      "category": "person",
+      "articles": 45,
+      "status": "accepted",
+      "final_zh": "费利西亚·温特斯",
+      "suggested_zh": "费利西亚·温特斯",
+      "seed": true
+    },
+    {
+      "term": "Arissa Lavigny-Duval",
+      "category": "person",
+      "articles": 44,
+      "status": "accepted",
+      "final_zh": "阿里萨·拉维尼-杜瓦尔",
+      "suggested_zh": "阿里萨·拉维尼-杜瓦尔",
+      "seed": true
+    },
+    {
+      "term": "AX",
+      "category": "jargon",
+      "articles": 44,
+      "status": "accepted",
+      "final_zh": "反异形",
+      "suggested_zh": "反异形",
+      "seed": false
+    },
+    {
+      "term": "Proactive Detection Bureau",
+      "category": "organisation",
+      "articles": 40,
+      "status": "accepted",
+      "final_zh": "主动侦测局（PDB）",
+      "suggested_zh": "主动探测局（Proactive Detection Bureau）",
+      "seed": false
+    },
+    {
+      "term": "Thargoid Sensor",
+      "category": "technology",
+      "articles": 40,
+      "status": "accepted",
+      "final_zh": "塔族探测器",
+      "suggested_zh": "异形探测器",
+      "seed": false
+    },
+    {
+      "term": "Maelstroms",
+      "category": "jargon",
+      "articles": 36,
+      "status": "accepted",
+      "final_zh": "风暴眼",
+      "suggested_zh": "风暴眼",
+      "seed": false
+    },
+    {
+      "term": "Edmund Mahon",
+      "category": "person",
+      "articles": 34,
+      "status": "accepted",
+      "final_zh": "埃德蒙·马洪",
+      "suggested_zh": "埃德蒙·马洪",
+      "seed": true
+    },
+    {
+      "term": "Rackham Capital Investments",
+      "category": "organisation",
+      "articles": 34,
+      "status": "accepted",
+      "final_zh": "拉卡姆资本投资公司",
+      "suggested_zh": "拉卡姆资本投资公司",
+      "seed": false
+    },
+    {
+      "term": "Distant Worlds",
+      "category": "organisation",
+      "articles": 33,
+      "status": "accepted",
+      "final_zh": "“遥远世界”远征行动",
+      "suggested_zh": "远征世界",
+      "seed": false
+    },
+    {
+      "term": "Zemina Torval",
+      "category": "person",
+      "articles": 33,
+      "status": "accepted",
+      "final_zh": "泽米娜·托瓦尔",
+      "suggested_zh": "泽米娜·托瓦尔",
+      "seed": true
+    },
+    {
+      "term": "Alexandria",
+      "category": "ship",
+      "articles": 32,
+      "status": "accepted",
+      "final_zh": "亚历山大号",
+      "suggested_zh": "亚历山大号",
+      "seed": false
+    },
+    {
+      "term": "INRA",
+      "category": "organisation",
+      "articles": 30,
+      "status": "accepted",
+      "final_zh": "星际海军预备军（INRA）",
+      "suggested_zh": "星际海军预备军",
+      "seed": false
+    },
+    {
+      "term": "Denton Patreus",
+      "category": "person",
+      "articles": 29,
+      "status": "accepted",
+      "final_zh": "登顿·帕特雷乌斯",
+      "suggested_zh": "登顿·帕特雷乌斯",
+      "seed": true
+    },
+    {
+      "term": "Taurus Mining Ventures",
+      "category": "organisation",
+      "articles": 29,
+      "status": "accepted",
+      "final_zh": "金牛座矿业投资公司（Taurus Mining Ventures）",
+      "suggested_zh": "金牛座矿业投资公司（Taurus Mining Ventures）",
+      "seed": false
+    },
+    {
+      "term": "Pranav Antal",
+      "category": "person",
+      "articles": 28,
+      "status": "accepted",
+      "final_zh": "普拉纳夫·安塔尔",
+      "suggested_zh": "普拉纳夫·安塔尔",
+      "seed": true
+    },
+    {
+      "term": "Universal Cartographics",
+      "category": "organisation",
+      "articles": 28,
+      "status": "accepted",
+      "final_zh": "环宇制图",
+      "suggested_zh": "通用制图公司",
+      "seed": false
+    },
+    {
+      "term": "Sirius Gov",
+      "category": "organisation",
+      "articles": 27,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "天狼星政府",
+      "seed": false
+    },
+    {
+      "term": "Sol Today",
+      "category": "organisation",
+      "articles": 26,
+      "status": "accepted",
+      "final_zh": "太阳系日报",
+      "suggested_zh": "今日索尔",
+      "seed": false
+    },
+    {
+      "term": "Bright Sentinel",
+      "category": "ship",
+      "articles": 25,
+      "status": "accepted",
+      "final_zh": "光明哨兵号",
+      "suggested_zh": "光明哨兵号",
+      "seed": false
+    },
+    {
+      "term": "Yuri Grom",
+      "category": "person",
+      "articles": 25,
+      "status": "accepted",
+      "final_zh": "尤里·格罗姆",
+      "suggested_zh": "尤里·格罗姆",
+      "seed": true
+    },
+    {
+      "term": "Aegis Research",
+      "category": "organisation",
+      "articles": 24,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "神盾研究部",
+      "seed": false
+    },
+    {
+      "term": "Azimuth Biochemicals",
+      "category": "organisation",
+      "articles": 24,
+      "status": "accepted",
+      "final_zh": "方位角生化",
+      "suggested_zh": "方位生化公司",
+      "seed": false
+    },
+    {
+      "term": "Rewired",
+      "category": "organisation",
+      "articles": 24,
+      "status": "accepted",
+      "final_zh": "重联",
+      "suggested_zh": "Rewired 新闻源",
+      "seed": false
+    },
+    {
+      "term": "The Sovereign",
+      "category": "organisation",
+      "articles": 24,
+      "status": "accepted",
+      "final_zh": "君主报",
+      "suggested_zh": "君主报",
+      "seed": false
+    },
+    {
+      "term": "Maelstrom",
+      "category": "jargon",
+      "articles": 23,
+      "status": "accepted",
+      "final_zh": "风暴眼",
+      "suggested_zh": "风暴眼",
+      "seed": false
+    },
+    {
+      "term": "Taranis",
+      "category": "jargon",
+      "articles": 23,
+      "status": "accepted",
+      "final_zh": "塔拉尼斯",
+      "suggested_zh": "塔拉尼斯",
+      "seed": false
+    },
+    {
+      "term": "Zachary Hudson",
+      "category": "person",
+      "articles": 22,
+      "status": "accepted",
+      "final_zh": "扎卡里·哈德森",
+      "suggested_zh": "扎卡里·哈德森",
+      "seed": true
+    },
+    {
+      "term": "fleet carrier",
+      "category": "technology",
+      "articles": 21,
+      "status": "accepted",
+      "final_zh": "航空母舰",
+      "suggested_zh": "舰队母舰",
+      "seed": true
+    },
+    {
+      "term": "IISS",
+      "category": "organisation",
+      "articles": 21,
+      "status": "accepted",
+      "final_zh": "帝国内部安全局（IISS）",
+      "suggested_zh": "帝国内部安全局",
+      "seed": false
+    },
+    {
+      "term": "October Consortium",
+      "category": "organisation",
+      "articles": 19,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "十月财团",
+      "seed": false
+    },
+    {
+      "term": "Order of the Far God",
+      "category": "faction",
+      "articles": 19,
+      "status": "accepted",
+      "final_zh": "远神教团",
+      "suggested_zh": "远神教团",
+      "seed": false
+    },
+    {
+      "term": "Red Family",
+      "category": "faction",
+      "articles": 19,
+      "status": "accepted",
+      "final_zh": "红帮",
+      "suggested_zh": "红帮",
+      "seed": false
+    },
+    {
+      "term": "Interstellar Press",
+      "category": "organisation",
+      "articles": 18,
+      "status": "accepted",
+      "final_zh": "星际出版社",
+      "suggested_zh": "星际出版社",
+      "seed": false
+    },
+    {
+      "term": "Jerome Archer",
+      "category": "person",
+      "articles": 18,
+      "status": "accepted",
+      "final_zh": "杰罗姆·阿彻",
+      "suggested_zh": "杰罗姆·阿彻",
+      "seed": true
+    },
+    {
+      "term": "Buckyball Racing Club",
+      "category": "organisation",
+      "articles": 17,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "太空球赛车俱乐部",
+      "seed": false
+    },
+    {
+      "term": "Faulcon DeLacy",
+      "category": "organisation",
+      "articles": 17,
+      "status": "accepted",
+      "final_zh": "福康•帝莱希公司",
+      "suggested_zh": "福康德拉西公司",
+      "seed": false
+    },
+    {
+      "term": "Kumo Council",
+      "category": "organisation",
+      "articles": 17,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "黑云议会",
+      "seed": false
+    },
+    {
+      "term": "Marlinist Parliament",
+      "category": "organisation",
+      "articles": 17,
+      "status": "accepted",
+      "final_zh": "马林主义议会",
+      "suggested_zh": "马林主义议会（Marlinist Parliament）",
+      "seed": false
+    },
+    {
+      "term": "The Witch",
+      "category": "title",
+      "articles": 17,
+      "status": "accepted",
+      "final_zh": "女巫",
+      "suggested_zh": "女巫",
+      "seed": false
+    },
+    {
+      "term": "PDB",
+      "category": "organisation",
+      "articles": 16,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "主动侦测局（PDB）",
+      "seed": false
+    },
+    {
+      "term": "Radicoida",
+      "category": "species",
+      "articles": 16,
+      "status": "accepted",
+      "final_zh": "根形木",
+      "suggested_zh": "放射菌",
+      "seed": false
+    },
+    {
+      "term": "Dedicant",
+      "category": "ship",
+      "articles": 15,
+      "status": "accepted",
+      "final_zh": "奉献者号",
+      "suggested_zh": "奉献者号",
+      "seed": false
+    },
+    {
+      "term": "Thargoid Advocacy Project",
+      "category": "organisation",
+      "articles": 15,
+      "status": "accepted",
+      "final_zh": "塔族倡导计划",
+      "suggested_zh": "异形倡导计划",
+      "seed": false
+    },
+    {
+      "term": "The Empirical",
+      "category": "organisation",
+      "articles": 15,
+      "status": "accepted",
+      "final_zh": "经验报",
+      "suggested_zh": "经验报",
+      "seed": false
+    },
+    {
+      "term": "True Chapters",
+      "category": "faction",
+      "articles": 15,
+      "status": "accepted",
+      "final_zh": "真经会",
+      "suggested_zh": "真经会",
+      "seed": false
+    },
+    {
+      "term": "Alioth Independents",
+      "category": "faction",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "阿利奥斯独立派",
+      "suggested_zh": "阿利奥斯独立派",
+      "seed": false
+    },
+    {
+      "term": "Distant Worlds II",
+      "category": "organisation",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "第二次“遥远世界”远征",
+      "suggested_zh": "遥远世界二号",
+      "seed": false
+    },
+    {
+      "term": "Project Seraph",
+      "category": "organisation",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "炽天使计划",
+      "suggested_zh": "炽天使计划",
+      "seed": false
+    },
+    {
+      "term": "SRV",
+      "category": "technology",
+      "articles": 14,
+      "status": "accepted",
+      "final_zh": "地面侦察车",
+      "suggested_zh": "地面侦察车",
+      "seed": true
+    },
+    {
+      "term": "Hesperus",
+      "category": "ship",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "赫斯珀洛斯号",
+      "suggested_zh": "赫斯珀洛斯号（Hesperus）",
+      "seed": false
+    },
+    {
+      "term": "IHO",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "星际卫生组织（IHO）",
+      "suggested_zh": "星际卫生组织（IHO）",
+      "seed": false
+    },
+    {
+      "term": "Kingfisher",
+      "category": "ship",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "翠鸟号",
+      "suggested_zh": "翠鸟号",
+      "seed": false
+    },
+    {
+      "term": "Mk II",
+      "category": "technology",
+      "articles": 13,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "Mk II",
+      "seed": false
+    },
+    {
+      "term": "powers",
+      "category": "jargon",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "领袖",
+      "suggested_zh": "权力人物",
+      "seed": false
+    },
+    {
+      "term": "Zorgon Peterson",
+      "category": "organisation",
+      "articles": 13,
+      "status": "accepted",
+      "final_zh": "佐贡·彼得森公司",
+      "suggested_zh": "佐贡·彼得森公司",
+      "seed": false
+    },
+    {
+      "term": "Ocellus starport",
+      "category": "technology",
+      "articles": 12,
+      "status": "accepted",
+      "final_zh": "奥塞勒斯型太空港",
+      "suggested_zh": "奥塞勒斯太空港",
+      "seed": false
+    },
+    {
+      "term": "Pegasi Sentinel",
+      "category": "organisation",
+      "articles": 12,
+      "status": "accepted",
+      "final_zh": "飞马哨兵报",
+      "suggested_zh": "飞马哨兵报",
+      "seed": false
+    },
+    {
+      "term": "Autonomy",
+      "category": "faction",
+      "articles": 11,
+      "status": "accepted",
+      "final_zh": "自治会",
+      "suggested_zh": "自治会",
+      "seed": false
+    },
+    {
+      "term": "Frontline",
+      "category": "organisation",
+      "articles": 11,
+      "status": "accepted",
+      "final_zh": "前线解决方案公司",
+      "suggested_zh": "前线解决方案公司",
+      "seed": false
+    },
+    {
+      "term": "Hudson Contravention",
+      "category": "jargon",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "哈德逊修正案",
+      "seed": false
+    },
+    {
+      "term": "Old Worlds Gazette",
+      "category": "organisation",
+      "articles": 11,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "旧世界公报",
+      "seed": false
+    },
+    {
+      "term": "Safeguard Interstellar",
+      "category": "organisation",
+      "articles": 11,
+      "status": "accepted",
+      "final_zh": "护卫星际",
+      "suggested_zh": "护卫星际",
+      "seed": false
+    },
+    {
+      "term": "Unchain",
+      "category": "organisation",
+      "articles": 11,
+      "status": "accepted",
+      "final_zh": "解锁会",
+      "suggested_zh": "解锁会",
+      "seed": false
+    },
+    {
+      "term": "Angeli Imperial",
+      "category": "faction",
+      "articles": 10,
+      "status": "accepted",
+      "final_zh": "安杰利帝国派",
+      "suggested_zh": "安杰利帝国派",
+      "seed": false
+    },
+    {
+      "term": "Federal Attorney’s Office",
+      "category": "organisation",
+      "articles": 10,
+      "status": "accepted",
+      "final_zh": "联邦检察署",
+      "suggested_zh": "联邦检察署",
+      "seed": false
+    },
+    {
+      "term": "Landgrave",
+      "category": "title",
+      "articles": 10,
+      "status": "accepted",
+      "final_zh": "领地伯爵（Landgrave）",
+      "suggested_zh": "领地伯爵（Landgrave）",
+      "seed": false
+    },
+    {
+      "term": "Testament",
+      "category": "ship",
+      "articles": 10,
+      "status": "accepted",
+      "final_zh": "圣约号",
+      "suggested_zh": "圣约号（Testament）",
+      "seed": false
+    },
+    {
+      "term": "Asp",
+      "category": "ship",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "Asp",
+      "seed": false
+    },
+    {
+      "term": "Ceremonial Heike Tea",
+      "category": "technology",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "仪式用平家茶",
+      "seed": false
+    },
+    {
+      "term": "Corsair",
+      "category": "ship",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "海盗级",
+      "suggested_zh": "海盗船",
+      "seed": false
+    },
+    {
+      "term": "Lords of Restoration",
+      "category": "organisation",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "复辟勋爵团",
+      "suggested_zh": "复辟勋爵团",
+      "seed": false
+    },
+    {
+      "term": "Nakato Kaine",
+      "category": "person",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "纳卡托·凯恩",
+      "suggested_zh": "纳卡托·凯恩",
+      "seed": true
+    },
+    {
+      "term": "Sirius Atmospherics",
+      "category": "organisation",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "天狼星大气公司",
+      "suggested_zh": "天狼星大气公司",
+      "seed": false
+    },
+    {
+      "term": "Thargoid pulse neutraliser",
+      "category": "technology",
+      "articles": 9,
+      "status": "accepted",
+      "final_zh": "塔族脉冲中和器",
+      "suggested_zh": "异星脉冲中和器",
+      "seed": false
+    },
+    {
+      "term": "Wreaken",
+      "category": "organisation",
+      "articles": 9,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "雷肯",
+      "seed": false
+    },
+    {
+      "term": "Accords",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "协定",
+      "seed": false
+    },
+    {
+      "term": "Chariot of Rhea",
+      "category": "ship",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "瑞亚战车号",
+      "suggested_zh": "瑞亚战车号",
+      "seed": false
+    },
+    {
+      "term": "Cocijo",
+      "category": "jargon",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "科西霍",
+      "seed": false
+    },
+    {
+      "term": "Fire Lotus Coalition",
+      "category": "faction",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "火莲联盟",
+      "suggested_zh": "火莲联盟",
+      "seed": false
+    },
+    {
+      "term": "First Apostle",
+      "category": "title",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "第一使徒",
+      "suggested_zh": "第一使徒",
+      "seed": false
+    },
+    {
+      "term": "ICE",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "ICE",
+      "seed": false
+    },
+    {
+      "term": "October Accord",
+      "category": "organisation",
+      "articles": 8,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "十月协定",
+      "seed": false
+    },
+    {
+      "term": "Paresa News Network",
+      "category": "organisation",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "帕雷萨新闻网",
+      "suggested_zh": "帕雷萨新闻网",
+      "seed": false
+    },
+    {
+      "term": "The Tau Ceti Journal",
+      "category": "organisation",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "鲸鱼座τ",
+      "suggested_zh": "鲸鱼座τ journal",
+      "seed": false
+    },
+    {
+      "term": "Vodel",
+      "category": "organisation",
+      "articles": 8,
+      "status": "accepted",
+      "final_zh": "沃德尔",
+      "suggested_zh": "沃德尔",
+      "seed": false
+    },
+    {
+      "term": "Arch-Corsair",
+      "category": "title",
+      "articles": 7,
+      "status": "accepted",
+      "final_zh": "大海盗",
+      "suggested_zh": "大海盗",
+      "seed": false
+    },
+    {
+      "term": "Diamondback Explorer",
+      "category": "ship",
+      "articles": 7,
+      "status": "accepted",
+      "final_zh": "响尾蛇探索者",
+      "suggested_zh": "响尾蛇探索者",
+      "seed": false
+    },
+    {
+      "term": "Exogene Sciences",
+      "category": "organisation",
+      "articles": 7,
+      "status": "accepted",
+      "final_zh": "异源科学",
+      "suggested_zh": "异源科学",
+      "seed": false
+    },
+    {
+      "term": "performance enhancers",
+      "category": "other",
+      "articles": 7,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "性能增强剂",
+      "seed": false
+    },
+    {
+      "term": "Turner Research Group",
+      "category": "organisation",
+      "articles": 7,
+      "status": "accepted",
+      "final_zh": "特纳研究集团",
+      "suggested_zh": "特纳研究集团",
+      "seed": false
+    },
+    {
+      "term": "Vista Genomics",
+      "category": "organisation",
+      "articles": 7,
+      "status": "accepted",
+      "final_zh": "远景基因公司",
+      "suggested_zh": "远景基因组公司",
+      "seed": false
+    },
+    {
+      "term": "Dukes of Mikunn",
+      "category": "faction",
+      "articles": 6,
+      "status": "accepted",
+      "final_zh": "米昆公爵团",
+      "suggested_zh": "米昆公爵团",
+      "seed": false
+    },
+    {
+      "term": "Engineer",
+      "category": "jargon",
+      "articles": 6,
+      "status": "accepted",
+      "final_zh": "工程师",
+      "suggested_zh": "工程师",
+      "seed": true
+    },
+    {
+      "term": "Frontline Solutions",
+      "category": "organisation",
+      "articles": 6,
+      "status": "accepted",
+      "final_zh": "前线解决方案公司",
+      "suggested_zh": "前线解决方案公司",
+      "seed": false
+    },
+    {
+      "term": "Independent Commission for Market Equality",
+      "category": "organisation",
+      "articles": 6,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "独立市场平等委员会",
+      "seed": false
+    },
+    {
+      "term": "non-aggression pact",
+      "category": "organisation",
+      "articles": 6,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "互不侵犯条约",
+      "seed": false
+    },
+    {
+      "term": "Operation Tyndareus",
+      "category": "organisation",
+      "articles": 6,
+      "status": "accepted",
+      "final_zh": "廷达瑞俄斯行动",
+      "suggested_zh": "廷达瑞俄斯行动",
+      "seed": false
+    },
+    {
+      "term": "Perdition",
+      "category": "ship",
+      "articles": 6,
+      "status": "accepted",
+      "final_zh": "永罚号（Perdition）",
+      "suggested_zh": "永罚号（Perdition）",
+      "seed": false
+    },
+    {
+      "term": "Black Flight",
+      "category": "organisation",
+      "articles": 5,
+      "status": "accepted",
+      "final_zh": "黑色飞行队",
+      "suggested_zh": "黑色飞行队",
+      "seed": false
+    },
+    {
+      "term": "Distant Worlds 3",
+      "category": "organisation",
+      "articles": 5,
+      "status": "accepted",
+      "final_zh": "第三次“遥远世界”远征",
+      "suggested_zh": "远征世界三号",
+      "seed": false
+    },
+    {
+      "term": "Esuseku Caviar",
+      "category": "technology",
+      "articles": 5,
+      "status": "accepted",
+      "final_zh": "埃苏塞库鱼子酱",
+      "suggested_zh": "埃苏塞库鱼子酱",
+      "seed": false
+    },
+    {
+      "term": "Kumiho Sky",
+      "category": "ship",
+      "articles": 5,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "九尾狐天空号",
+      "seed": false
+    },
+    {
+      "term": "Panther Clipper",
+      "category": "ship",
+      "articles": 5,
+      "status": "accepted",
+      "final_zh": "黑豹快船级",
+      "suggested_zh": "豹式快船",
+      "seed": false
+    },
+    {
+      "term": "Alliance Expeditionary Pact",
+      "category": "organisation",
+      "articles": 4,
+      "status": "accepted",
+      "final_zh": "联盟远征协定",
+      "suggested_zh": "联盟远征协定",
+      "seed": false
+    },
+    {
+      "term": "Citizens’ Chronicle",
+      "category": "organisation",
+      "articles": 4,
+      "status": "accepted",
+      "final_zh": "公民纪事报",
+      "suggested_zh": "公民纪事报",
+      "seed": false
+    },
+    {
+      "term": "Deep Space Surveys",
+      "category": "organisation",
+      "articles": 4,
+      "status": "accepted",
+      "final_zh": "深空勘测局",
+      "suggested_zh": "深空勘测局",
+      "seed": false
+    },
+    {
+      "term": "El Centinela Cadejo",
+      "category": "ship",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "哨兵卡德霍号",
+      "seed": false
+    },
+    {
+      "term": "Eurybia Blue Mafia",
+      "category": "faction",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "欧律比亚蓝帮",
+      "seed": false
+    },
+    {
+      "term": "Federal Commerce Authority",
+      "category": "organisation",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "联邦商业管理局",
+      "seed": false
+    },
+    {
+      "term": "Jupiter’s Wrath",
+      "category": "faction",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "木星之怒",
+      "seed": false
+    },
+    {
+      "term": "military grade fabrics",
+      "category": "other",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "军用级织物",
+      "seed": false
+    },
+    {
+      "term": "Oath of Tyndareus",
+      "category": "ship",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "廷达瑞俄斯誓言号",
+      "seed": false
+    },
+    {
+      "term": "outpost",
+      "category": "jargon",
+      "articles": 4,
+      "status": "accepted",
+      "final_zh": "前哨站",
+      "suggested_zh": "前哨站",
+      "seed": true
+    },
+    {
+      "term": "Praetorian Guard",
+      "category": "organisation",
+      "articles": 4,
+      "status": "accepted",
+      "final_zh": "禁卫军",
+      "suggested_zh": "禁卫军",
+      "seed": false
+    },
+    {
+      "term": "Republic of Achenar",
+      "category": "faction",
+      "articles": 4,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "阿切纳尔共和国",
+      "seed": false
+    },
+    {
+      "term": "Supercruise Overcharge",
+      "category": "technology",
+      "articles": 4,
+      "status": "accepted",
+      "final_zh": "超巡加速（SCO）",
+      "suggested_zh": "超空间巡航过载",
+      "seed": false
+    },
+    {
+      "term": "Advanced Multi-cannon",
+      "category": "technology",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "高级多管炮",
+      "seed": false
+    },
+    {
+      "term": "Aganippe Rush",
+      "category": "technology",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "阿甘尼佩激流",
+      "seed": false
+    },
+    {
+      "term": "Anaconda Mk II",
+      "category": "ship",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "II 型巨蟒级",
+      "suggested_zh": "Anaconda Mk II",
+      "seed": false
+    },
+    {
+      "term": "AXI",
+      "category": "organisation",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "AXI",
+      "seed": false
+    },
+    {
+      "term": "Caspian Explorer",
+      "category": "ship",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "里海探索者级",
+      "suggested_zh": "里海探索者",
+      "seed": false
+    },
+    {
+      "term": "Duduseklis Empire League",
+      "category": "faction",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "杜杜塞克利斯帝国联盟",
+      "seed": false
+    },
+    {
+      "term": "Indra",
+      "category": "jargon",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "因陀罗",
+      "suggested_zh": "因陀罗",
+      "seed": false
+    },
+    {
+      "term": "Kamadhenu Medipure",
+      "category": "organisation",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "Kamadhenu 医疗净化公司",
+      "seed": false
+    },
+    {
+      "term": "Keltim Empire League",
+      "category": "faction",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "凯尔廷帝国联盟",
+      "suggested_zh": "凯尔廷帝国联盟",
+      "seed": false
+    },
+    {
+      "term": "Kestrel",
+      "category": "ship",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "游隼级",
+      "suggested_zh": "游隼",
+      "seed": false
+    },
+    {
+      "term": "Live Hecate Sea Worms",
+      "category": "technology",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "活体赫卡忒海虫",
+      "suggested_zh": "活体赫卡忒海虫",
+      "seed": false
+    },
+    {
+      "term": "Lynx Highliner",
+      "category": "ship",
+      "articles": 3,
+      "status": "pending",
+      "final_zh": "猞猁高级客轮",
+      "suggested_zh": "猞猁高级客轮",
+      "seed": false
+    },
+    {
+      "term": "megaship",
+      "category": "jargon",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "巨舰",
+      "suggested_zh": "巨舰",
+      "seed": true
+    },
+    {
+      "term": "Onion Head",
+      "category": "technology",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "洋葱头",
+      "seed": false
+    },
+    {
+      "term": "Pact",
+      "category": "organisation",
+      "articles": 3,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "互不侵犯条约",
+      "seed": false
+    },
+    {
+      "term": "Radicoida unica",
+      "category": "species",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "独特根形木",
+      "suggested_zh": "奇异放射菌",
+      "seed": false
+    },
+    {
+      "term": "Rhino",
+      "category": "technology",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "犀牛型",
+      "suggested_zh": "犀牛",
+      "seed": false
+    },
+    {
+      "term": "Type-11 Prospector",
+      "category": "ship",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "11 型勘探者",
+      "suggested_zh": "11型勘探者",
+      "seed": false
+    },
+    {
+      "term": "Witch Head Enclave",
+      "category": "faction",
+      "articles": 3,
+      "status": "accepted",
+      "final_zh": "女巫头飞地",
+      "suggested_zh": "女巫头飞地",
+      "seed": false
+    },
+    {
+      "term": "Cemiess Empire Party",
+      "category": "faction",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "塞米斯帝国党",
+      "seed": false
+    },
+    {
+      "term": "Colonisation contacts",
+      "category": "organisation",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "殖民中介",
+      "suggested_zh": "殖民联络人",
+      "seed": false
+    },
+    {
+      "term": "Dhan Empire League",
+      "category": "faction",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "丹帝国联盟",
+      "seed": false
+    },
+    {
+      "term": "Dodec",
+      "category": "technology",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "十二面体空间站",
+      "suggested_zh": "十二面体空间站",
+      "seed": false
+    },
+    {
+      "term": "DSS",
+      "category": "organisation",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "深空勘测局（DSS）",
+      "suggested_zh": "深空勘测局",
+      "seed": false
+    },
+    {
+      "term": "Federal Navy Engineering Corps",
+      "category": "organisation",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "联邦海军工程兵团",
+      "suggested_zh": "联邦海军工程兵团",
+      "seed": false
+    },
+    {
+      "term": "Fionn Liberals",
+      "category": "faction",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "菲恩自由派",
+      "seed": false
+    },
+    {
+      "term": "Hogan-class",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "霍根级",
+      "suggested_zh": "霍根级",
+      "seed": false
+    },
+    {
+      "term": "Human Tech Broker",
+      "category": "organisation",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "出售人类科技的技术中介",
+      "suggested_zh": "人类科技经纪人",
+      "seed": false
+    },
+    {
+      "term": "jump satellites",
+      "category": "technology",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "跃迁卫星",
+      "seed": false
+    },
+    {
+      "term": "Kessel Run",
+      "category": "jargon",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "凯塞尔航线",
+      "suggested_zh": "凯塞尔航线",
+      "seed": false
+    },
+    {
+      "term": "L.Y.S Corp",
+      "category": "faction",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "L.Y.S公司",
+      "seed": false
+    },
+    {
+      "term": "Leigong",
+      "category": "jargon",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "雷公",
+      "suggested_zh": "雷公",
+      "seed": false
+    },
+    {
+      "term": "LTT 1935 Confederacy",
+      "category": "faction",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "LTT 1935邦联",
+      "seed": false
+    },
+    {
+      "term": "Margrave",
+      "category": "title",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "边疆伯爵（Margrave）",
+      "seed": false
+    },
+    {
+      "term": "Mk II Biological Scanner",
+      "category": "technology",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "Mk II 生物扫描仪",
+      "seed": false
+    },
+    {
+      "term": "Motrona Experience Jelly",
+      "category": "technology",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "莫特罗纳体验果冻",
+      "seed": false
+    },
+    {
+      "term": "Nomad",
+      "category": "ship",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "游牧者级",
+      "suggested_zh": "游牧者",
+      "seed": false
+    },
+    {
+      "term": "Omega Merchant Command",
+      "category": "organisation",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "欧米伽商人指挥部",
+      "seed": false
+    },
+    {
+      "term": "Omega Mining Operation",
+      "category": "organisation",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "欧米伽矿业行动",
+      "seed": false
+    },
+    {
+      "term": "Oya",
+      "category": "jargon",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "奥亚",
+      "suggested_zh": "奥亚",
+      "seed": false
+    },
+    {
+      "term": "Panther Clipper Mk II",
+      "category": "ship",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "II 型黑豹快船",
+      "suggested_zh": "豹式快船 Mk II",
+      "seed": false
+    },
+    {
+      "term": "Regulatory State of Ackwada",
+      "category": "faction",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "阿克瓦达管制国",
+      "seed": false
+    },
+    {
+      "term": "SRV Rhino",
+      "category": "technology",
+      "articles": 2,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "SRV 犀牛",
+      "seed": false
+    },
+    {
+      "term": "TAP",
+      "category": "organisation",
+      "articles": 2,
+      "status": "accepted",
+      "final_zh": "塔族倡导计划（TAP）",
+      "suggested_zh": "异形倡导计划（TAP）",
+      "seed": false
+    },
+    {
+      "term": "Wreaken Corporation",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "雷肯集团",
+      "suggested_zh": "雷肯集团",
+      "seed": false
+    },
+    {
+      "term": "Wreaken Mining",
+      "category": "organisation",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "雷肯矿业",
+      "suggested_zh": "雷肯矿业",
+      "seed": false
+    },
+    {
+      "term": "Zero Squared",
+      "category": "ship",
+      "articles": 2,
+      "status": "pending",
+      "final_zh": "零平方",
+      "suggested_zh": "零平方",
+      "seed": false
+    },
+    {
+      "term": "Agronomic Treatment",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "农艺治疗剂",
+      "suggested_zh": "农艺治疗剂",
+      "seed": false
+    },
+    {
+      "term": "Beyond Top Secret",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "绝密之外",
+      "suggested_zh": "绝密之外",
+      "seed": false
+    },
+    {
+      "term": "Copperhead",
+      "category": "ship",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "铜头蛇",
+      "suggested_zh": "铜头蛇",
+      "seed": false
+    },
+    {
+      "term": "Dodec Station",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "十二面体空间站",
+      "suggested_zh": "十二面体空间站",
+      "seed": false
+    },
+    {
+      "term": "Duval banner",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "杜瓦尔旗帜",
+      "suggested_zh": "杜瓦尔旗帜",
+      "seed": false
+    },
+    {
+      "term": "DW3",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "远征世界三号",
+      "suggested_zh": "远征世界三号",
+      "seed": false
+    },
+    {
+      "term": "Emissions Sink Stabiliser",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "排放池稳定器",
+      "suggested_zh": "排放池稳定器",
+      "seed": false
+    },
+    {
+      "term": "Eternal Vigilance",
+      "category": "ship",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "永恒警戒号",
+      "suggested_zh": "永恒警戒号",
+      "seed": false
+    },
+    {
+      "term": "Homeland Scientific Council",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "homeland 科学委员会",
+      "suggested_zh": "homeland 科学委员会",
+      "seed": false
+    },
+    {
+      "term": "Javelin",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "标枪",
+      "suggested_zh": "标枪",
+      "seed": false
+    },
+    {
+      "term": "Lance XG",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "长枪XG",
+      "suggested_zh": "长枪XG",
+      "seed": false
+    },
+    {
+      "term": "Lave Fortune Organization",
+      "category": "faction",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "拉维财富组织",
+      "suggested_zh": "拉维财富组织",
+      "seed": false
+    },
+    {
+      "term": "Manifest Scan Neutraliser",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "货单扫描中和器",
+      "suggested_zh": "货单扫描中和器",
+      "seed": false
+    },
+    {
+      "term": "Mining Multi-Limpet Controller",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "采矿多无人机控制器",
+      "suggested_zh": "采矿多无人机控制器",
+      "seed": false
+    },
+    {
+      "term": "Mk II Class Passenger Cabins",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "Mk II 级客舱",
+      "suggested_zh": "Mk II 级客舱",
+      "seed": false
+    },
+    {
+      "term": "Mk II Plasma Shock Accelerator",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "Mk II 等离子冲击加速器",
+      "suggested_zh": "Mk II 等离子冲击加速器",
+      "seed": false
+    },
+    {
+      "term": "Mk II Sensor",
+      "category": "technology",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "Mk II 传感器",
+      "suggested_zh": "Mk II 传感器",
+      "seed": false
+    },
+    {
+      "term": "On/Off Switch",
+      "category": "organisation",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "开关频道",
+      "suggested_zh": "开关频道",
+      "seed": false
+    },
+    {
+      "term": "Rescue Megaship",
+      "category": "ship",
+      "articles": 1,
+      "status": "pending",
+      "final_zh": "救援巨型飞船",
+      "suggested_zh": "救援巨型飞船",
+      "seed": false
+    },
+    {
+      "term": "Strategic Defence Pact",
+      "category": "organisation",
+      "articles": 1,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "战略防御协定",
+      "seed": false
+    },
+    {
+      "term": "Strength of Purpose",
+      "category": "faction",
+      "articles": 1,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "意志之力",
+      "seed": false
+    },
+    {
+      "term": "The Imperial Group under the Patronage of Senator Patreus",
+      "category": "faction",
+      "articles": 1,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "帕特雷乌斯议员赞助下的帝国集团",
+      "seed": false
+    },
+    {
+      "term": "Tier 3 starport",
+      "category": "technology",
+      "articles": 1,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "三级星港",
+      "seed": false
+    },
+    {
+      "term": "Trident",
+      "category": "technology",
+      "articles": 1,
+      "status": "rejected",
+      "final_zh": null,
+      "suggested_zh": "三叉戟",
+      "seed": false
+    },
+    {
+      "term": "UGT",
+      "category": "jargon",
+      "articles": 1,
+      "status": "accepted",
+      "final_zh": "银河通用时间",
+      "suggested_zh": "通用格林尼治时间",
+      "seed": false
+    },
+    {
+      "term": "XSF",
+      "category": "organisation",
+      "articles": 1,
+      "status": "accepted",
+      "final_zh": "异形打击部队（XSF）",
+      "suggested_zh": "XSF",
+      "seed": false
+    }
+  ]
+}

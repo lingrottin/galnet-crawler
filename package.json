@@ -1,0 +1,41 @@
+{
+  "name": "galnet-crawl",
+  "version": "1.0.0",
+  "description": "Elite Dangerous GalNet archive crawler and translator",
+  "scripts": {
+    "index": "node years_index.ts",
+    "aggregate": "node aggregate.ts",
+    "images": "node images.ts",
+    "crawl": "node page.ts",
+    "no-images": "node no_images.ts",
+    "build": "node years_index.ts && node aggregate.ts && node images.ts && node page.ts && node no_images.ts",
+    "test": "node tools/hashtest.ts",
+    "cost": "node tools/cost.ts",
+    "glossary:extract": "node glossary/extract.ts",
+    "glossary:sample": "node glossary/sample.ts",
+    "glossary:discover": "node glossary/discover.ts",
+    "glossary:merge": "node glossary/merge.ts",
+    "glossary": "node glossary/extract.ts && node glossary/sample.ts && node glossary/discover.ts && node glossary/merge.ts",
+    "glossary:final": "node glossary/finalize.ts",
+    "glossary:md": "node tools/glossary_md.ts",
+    "translate": "node --env-file=glossary/.env translate/run.ts"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0",
+  "type": "module",
+  "dependencies": {
+    "linkedom": "^0.18.15",
+    "turndown": "^7.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/turndown": "^5.0.6",
+    "gpt-tokenizer": "^4.1.2"
+  }
+}

@@ -1,0 +1,3663 @@
+{
+  "generated_at": "2026-12-13T01:31:09.875Z",
+  "source_review": "glossary-review.json",
+  "source_review_generated_at": "2026-12-13T00:28:39.835Z",
+  "counts": {
+    "reviewed": 494,
+    "accepted": 228,
+    "rejected": 125,
+    "pending": 141,
+    "glossary_entries": 263,
+    "with_aliases": 283
+  },
+  "terms": [
+    {
+      "term": "Galactic News",
+      "zh": "银河新闻",
+      "category": "organisation",
+      "articles": 768,
+      "yearSpread": 3,
+      "firstYear": 3302,
+      "lastYear": 3304,
+      "aliases": []
+    },
+    {
+      "term": "Empire",
+      "zh": "帝国",
+      "category": "faction",
+      "articles": 586,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "minor factions",
+      "zh": "次级势力",
+      "category": "jargon",
+      "articles": 586,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Thargoid",
+      "zh": "塔族",
+      "category": "species",
+      "articles": 573,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": [
+        "Thargoids"
+      ]
+    },
+    {
+      "term": "Alliance",
+      "zh": "联盟",
+      "category": "faction",
+      "articles": 492,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Federation",
+      "zh": "联邦",
+      "category": "faction",
+      "articles": 448,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Commander",
+      "zh": "指挥官",
+      "category": "title",
+      "articles": 303,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Aegis",
+      "zh": "宙斯盾",
+      "category": "organisation",
+      "articles": 297,
+      "yearSpread": 9,
+      "firstYear": 3303,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "GalNet",
+      "zh": "GalNet",
+      "category": "organisation",
+      "articles": 291,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "President",
+      "zh": "总统",
+      "category": "title",
+      "articles": 256,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Senator",
+      "zh": "参议员",
+      "category": "title",
+      "articles": 247,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Pilots’ Federation",
+      "zh": "飞行员联盟",
+      "category": "organisation",
+      "articles": 211,
+      "yearSpread": 7,
+      "firstYear": 3305,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Emperor",
+      "zh": "皇帝",
+      "category": "title",
+      "articles": 210,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Pilots Federation",
+      "zh": "飞行员联盟",
+      "category": "organisation",
+      "articles": 208,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Vox Galactica",
+      "zh": "银河之声",
+      "category": "organisation",
+      "articles": 204,
+      "yearSpread": 9,
+      "firstYear": 3304,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "GalNet Weekly",
+      "zh": "GalNet 周刊",
+      "category": "organisation",
+      "articles": 175,
+      "yearSpread": 2,
+      "firstYear": 3301,
+      "lastYear": 3302,
+      "aliases": []
+    },
+    {
+      "term": "Princess",
+      "zh": "公主",
+      "category": "title",
+      "articles": 175,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Commanders",
+      "zh": "指挥官",
+      "category": "jargon",
+      "articles": 169,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Pleiades",
+      "zh": "昴星团",
+      "category": "place",
+      "articles": 163,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "vouchers",
+      "zh": "赏金券",
+      "category": "jargon",
+      "articles": 152,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Sirius Corporation",
+      "zh": "天狼星公司",
+      "category": "organisation",
+      "articles": 151,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Community Goal",
+      "zh": "社区目标",
+      "category": "jargon",
+      "articles": 146,
+      "yearSpread": 3,
+      "firstYear": 3302,
+      "lastYear": 3304,
+      "aliases": []
+    },
+    {
+      "term": "Federal Times",
+      "zh": "联邦时报",
+      "category": "organisation",
+      "articles": 126,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "credit",
+      "zh": "信用点",
+      "category": "jargon",
+      "articles": 125,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Federal Navy",
+      "zh": "联邦海军",
+      "category": "organisation",
+      "articles": 122,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Prime Minister",
+      "zh": "首相",
+      "category": "title",
+      "articles": 122,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Guardian",
+      "zh": "守护者",
+      "category": "species",
+      "articles": 119,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": [
+        "Guardians"
+      ]
+    },
+    {
+      "term": "NMLA",
+      "zh": "新马林主义解放军（NMLA）",
+      "category": "organisation",
+      "articles": 116,
+      "yearSpread": 5,
+      "firstYear": 3306,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Sol",
+      "zh": "太阳系",
+      "category": "place",
+      "articles": 111,
+      "yearSpread": 11,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "starport",
+      "zh": "星港",
+      "category": "jargon",
+      "articles": 99,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Salvation",
+      "zh": "救赎者",
+      "category": "faction",
+      "articles": 96,
+      "yearSpread": 4,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Congress",
+      "zh": "联邦国会",
+      "category": "organisation",
+      "articles": 95,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Colonia",
+      "zh": "科洛尼亚区",
+      "category": "place",
+      "articles": 94,
+      "yearSpread": 9,
+      "firstYear": 3302,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Federal Intelligence Agency",
+      "zh": "联邦情报局（FIA）",
+      "category": "organisation",
+      "articles": 88,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Archon",
+      "zh": "执政官",
+      "category": "title",
+      "articles": 86,
+      "yearSpread": 10,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Kumo Crew",
+      "zh": "库莫帮",
+      "category": "faction",
+      "articles": 84,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Far God",
+      "zh": "远神教",
+      "category": "faction",
+      "articles": 83,
+      "yearSpread": 5,
+      "firstYear": 3304,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Senate",
+      "zh": "帝国参议院",
+      "category": "organisation",
+      "articles": 81,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Marlinist",
+      "zh": "马林主义",
+      "category": "jargon",
+      "articles": 79,
+      "yearSpread": 4,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": [
+        "Marlinists"
+      ]
+    },
+    {
+      "term": "Imperial Herald",
+      "zh": "帝国先驱报",
+      "category": "organisation",
+      "articles": 77,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Powerplay",
+      "zh": "势力博弈",
+      "category": "jargon",
+      "articles": 77,
+      "yearSpread": 4,
+      "firstYear": 3302,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "bounty",
+      "zh": "赏金",
+      "category": "jargon",
+      "articles": 76,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Aisling Duval",
+      "zh": "艾斯林·杜瓦尔",
+      "category": "person",
+      "articles": 68,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Defence Force",
+      "zh": "联盟防卫军",
+      "category": "organisation",
+      "articles": 68,
+      "yearSpread": 10,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Archon Delaine",
+      "zh": "阿尔康·德莱恩",
+      "category": "person",
+      "articles": 68,
+      "yearSpread": 10,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Azimuth Biotech",
+      "zh": "方位角生物科技",
+      "category": "organisation",
+      "articles": 65,
+      "yearSpread": 3,
+      "firstYear": 3308,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Assembly",
+      "zh": "联盟议会",
+      "category": "organisation",
+      "articles": 64,
+      "yearSpread": 7,
+      "firstYear": 3302,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Navy",
+      "zh": "帝国海军",
+      "category": "organisation",
+      "articles": 61,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Proteus",
+      "zh": "普罗透斯号",
+      "category": "ship",
+      "articles": 61,
+      "yearSpread": 5,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Neo-Marlinist",
+      "zh": "新马林主义",
+      "category": "jargon",
+      "articles": 60,
+      "yearSpread": 4,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Nova Imperium",
+      "zh": "新星帝国",
+      "category": "faction",
+      "articles": 59,
+      "yearSpread": 6,
+      "firstYear": 3304,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Starship One",
+      "zh": "星舰一号",
+      "category": "ship",
+      "articles": 59,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Chancellor",
+      "zh": "总理",
+      "category": "title",
+      "articles": 58,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Core Dynamics",
+      "zh": "核心动力",
+      "category": "organisation",
+      "articles": 56,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Li Yong-Rui",
+      "zh": "李永瑞",
+      "category": "person",
+      "articles": 55,
+      "yearSpread": 10,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Marlinist Colonies",
+      "zh": "马林主义殖民地",
+      "category": "organisation",
+      "articles": 55,
+      "yearSpread": 4,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Assembly",
+      "zh": "联盟议会",
+      "category": "organisation",
+      "articles": 54,
+      "yearSpread": 10,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Federal President",
+      "zh": "联邦总统",
+      "category": "title",
+      "articles": 53,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "ACT",
+      "zh": "联合反恐部队（ACT）",
+      "category": "organisation",
+      "articles": 51,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Emperor's Dawn",
+      "zh": "皇帝黎明",
+      "category": "faction",
+      "articles": 51,
+      "yearSpread": 2,
+      "firstYear": 3301,
+      "lastYear": 3302,
+      "aliases": []
+    },
+    {
+      "term": "Simguru",
+      "zh": "西姆古鲁",
+      "category": "title",
+      "articles": 51,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Titan",
+      "zh": "泰坦",
+      "category": "technology",
+      "articles": 50,
+      "yearSpread": 4,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": [
+        "Titans"
+      ]
+    },
+    {
+      "term": "FIA",
+      "zh": "联邦情报局（FIA）",
+      "category": "organisation",
+      "articles": 49,
+      "yearSpread": 6,
+      "firstYear": 3304,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Proteus Wave",
+      "zh": "普罗透斯波",
+      "category": "technology",
+      "articles": 49,
+      "yearSpread": 4,
+      "firstYear": 3308,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Tribune",
+      "zh": "联盟论坛报",
+      "category": "organisation",
+      "articles": 48,
+      "yearSpread": 10,
+      "firstYear": 3302,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Felicia Winters",
+      "zh": "费利西亚·温特斯",
+      "category": "person",
+      "articles": 45,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Arissa Lavigny-Duval",
+      "zh": "阿里萨·拉维尼-杜瓦尔",
+      "category": "person",
+      "articles": 44,
+      "yearSpread": 12,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "AX",
+      "zh": "反异形",
+      "category": "jargon",
+      "articles": 44,
+      "yearSpread": 7,
+      "firstYear": 3303,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Unknown-Artefact",
+      "zh": "未知神器",
+      "category": "technology",
+      "articles": 44,
+      "yearSpread": 2,
+      "firstYear": 3302,
+      "lastYear": 3303,
+      "aliases": []
+    },
+    {
+      "term": "Unknown Artefacts",
+      "zh": "未知神器",
+      "category": "technology",
+      "articles": 43,
+      "yearSpread": 3,
+      "firstYear": 3301,
+      "lastYear": 3303,
+      "aliases": []
+    },
+    {
+      "term": "Council of Admirals",
+      "zh": "海军上将委员会",
+      "category": "organisation",
+      "articles": 40,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Galactic Summit",
+      "zh": "银河峰会",
+      "category": "organisation",
+      "articles": 40,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Proactive Detection Bureau",
+      "zh": "主动侦测局（PDB）",
+      "category": "organisation",
+      "articles": 40,
+      "yearSpread": 5,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Thargoid Sensor",
+      "zh": "塔族探测器",
+      "category": "technology",
+      "articles": 40,
+      "yearSpread": 2,
+      "firstYear": 3303,
+      "lastYear": 3304,
+      "aliases": []
+    },
+    {
+      "term": "Colonia Council",
+      "zh": "科洛尼亚议会",
+      "category": "organisation",
+      "articles": 38,
+      "yearSpread": 5,
+      "firstYear": 3302,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Brewer Corporation",
+      "zh": "布鲁尔公司",
+      "category": "organisation",
+      "articles": 37,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Senate",
+      "zh": "帝国参议院",
+      "category": "organisation",
+      "articles": 37,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "League of Reparation",
+      "zh": "赔偿同盟",
+      "category": "faction",
+      "articles": 37,
+      "yearSpread": 2,
+      "firstYear": 3304,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Marlinism",
+      "zh": "马林主义",
+      "category": "jargon",
+      "articles": 37,
+      "yearSpread": 3,
+      "firstYear": 3306,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Internal Security Service",
+      "zh": "帝国内部安全局",
+      "category": "organisation",
+      "articles": 36,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Maelstroms",
+      "zh": "风暴眼",
+      "category": "jargon",
+      "articles": 36,
+      "yearSpread": 3,
+      "firstYear": 3308,
+      "lastYear": 3310,
+      "aliases": [
+        "Maelstrom"
+      ]
+    },
+    {
+      "term": "Edmund Mahon",
+      "zh": "埃德蒙·马洪",
+      "category": "person",
+      "articles": 34,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Rackham Capital Investments",
+      "zh": "拉卡姆资本投资公司",
+      "category": "organisation",
+      "articles": 34,
+      "yearSpread": 6,
+      "firstYear": 3304,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Distant Worlds",
+      "zh": "“遥远世界”远征行动",
+      "category": "organisation",
+      "articles": 33,
+      "yearSpread": 3,
+      "firstYear": 3302,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Zemina Torval",
+      "zh": "泽米娜·托瓦尔",
+      "category": "person",
+      "articles": 33,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Alexandria",
+      "zh": "亚历山大号",
+      "category": "ship",
+      "articles": 32,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Federal Security Service",
+      "zh": "联邦安全局",
+      "category": "organisation",
+      "articles": 31,
+      "yearSpread": 5,
+      "firstYear": 3301,
+      "lastYear": 3306,
+      "aliases": []
+    },
+    {
+      "term": "INRA",
+      "zh": "星际海军预备军（INRA）",
+      "category": "organisation",
+      "articles": 30,
+      "yearSpread": 5,
+      "firstYear": 3302,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Denton Patreus",
+      "zh": "登顿·帕特雷乌斯",
+      "category": "person",
+      "articles": 29,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Taurus Mining Ventures",
+      "zh": "金牛座矿业投资公司（Taurus Mining Ventures）",
+      "category": "organisation",
+      "articles": 29,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Pranav Antal",
+      "zh": "普拉纳夫·安塔尔",
+      "category": "person",
+      "articles": 28,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Universal Cartographics",
+      "zh": "环宇制图",
+      "category": "organisation",
+      "articles": 28,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Federal Congress",
+      "zh": "联邦国会",
+      "category": "organisation",
+      "articles": 27,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Lakon Spaceways",
+      "zh": "莱康航运公司",
+      "category": "organisation",
+      "articles": 26,
+      "yearSpread": 9,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Sol Today",
+      "zh": "太阳系日报",
+      "category": "organisation",
+      "articles": 26,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Bright Sentinel",
+      "zh": "光明哨兵号",
+      "category": "ship",
+      "articles": 25,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Yuri Grom",
+      "zh": "尤里·格罗姆",
+      "category": "person",
+      "articles": 25,
+      "yearSpread": 7,
+      "firstYear": 3302,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Azimuth Biochemicals",
+      "zh": "方位角生化",
+      "category": "organisation",
+      "articles": 24,
+      "yearSpread": 4,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Intelligence",
+      "zh": "帝国情报局",
+      "category": "organisation",
+      "articles": 24,
+      "yearSpread": 5,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Liberal Party",
+      "zh": "自由党",
+      "category": "faction",
+      "articles": 24,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Rewired",
+      "zh": "重联",
+      "category": "organisation",
+      "articles": 24,
+      "yearSpread": 9,
+      "firstYear": 3302,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "The Sovereign",
+      "zh": "君主报",
+      "category": "organisation",
+      "articles": 24,
+      "yearSpread": 5,
+      "firstYear": 3302,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Cerberus Plague",
+      "zh": "刻耳柏洛斯瘟疫",
+      "category": "jargon",
+      "articles": 23,
+      "yearSpread": 3,
+      "firstYear": 3301,
+      "lastYear": 3305,
+      "aliases": []
+    },
+    {
+      "term": "Taranis",
+      "zh": "塔拉尼斯",
+      "category": "jargon",
+      "articles": 23,
+      "yearSpread": 4,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Zachary Hudson",
+      "zh": "扎卡里·哈德森",
+      "category": "person",
+      "articles": 22,
+      "yearSpread": 5,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "fleet carrier",
+      "zh": "航空母舰",
+      "category": "technology",
+      "articles": 21,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "IISS",
+      "zh": "帝国内部安全局（IISS）",
+      "category": "organisation",
+      "articles": 21,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Superpowers",
+      "zh": "国家",
+      "category": "faction",
+      "articles": 21,
+      "yearSpread": 9,
+      "firstYear": 3303,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Federal Accord",
+      "zh": "联邦协定",
+      "category": "other",
+      "articles": 19,
+      "yearSpread": 5,
+      "firstYear": 3306,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "FSS",
+      "zh": "联邦安全局/全光谱扫描（根据上下文而定）",
+      "category": "organisation",
+      "articles": 19,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Order of the Far God",
+      "zh": "远神教团",
+      "category": "faction",
+      "articles": 19,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Red Family",
+      "zh": "红帮",
+      "category": "faction",
+      "articles": 19,
+      "yearSpread": 3,
+      "firstYear": 3304,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Republican Party",
+      "zh": "共和党",
+      "category": "faction",
+      "articles": 19,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Supratech",
+      "zh": "超科技公司",
+      "category": "organisation",
+      "articles": 19,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Interstellar Press",
+      "zh": "星际出版社",
+      "category": "organisation",
+      "articles": 18,
+      "yearSpread": 2,
+      "firstYear": 3301,
+      "lastYear": 3302,
+      "aliases": []
+    },
+    {
+      "term": "Jerome Archer",
+      "zh": "杰罗姆·阿彻",
+      "category": "person",
+      "articles": 18,
+      "yearSpread": 4,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Neo-Marlinist Liberation Army",
+      "zh": "新马林主义解放军（NMLA）",
+      "category": "organisation",
+      "articles": 18,
+      "yearSpread": 4,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Neo-Marlinist Order of Mudhrid",
+      "zh": "穆德里德新马林主义秩序团",
+      "category": "faction",
+      "articles": 18,
+      "yearSpread": 1,
+      "firstYear": 3307,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "The Mars Tribune",
+      "zh": "火星论坛报",
+      "category": "organisation",
+      "articles": 18,
+      "yearSpread": 3,
+      "firstYear": 3301,
+      "lastYear": 3305,
+      "aliases": []
+    },
+    {
+      "term": "Faulcon DeLacy",
+      "zh": "福康•帝莱希公司",
+      "category": "organisation",
+      "articles": 17,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Gutamaya",
+      "zh": "古塔玛亚公司",
+      "category": "organisation",
+      "articles": 17,
+      "yearSpread": 5,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Marlinist Parliament",
+      "zh": "马林主义议会",
+      "category": "organisation",
+      "articles": 17,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Second Thargoid War",
+      "zh": "第二次塔族战争",
+      "category": "other",
+      "articles": 17,
+      "yearSpread": 5,
+      "firstYear": 3308,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "The Witch",
+      "zh": "女巫",
+      "category": "title",
+      "articles": 17,
+      "yearSpread": 5,
+      "firstYear": 3305,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Achilles Corporation",
+      "zh": "阿喀琉斯公司",
+      "category": "organisation",
+      "articles": 16,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Radicoida",
+      "zh": "根形木",
+      "category": "species",
+      "articles": 16,
+      "yearSpread": 2,
+      "firstYear": 3311,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Dedicant",
+      "zh": "奉献者号",
+      "category": "ship",
+      "articles": 15,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Federal Free Press",
+      "zh": "联邦自由报",
+      "category": "organisation",
+      "articles": 15,
+      "yearSpread": 3,
+      "firstYear": 3308,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Thargoid Advocacy Project",
+      "zh": "塔族倡导计划",
+      "category": "organisation",
+      "articles": 15,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "The Empirical",
+      "zh": "经验报",
+      "category": "organisation",
+      "articles": 15,
+      "yearSpread": 3,
+      "firstYear": 3308,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "True Chapters",
+      "zh": "真经会",
+      "category": "faction",
+      "articles": 15,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Alioth Independents",
+      "zh": "阿利奥斯独立派",
+      "category": "faction",
+      "articles": 14,
+      "yearSpread": 6,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Festival of Culture",
+      "zh": "联盟文化节",
+      "category": "organisation",
+      "articles": 14,
+      "yearSpread": 2,
+      "firstYear": 3305,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Distant Worlds II",
+      "zh": "第二次“遥远世界”远征",
+      "category": "organisation",
+      "articles": 14,
+      "yearSpread": 2,
+      "firstYear": 3305,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Guard",
+      "zh": "帝国卫队",
+      "category": "organisation",
+      "articles": 14,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Jupiter Division",
+      "zh": "木星师（Jupiter Division）",
+      "category": "faction",
+      "articles": 14,
+      "yearSpread": 1,
+      "firstYear": 3307,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Project Seraph",
+      "zh": "炽天使计划",
+      "category": "organisation",
+      "articles": 14,
+      "yearSpread": 4,
+      "firstYear": 3308,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "SRV",
+      "zh": "地面侦察车",
+      "category": "technology",
+      "articles": 14,
+      "yearSpread": 3,
+      "firstYear": 3302,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "White House",
+      "zh": "白宫",
+      "category": "organisation",
+      "articles": 14,
+      "yearSpread": 7,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Aegis Core",
+      "zh": "宙斯盾核心",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 2,
+      "firstYear": 3303,
+      "lastYear": 3304,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Interpol",
+      "zh": "联盟刑警",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 5,
+      "firstYear": 3304,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Duval family",
+      "zh": "杜瓦尔家族",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Eagle Eye",
+      "zh": "鹰眼",
+      "category": "technology",
+      "articles": 13,
+      "yearSpread": 3,
+      "firstYear": 3304,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Hesperus",
+      "zh": "赫斯珀洛斯号",
+      "category": "ship",
+      "articles": 13,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "IHO",
+      "zh": "星际卫生组织（IHO）",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Kingfisher",
+      "zh": "翠鸟号",
+      "category": "ship",
+      "articles": 13,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Marlinist Consulate",
+      "zh": "马林主义领事馆",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Neomedical Industries",
+      "zh": "新医疗工业公司",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "powers",
+      "zh": "势力",
+      "category": "jargon",
+      "articles": 13,
+      "yearSpread": 4,
+      "firstYear": 3307,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Zorgon Peterson",
+      "zh": "佐贡·彼得森公司",
+      "category": "organisation",
+      "articles": 13,
+      "yearSpread": 4,
+      "firstYear": 3304,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Marlinism Reformation Party",
+      "zh": "马林主义改革党",
+      "category": "faction",
+      "articles": 12,
+      "yearSpread": 1,
+      "firstYear": 3307,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Ocellus starport",
+      "zh": "奥塞勒斯型星港",
+      "category": "technology",
+      "articles": 12,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Pegasi Sentinel",
+      "zh": "飞马哨兵报",
+      "category": "organisation",
+      "articles": 12,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "ADF",
+      "zh": "联盟防卫军（ADF）",
+      "category": "organisation",
+      "articles": 11,
+      "yearSpread": 8,
+      "firstYear": 3301,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Autonomy",
+      "zh": "自治会",
+      "category": "faction",
+      "articles": 11,
+      "yearSpread": 1,
+      "firstYear": 3305,
+      "lastYear": 3305,
+      "aliases": []
+    },
+    {
+      "term": "Frontline",
+      "zh": "前线解决方案公司",
+      "category": "organisation",
+      "articles": 11,
+      "yearSpread": 4,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Safeguard Interstellar",
+      "zh": "护卫星际",
+      "category": "organisation",
+      "articles": 11,
+      "yearSpread": 5,
+      "firstYear": 3306,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Unchain",
+      "zh": "解锁会",
+      "category": "organisation",
+      "articles": 11,
+      "yearSpread": 2,
+      "firstYear": 3304,
+      "lastYear": 3305,
+      "aliases": []
+    },
+    {
+      "term": "Angeli Imperial",
+      "zh": "安杰利帝国派",
+      "category": "faction",
+      "articles": 10,
+      "yearSpread": 3,
+      "firstYear": 3301,
+      "lastYear": 3304,
+      "aliases": []
+    },
+    {
+      "term": "Federal Attorney’s Office",
+      "zh": "联邦检察署",
+      "category": "organisation",
+      "articles": 10,
+      "yearSpread": 4,
+      "firstYear": 3306,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Federal High Court",
+      "zh": "联邦高等法院",
+      "category": "organisation",
+      "articles": 10,
+      "yearSpread": 2,
+      "firstYear": 3306,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Landgrave",
+      "zh": "领地伯爵（Landgrave）",
+      "category": "title",
+      "articles": 10,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Testament",
+      "zh": "圣约号",
+      "category": "ship",
+      "articles": 10,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Anaconda",
+      "zh": "巨蟒级",
+      "category": "ship",
+      "articles": 9,
+      "yearSpread": 5,
+      "firstYear": 3301,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Corsair",
+      "zh": "海盗船级",
+      "category": "ship",
+      "articles": 9,
+      "yearSpread": 3,
+      "firstYear": 3304,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Lords of Restoration",
+      "zh": "复辟勋爵团",
+      "category": "organisation",
+      "articles": 9,
+      "yearSpread": 1,
+      "firstYear": 3308,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Nakato Kaine",
+      "zh": "纳卡托·凯恩",
+      "category": "person",
+      "articles": 9,
+      "yearSpread": 4,
+      "firstYear": 3307,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Neo-Marlinism",
+      "zh": "新马林主义",
+      "category": "jargon",
+      "articles": 9,
+      "yearSpread": 3,
+      "firstYear": 3306,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Sirius Atmospherics",
+      "zh": "天狼星大气公司",
+      "category": "organisation",
+      "articles": 9,
+      "yearSpread": 3,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Thargoid pulse neutraliser",
+      "zh": "塔族脉冲中和器",
+      "category": "technology",
+      "articles": 9,
+      "yearSpread": 2,
+      "firstYear": 3309,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Chariot of Rhea",
+      "zh": "瑞亚战车号",
+      "category": "ship",
+      "articles": 8,
+      "yearSpread": 1,
+      "firstYear": 3308,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Fire Lotus Coalition",
+      "zh": "火莲联盟",
+      "category": "faction",
+      "articles": 8,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "First Apostle",
+      "zh": "第一使徒",
+      "category": "title",
+      "articles": 8,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Paresa News Network",
+      "zh": "帕雷萨新闻网",
+      "category": "organisation",
+      "articles": 8,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Sidewinder Mk I",
+      "zh": "I 型响尾蛇级",
+      "category": "ship",
+      "articles": 8,
+      "yearSpread": 4,
+      "firstYear": 3301,
+      "lastYear": 3308,
+      "aliases": [
+        "Sidewinder"
+      ]
+    },
+    {
+      "term": "The Tau Ceti Journal",
+      "zh": "鲸鱼座τ",
+      "category": "organisation",
+      "articles": 8,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Vodel",
+      "zh": "沃德尔",
+      "category": "organisation",
+      "articles": 8,
+      "yearSpread": 4,
+      "firstYear": 3305,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Arch-Corsair",
+      "zh": "大海盗",
+      "category": "title",
+      "articles": 7,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Diamondback Explorer",
+      "zh": "菱斑探索者级",
+      "category": "ship",
+      "articles": 7,
+      "yearSpread": 2,
+      "firstYear": 3302,
+      "lastYear": 3305,
+      "aliases": []
+    },
+    {
+      "term": "Exogene Sciences",
+      "zh": "异源科学",
+      "category": "organisation",
+      "articles": 7,
+      "yearSpread": 2,
+      "firstYear": 3311,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Turner Research Group",
+      "zh": "特纳研究集团",
+      "category": "organisation",
+      "articles": 7,
+      "yearSpread": 4,
+      "firstYear": 3303,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Vista Genomics",
+      "zh": "远景基因公司",
+      "category": "organisation",
+      "articles": 7,
+      "yearSpread": 3,
+      "firstYear": 3308,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Dukes of Mikunn",
+      "zh": "米昆公爵团",
+      "category": "faction",
+      "articles": 6,
+      "yearSpread": 2,
+      "firstYear": 3301,
+      "lastYear": 3302,
+      "aliases": []
+    },
+    {
+      "term": "Engineer",
+      "zh": "工程师",
+      "category": "jargon",
+      "articles": 6,
+      "yearSpread": 4,
+      "firstYear": 3303,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Frame Shift Drive",
+      "zh": "空间折叠引擎",
+      "category": "technology",
+      "articles": 6,
+      "yearSpread": 3,
+      "firstYear": 3301,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Frontline Solutions",
+      "zh": "前线解决方案公司",
+      "category": "organisation",
+      "articles": 6,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Operation Tyndareus",
+      "zh": "廷达瑞俄斯行动",
+      "category": "organisation",
+      "articles": 6,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Perdition",
+      "zh": "永罚号（Perdition）",
+      "category": "ship",
+      "articles": 6,
+      "yearSpread": 2,
+      "firstYear": 3307,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Black Flight",
+      "zh": "黑色飞行队",
+      "category": "organisation",
+      "articles": 5,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Distant Worlds 3",
+      "zh": "第三次“遥远世界”远征",
+      "category": "organisation",
+      "articles": 5,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Esuseku Caviar",
+      "zh": "埃苏塞库鱼子酱",
+      "category": "technology",
+      "articles": 5,
+      "yearSpread": 2,
+      "firstYear": 3304,
+      "lastYear": 3306,
+      "aliases": []
+    },
+    {
+      "term": "Supercruise",
+      "zh": "超巡",
+      "category": "technology",
+      "articles": 5,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Expeditionary Pact",
+      "zh": "联盟远征协定",
+      "category": "organisation",
+      "articles": 4,
+      "yearSpread": 3,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Citizens’ Chronicle",
+      "zh": "公民纪事报",
+      "category": "organisation",
+      "articles": 4,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Deep Space Surveys",
+      "zh": "深空勘测局",
+      "category": "organisation",
+      "articles": 4,
+      "yearSpread": 2,
+      "firstYear": 3305,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "outpost",
+      "zh": "前哨站",
+      "category": "jargon",
+      "articles": 4,
+      "yearSpread": 2,
+      "firstYear": 3302,
+      "lastYear": 3306,
+      "aliases": []
+    },
+    {
+      "term": "Praetorian Guard",
+      "zh": "禁卫军",
+      "category": "organisation",
+      "articles": 4,
+      "yearSpread": 3,
+      "firstYear": 3306,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Supercruise Overcharge",
+      "zh": "超巡加速（SCO）",
+      "category": "technology",
+      "articles": 4,
+      "yearSpread": 1,
+      "firstYear": 3310,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Type-8 Transporter",
+      "zh": "8 式运输舰",
+      "category": "ship",
+      "articles": 4,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Type-8"
+      ]
+    },
+    {
+      "term": "Anaconda Mk II",
+      "zh": "II 型巨蟒级",
+      "category": "ship",
+      "articles": 3,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Caspian Explorer",
+      "zh": "里海探索者级",
+      "category": "ship",
+      "articles": 3,
+      "yearSpread": 2,
+      "firstYear": 3311,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "hyperspace",
+      "zh": "超空间",
+      "category": "technology",
+      "articles": 3,
+      "yearSpread": 3,
+      "firstYear": 3304,
+      "lastYear": 3307,
+      "aliases": []
+    },
+    {
+      "term": "Indra",
+      "zh": "因陀罗",
+      "category": "jargon",
+      "articles": 3,
+      "yearSpread": 2,
+      "firstYear": 3303,
+      "lastYear": 3308,
+      "aliases": []
+    },
+    {
+      "term": "Kestrel Mk II",
+      "zh": "II 型游隼级",
+      "category": "ship",
+      "articles": 3,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": [
+        "Kestrel"
+      ]
+    },
+    {
+      "term": "Live Hecate Sea Worms",
+      "zh": "活体赫卡忒海虫",
+      "category": "technology",
+      "articles": 3,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Lynx Highliner",
+      "zh": "猞猁级高级客轮",
+      "category": "ship",
+      "articles": 3,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": [
+        "Lynx"
+      ]
+    },
+    {
+      "term": "megaship",
+      "zh": "巨舰",
+      "category": "jargon",
+      "articles": 3,
+      "yearSpread": 3,
+      "firstYear": 3307,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Python Mk II",
+      "zh": "II 型蟒蛇级",
+      "category": "ship",
+      "articles": 3,
+      "yearSpread": 1,
+      "firstYear": 3310,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Radicoida unica",
+      "zh": "独特根形木",
+      "category": "species",
+      "articles": 3,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Rhino",
+      "zh": "犀牛型",
+      "category": "technology",
+      "articles": 3,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Type-11 Prospector",
+      "zh": "11 式探矿舰",
+      "category": "ship",
+      "articles": 3,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Type-11"
+      ]
+    },
+    {
+      "term": "Witch Head Enclave",
+      "zh": "女巫头飞地",
+      "category": "faction",
+      "articles": 3,
+      "yearSpread": 2,
+      "firstYear": 3306,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Colonisation contacts",
+      "zh": "殖民中介",
+      "category": "organisation",
+      "articles": 2,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Dodec",
+      "zh": "十二面体空间站",
+      "category": "technology",
+      "articles": 2,
+      "yearSpread": 2,
+      "firstYear": 3311,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "DSS",
+      "zh": "深空勘测局（DSS）",
+      "category": "organisation",
+      "articles": 2,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Federal Navy Engineering Corps",
+      "zh": "联邦海军工程兵团",
+      "category": "organisation",
+      "articles": 2,
+      "yearSpread": 1,
+      "firstYear": 3306,
+      "lastYear": 3306,
+      "aliases": []
+    },
+    {
+      "term": "Human Tech Broker",
+      "zh": "出售人类科技的技术中介",
+      "category": "organisation",
+      "articles": 2,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Cutter",
+      "zh": "帝国切割者级",
+      "category": "ship",
+      "articles": 2,
+      "yearSpread": 2,
+      "firstYear": 3302,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Kessel Run",
+      "zh": "凯塞尔航线",
+      "category": "jargon",
+      "articles": 2,
+      "yearSpread": 2,
+      "firstYear": 3301,
+      "lastYear": 3302,
+      "aliases": []
+    },
+    {
+      "term": "Leigong",
+      "zh": "雷公",
+      "category": "jargon",
+      "articles": 2,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Mandalay",
+      "zh": "曼德勒级",
+      "category": "ship",
+      "articles": 2,
+      "yearSpread": 1,
+      "firstYear": 3310,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Nomad",
+      "zh": "游牧者级",
+      "category": "technology",
+      "articles": 2,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "Oya",
+      "zh": "奥亚",
+      "category": "jargon",
+      "articles": 2,
+      "yearSpread": 1,
+      "firstYear": 3310,
+      "lastYear": 3310,
+      "aliases": []
+    },
+    {
+      "term": "Panther Clipper Mk II",
+      "zh": "II 型黑豹快船",
+      "category": "ship",
+      "articles": 2,
+      "yearSpread": 1,
+      "firstYear": 3311,
+      "lastYear": 3311,
+      "aliases": [
+        "Panther Clipper"
+      ]
+    },
+    {
+      "term": "TAP",
+      "zh": "塔族倡导计划（TAP）",
+      "category": "organisation",
+      "articles": 2,
+      "yearSpread": 2,
+      "firstYear": 3308,
+      "lastYear": 3309,
+      "aliases": []
+    },
+    {
+      "term": "Copperhead",
+      "zh": "铜头蝮级",
+      "category": "ship",
+      "articles": 1,
+      "yearSpread": 1,
+      "firstYear": 3312,
+      "lastYear": 3312,
+      "aliases": []
+    },
+    {
+      "term": "UGT",
+      "zh": "银河通用时间",
+      "category": "jargon",
+      "articles": 1,
+      "yearSpread": 1,
+      "firstYear": 3311,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "XSF",
+      "zh": "异形打击部队（XSF）",
+      "category": "organisation",
+      "articles": 1,
+      "yearSpread": 1,
+      "firstYear": 3311,
+      "lastYear": 3311,
+      "aliases": []
+    },
+    {
+      "term": "Adder",
+      "zh": "极北蝰级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Challenger",
+      "zh": "联盟挑战者级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Chieftain",
+      "zh": "联盟首领级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Alliance Crusader",
+      "zh": "联盟十字军级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Asp Explorer",
+      "zh": "角蝰探索者级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Asp Scout",
+      "zh": "角蝰侦查者级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Beluga Liner",
+      "zh": "白鲸级客轮",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Beluga"
+      ]
+    },
+    {
+      "term": "Cobra Mk III",
+      "zh": "III 型眼镜蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Cobra"
+      ]
+    },
+    {
+      "term": "Cobra Mk IV",
+      "zh": "IV 型眼镜蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Cobra Mk V",
+      "zh": "V 型眼镜蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Diamondback Scout",
+      "zh": "菱斑侦查者级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Dolphin",
+      "zh": "海豚级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Eagle Mk II",
+      "zh": "II 型雄鹰级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Eagle"
+      ]
+    },
+    {
+      "term": "Federal Assault Ship",
+      "zh": "联邦袭击舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Federal Corvette",
+      "zh": "联邦护卫舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Federal Dropship",
+      "zh": "联邦运兵舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Federal Gunship",
+      "zh": "联邦武装舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Fer-de-Lance",
+      "zh": "粗鳞矛头蝮级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Hauler",
+      "zh": "运载者级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Clipper",
+      "zh": "帝国快船",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Courier",
+      "zh": "帝国信使级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Imperial Eagle",
+      "zh": "帝国雄鹰级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Keelback",
+      "zh": "颈槽蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Krait Mk II",
+      "zh": "II 型毒蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Krait"
+      ]
+    },
+    {
+      "term": "Krait Phantom",
+      "zh": "幻影蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Mamba",
+      "zh": "曼巴蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Orca",
+      "zh": "虎鲸级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Python",
+      "zh": "蟒蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Type-10 Defender",
+      "zh": "10 式护卫舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Type-10"
+      ]
+    },
+    {
+      "term": "Type-6 Transporter",
+      "zh": "6 式运输舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Type-6"
+      ]
+    },
+    {
+      "term": "Type-7 Transporter",
+      "zh": "7 式运输舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Type-7"
+      ]
+    },
+    {
+      "term": "Type-9 Heavy",
+      "zh": "9 式重型运输舰",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Type-9"
+      ]
+    },
+    {
+      "term": "Viper Mk III",
+      "zh": "III 型蝰蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": [
+        "Viper"
+      ]
+    },
+    {
+      "term": "Viper Mk IV",
+      "zh": "IV 型蝰蛇级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    },
+    {
+      "term": "Vulture",
+      "zh": "鹫级",
+      "category": "ship",
+      "articles": 0,
+      "yearSpread": 0,
+      "firstYear": 0,
+      "lastYear": 0,
+      "aliases": []
+    }
+  ],
+  "lookup": {
+    "Galactic News": "银河新闻",
+    "Empire": "帝国",
+    "minor factions": "次级势力",
+    "Thargoid": "塔族",
+    "Thargoids": "塔族",
+    "Alliance": "联盟",
+    "Federation": "联邦",
+    "Commander": "指挥官",
+    "Aegis": "宙斯盾",
+    "GalNet": "GalNet",
+    "President": "总统",
+    "Senator": "参议员",
+    "Pilots’ Federation": "飞行员联盟",
+    "Emperor": "皇帝",
+    "Pilots Federation": "飞行员联盟",
+    "Vox Galactica": "银河之声",
+    "GalNet Weekly": "GalNet 周刊",
+    "Princess": "公主",
+    "Commanders": "指挥官",
+    "Pleiades": "昴星团",
+    "vouchers": "赏金券",
+    "Sirius Corporation": "天狼星公司",
+    "Community Goal": "社区目标",
+    "Federal Times": "联邦时报",
+    "credit": "信用点",
+    "Federal Navy": "联邦海军",
+    "Prime Minister": "首相",
+    "Guardian": "守护者",
+    "Guardians": "守护者",
+    "NMLA": "新马林主义解放军（NMLA）",
+    "Sol": "太阳系",
+    "starport": "星港",
+    "Salvation": "救赎者",
+    "Congress": "联邦国会",
+    "Colonia": "科洛尼亚区",
+    "Federal Intelligence Agency": "联邦情报局（FIA）",
+    "Archon": "执政官",
+    "Kumo Crew": "库莫帮",
+    "Far God": "远神教",
+    "Senate": "帝国参议院",
+    "Marlinist": "马林主义",
+    "Marlinists": "马林主义",
+    "Imperial Herald": "帝国先驱报",
+    "Powerplay": "势力博弈",
+    "bounty": "赏金",
+    "Aisling Duval": "艾斯林·杜瓦尔",
+    "Alliance Defence Force": "联盟防卫军",
+    "Archon Delaine": "阿尔康·德莱恩",
+    "Azimuth Biotech": "方位角生物科技",
+    "Assembly": "联盟议会",
+    "Imperial Navy": "帝国海军",
+    "Proteus": "普罗透斯号",
+    "Neo-Marlinist": "新马林主义",
+    "Nova Imperium": "新星帝国",
+    "Starship One": "星舰一号",
+    "Chancellor": "总理",
+    "Core Dynamics": "核心动力",
+    "Li Yong-Rui": "李永瑞",
+    "Marlinist Colonies": "马林主义殖民地",
+    "Alliance Assembly": "联盟议会",
+    "Federal President": "联邦总统",
+    "ACT": "联合反恐部队（ACT）",
+    "Emperor's Dawn": "皇帝黎明",
+    "Simguru": "西姆古鲁",
+    "Titan": "泰坦",
+    "Titans": "泰坦",
+    "FIA": "联邦情报局（FIA）",
+    "Proteus Wave": "普罗透斯波",
+    "Alliance Tribune": "联盟论坛报",
+    "Felicia Winters": "费利西亚·温特斯",
+    "Arissa Lavigny-Duval": "阿里萨·拉维尼-杜瓦尔",
+    "AX": "反异形",
+    "Unknown-Artefact": "未知神器",
+    "Unknown Artefacts": "未知神器",
+    "Council of Admirals": "海军上将委员会",
+    "Galactic Summit": "银河峰会",
+    "Proactive Detection Bureau": "主动侦测局（PDB）",
+    "Thargoid Sensor": "塔族探测器",
+    "Colonia Council": "科洛尼亚议会",
+    "Brewer Corporation": "布鲁尔公司",
+    "Imperial Senate": "帝国参议院",
+    "League of Reparation": "赔偿同盟",
+    "Marlinism": "马林主义",
+    "Imperial Internal Security Service": "帝国内部安全局",
+    "Maelstroms": "风暴眼",
+    "Maelstrom": "风暴眼",
+    "Edmund Mahon": "埃德蒙·马洪",
+    "Rackham Capital Investments": "拉卡姆资本投资公司",
+    "Distant Worlds": "“遥远世界”远征行动",
+    "Zemina Torval": "泽米娜·托瓦尔",
+    "Alexandria": "亚历山大号",
+    "Federal Security Service": "联邦安全局",
+    "INRA": "星际海军预备军（INRA）",
+    "Denton Patreus": "登顿·帕特雷乌斯",
+    "Taurus Mining Ventures": "金牛座矿业投资公司（Taurus Mining Ventures）",
+    "Pranav Antal": "普拉纳夫·安塔尔",
+    "Universal Cartographics": "环宇制图",
+    "Federal Congress": "联邦国会",
+    "Lakon Spaceways": "莱康航运公司",
+    "Sol Today": "太阳系日报",
+    "Bright Sentinel": "光明哨兵号",
+    "Yuri Grom": "尤里·格罗姆",
+    "Azimuth Biochemicals": "方位角生化",
+    "Imperial Intelligence": "帝国情报局",
+    "Liberal Party": "自由党",
+    "Rewired": "重联",
+    "The Sovereign": "君主报",
+    "Cerberus Plague": "刻耳柏洛斯瘟疫",
+    "Taranis": "塔拉尼斯",
+    "Zachary Hudson": "扎卡里·哈德森",
+    "fleet carrier": "航空母舰",
+    "IISS": "帝国内部安全局（IISS）",
+    "Superpowers": "国家",
+    "Federal Accord": "联邦协定",
+    "FSS": "联邦安全局/全光谱扫描（根据上下文而定）",
+    "Order of the Far God": "远神教团",
+    "Red Family": "红帮",
+    "Republican Party": "共和党",
+    "Supratech": "超科技公司",
+    "Interstellar Press": "星际出版社",
+    "Jerome Archer": "杰罗姆·阿彻",
+    "Neo-Marlinist Liberation Army": "新马林主义解放军（NMLA）",
+    "Neo-Marlinist Order of Mudhrid": "穆德里德新马林主义秩序团",
+    "The Mars Tribune": "火星论坛报",
+    "Faulcon DeLacy": "福康•帝莱希公司",
+    "Gutamaya": "古塔玛亚公司",
+    "Marlinist Parliament": "马林主义议会",
+    "Second Thargoid War": "第二次塔族战争",
+    "The Witch": "女巫",
+    "Achilles Corporation": "阿喀琉斯公司",
+    "Radicoida": "根形木",
+    "Dedicant": "奉献者号",
+    "Federal Free Press": "联邦自由报",
+    "Thargoid Advocacy Project": "塔族倡导计划",
+    "The Empirical": "经验报",
+    "True Chapters": "真经会",
+    "Alioth Independents": "阿利奥斯独立派",
+    "Alliance Festival of Culture": "联盟文化节",
+    "Distant Worlds II": "第二次“遥远世界”远征",
+    "Imperial Guard": "帝国卫队",
+    "Jupiter Division": "木星师（Jupiter Division）",
+    "Project Seraph": "炽天使计划",
+    "SRV": "地面侦察车",
+    "White House": "白宫",
+    "Aegis Core": "宙斯盾核心",
+    "Alliance Interpol": "联盟刑警",
+    "Duval family": "杜瓦尔家族",
+    "Eagle Eye": "鹰眼",
+    "Hesperus": "赫斯珀洛斯号",
+    "IHO": "星际卫生组织（IHO）",
+    "Kingfisher": "翠鸟号",
+    "Marlinist Consulate": "马林主义领事馆",
+    "Neomedical Industries": "新医疗工业公司",
+    "powers": "势力",
+    "Zorgon Peterson": "佐贡·彼得森公司",
+    "Marlinism Reformation Party": "马林主义改革党",
+    "Ocellus starport": "奥塞勒斯型星港",
+    "Pegasi Sentinel": "飞马哨兵报",
+    "ADF": "联盟防卫军（ADF）",
+    "Autonomy": "自治会",
+    "Frontline": "前线解决方案公司",
+    "Safeguard Interstellar": "护卫星际",
+    "Unchain": "解锁会",
+    "Angeli Imperial": "安杰利帝国派",
+    "Federal Attorney’s Office": "联邦检察署",
+    "Federal High Court": "联邦高等法院",
+    "Landgrave": "领地伯爵（Landgrave）",
+    "Testament": "圣约号",
+    "Anaconda": "巨蟒级",
+    "Corsair": "海盗船级",
+    "Lords of Restoration": "复辟勋爵团",
+    "Nakato Kaine": "纳卡托·凯恩",
+    "Neo-Marlinism": "新马林主义",
+    "Sirius Atmospherics": "天狼星大气公司",
+    "Thargoid pulse neutraliser": "塔族脉冲中和器",
+    "Chariot of Rhea": "瑞亚战车号",
+    "Fire Lotus Coalition": "火莲联盟",
+    "First Apostle": "第一使徒",
+    "Paresa News Network": "帕雷萨新闻网",
+    "Sidewinder Mk I": "I 型响尾蛇级",
+    "Sidewinder": "I 型响尾蛇级",
+    "The Tau Ceti Journal": "鲸鱼座τ",
+    "Vodel": "沃德尔",
+    "Arch-Corsair": "大海盗",
+    "Diamondback Explorer": "菱斑探索者级",
+    "Exogene Sciences": "异源科学",
+    "Turner Research Group": "特纳研究集团",
+    "Vista Genomics": "远景基因公司",
+    "Dukes of Mikunn": "米昆公爵团",
+    "Engineer": "工程师",
+    "Frame Shift Drive": "空间折叠引擎",
+    "Frontline Solutions": "前线解决方案公司",
+    "Operation Tyndareus": "廷达瑞俄斯行动",
+    "Perdition": "永罚号（Perdition）",
+    "Black Flight": "黑色飞行队",
+    "Distant Worlds 3": "第三次“遥远世界”远征",
+    "Esuseku Caviar": "埃苏塞库鱼子酱",
+    "Supercruise": "超巡",
+    "Alliance Expeditionary Pact": "联盟远征协定",
+    "Citizens’ Chronicle": "公民纪事报",
+    "Deep Space Surveys": "深空勘测局",
+    "outpost": "前哨站",
+    "Praetorian Guard": "禁卫军",
+    "Supercruise Overcharge": "超巡加速（SCO）",
+    "Type-8 Transporter": "8 式运输舰",
+    "Type-8": "8 式运输舰",
+    "Anaconda Mk II": "II 型巨蟒级",
+    "Caspian Explorer": "里海探索者级",
+    "hyperspace": "超空间",
+    "Indra": "因陀罗",
+    "Kestrel Mk II": "II 型游隼级",
+    "Kestrel": "II 型游隼级",
+    "Live Hecate Sea Worms": "活体赫卡忒海虫",
+    "Lynx Highliner": "猞猁级高级客轮",
+    "Lynx": "猞猁级高级客轮",
+    "megaship": "巨舰",
+    "Python Mk II": "II 型蟒蛇级",
+    "Radicoida unica": "独特根形木",
+    "Rhino": "犀牛型",
+    "Type-11 Prospector": "11 式探矿舰",
+    "Type-11": "11 式探矿舰",
+    "Witch Head Enclave": "女巫头飞地",
+    "Colonisation contacts": "殖民中介",
+    "Dodec": "十二面体空间站",
+    "DSS": "深空勘测局（DSS）",
+    "Federal Navy Engineering Corps": "联邦海军工程兵团",
+    "Human Tech Broker": "出售人类科技的技术中介",
+    "Imperial Cutter": "帝国切割者级",
+    "Kessel Run": "凯塞尔航线",
+    "Leigong": "雷公",
+    "Mandalay": "曼德勒级",
+    "Nomad": "游牧者级",
+    "Oya": "奥亚",
+    "Panther Clipper Mk II": "II 型黑豹快船",
+    "Panther Clipper": "II 型黑豹快船",
+    "TAP": "塔族倡导计划（TAP）",
+    "Copperhead": "铜头蝮级",
+    "UGT": "银河通用时间",
+    "XSF": "异形打击部队（XSF）",
+    "Adder": "极北蝰级",
+    "Alliance Challenger": "联盟挑战者级",
+    "Alliance Chieftain": "联盟首领级",
+    "Alliance Crusader": "联盟十字军级",
+    "Asp Explorer": "角蝰探索者级",
+    "Asp Scout": "角蝰侦查者级",
+    "Beluga Liner": "白鲸级客轮",
+    "Beluga": "白鲸级客轮",
+    "Cobra Mk III": "III 型眼镜蛇级",
+    "Cobra": "III 型眼镜蛇级",
+    "Cobra Mk IV": "IV 型眼镜蛇级",
+    "Cobra Mk V": "V 型眼镜蛇级",
+    "Diamondback Scout": "菱斑侦查者级",
+    "Dolphin": "海豚级",
+    "Eagle Mk II": "II 型雄鹰级",
+    "Eagle": "II 型雄鹰级",
+    "Federal Assault Ship": "联邦袭击舰",
+    "Federal Corvette": "联邦护卫舰",
+    "Federal Dropship": "联邦运兵舰",
+    "Federal Gunship": "联邦武装舰",
+    "Fer-de-Lance": "粗鳞矛头蝮级",
+    "Hauler": "运载者级",
+    "Imperial Clipper": "帝国快船",
+    "Imperial Courier": "帝国信使级",
+    "Imperial Eagle": "帝国雄鹰级",
+    "Keelback": "颈槽蛇级",
+    "Krait Mk II": "II 型毒蛇级",
+    "Krait": "II 型毒蛇级",
+    "Krait Phantom": "幻影蛇级",
+    "Mamba": "曼巴蛇级",
+    "Orca": "虎鲸级",
+    "Python": "蟒蛇级",
+    "Type-10 Defender": "10 式护卫舰",
+    "Type-10": "10 式护卫舰",
+    "Type-6 Transporter": "6 式运输舰",
+    "Type-6": "6 式运输舰",
+    "Type-7 Transporter": "7 式运输舰",
+    "Type-7": "7 式运输舰",
+    "Type-9 Heavy": "9 式重型运输舰",
+    "Type-9": "9 式重型运输舰",
+    "Viper Mk III": "III 型蝰蛇级",
+    "Viper": "III 型蝰蛇级",
+    "Viper Mk IV": "IV 型蝰蛇级",
+    "Vulture": "鹫级"
+  },
+  "rejected_terms": [
+    "AXI",
+    "Accords",
+    "Achilles Aerospace",
+    "Adamastor",
+    "Advanced Multi-cannon",
+    "Aegis Research",
+    "Aganippe Rush",
+    "Allied",
+    "Asp",
+    "Baumann Report",
+    "Blue Hand",
+    "Buckyball Racing Club",
+    "Canonn Interstellar Research Group",
+    "Cemiess Empire Party",
+    "Ceremonial Heike Tea",
+    "Children of Tothos",
+    "Cocijo",
+    "Colonia Bridge",
+    "Dhan Empire League",
+    "Domestic Counter-Terrorism Act",
+    "Duduseklis Empire League",
+    "Duval bloodline",
+    "East India Company",
+    "El Centinela Cadejo",
+    "Eurybia Blue Mafia",
+    "Far God cult",
+    "Federal",
+    "Federal Commerce Authority",
+    "Federal-Imperial",
+    "Fionn Liberals",
+    "First Minister",
+    "First Thargoid War",
+    "GMT",
+    "GalNet Weekly Powers Update",
+    "Gallite",
+    "Golconda",
+    "Guardians of Harmony",
+    "Hudson Contravention",
+    "IAA",
+    "ICE",
+    "Imperial",
+    "Imperial Citizen",
+    "Imperial Family",
+    "Imperial Palace",
+    "Imperial Senator",
+    "Independent Commission for Market Equality",
+    "Interstellar Association for Agriculture",
+    "Jupiter’s Wrath",
+    "Justice Party",
+    "Kamadhenu Medipure",
+    "Kumiho Sky",
+    "Kumo Council",
+    "L.Y.S Corp",
+    "LTT 1935 Confederacy",
+    "Lave Jet Family",
+    "Lucifer Device",
+    "Margrave",
+    "Mastopolos Mining",
+    "Mk II",
+    "Mk II Biological Scanner",
+    "Motrona Experience Jelly",
+    "Oath of Tyndareus",
+    "October Accord",
+    "October Consortium",
+    "Old Worlds Gazette",
+    "Omega Merchant Command",
+    "Omega Mining Operation",
+    "Onion Head",
+    "PDB",
+    "Pact",
+    "Patron's Principles",
+    "Pilots Federation ALERT",
+    "Pilots’ Federation ALERT",
+    "Pleiades Resource Enterprise",
+    "Regulatory State of Ackwada",
+    "Reorte Mining Coalition",
+    "Republic of Achenar",
+    "SRV Rhino",
+    "Sacrosanct",
+    "Shadow President",
+    "Sim-Archive",
+    "Sirius Gov",
+    "Sirius Navy",
+    "Sirius Treaty",
+    "Starport Status Update",
+    "Strategic Defence Pact",
+    "Strength of Purpose",
+    "The Imperial Group under the Patronage of Senator Patreus",
+    "The Palin Institute",
+    "Theta Group",
+    "Tier 3 starport",
+    "Torval Mining Ltd",
+    "Trailblazer",
+    "Trident",
+    "Utopia",
+    "Vandermeer Corporation",
+    "Vice President",
+    "Vitadyne Labs",
+    "Week in Review",
+    "Weekly Conflict Report",
+    "Weekly Expansion Report",
+    "Weekly Health Report",
+    "Weekly Security Report",
+    "Wreaken",
+    "Zende Partners",
+    "ceasefire",
+    "civil unrest",
+    "development level",
+    "economic boom",
+    "economic bust",
+    "elections",
+    "influence",
+    "jump satellites",
+    "lockdown",
+    "military grade fabrics",
+    "non-aggression pact",
+    "outbreak",
+    "performance enhancers",
+    "pilots",
+    "prime consul",
+    "security rating",
+    "standard of living",
+    "starports",
+    "war",
+    "wealth"
+  ],
+  "pending_terms": [
+    {
+      "term": "Alliance of Independent Systems",
+      "suggested_zh": "独立星系联盟"
+    },
+    {
+      "term": "Lave Radio",
+      "suggested_zh": "拉维广播"
+    },
+    {
+      "term": "Nine Martyrs",
+      "suggested_zh": "九烈士事件（Nine Martyrs）"
+    },
+    {
+      "term": "Rockforth Corporation",
+      "suggested_zh": "罗克福斯公司"
+    },
+    {
+      "term": "77th amendment",
+      "suggested_zh": "第七十七修正案"
+    },
+    {
+      "term": "anti-xeno",
+      "suggested_zh": "反异形"
+    },
+    {
+      "term": "Epsilon Fornacis Empire Group",
+      "suggested_zh": "天炉座ε帝国集团（Epsilon Fornacis Empire Group）"
+    },
+    {
+      "term": "Farragut Battle Cruiser",
+      "suggested_zh": "法拉格特级战列巡洋舰"
+    },
+    {
+      "term": "Guardian nanite torpedo",
+      "suggested_zh": "守护者纳米鱼雷"
+    },
+    {
+      "term": "Guardian Nanite Torpedo Pylon",
+      "suggested_zh": "守护者纳米鱼雷挂架"
+    },
+    {
+      "term": "Intergalactic Naval Reserve Arm",
+      "suggested_zh": "星际海军预备军"
+    },
+    {
+      "term": "Lave Radio Network",
+      "suggested_zh": "拉维广播网络"
+    },
+    {
+      "term": "Marlinist Constabulary",
+      "suggested_zh": "马林主义治安队（Marlinist Constabulary）"
+    },
+    {
+      "term": "Pride of Bitterwood",
+      "suggested_zh": "苦木骄傲号（Pride of Bitterwood）"
+    },
+    {
+      "term": "Segnen Exchange",
+      "suggested_zh": "塞格南交易所"
+    },
+    {
+      "term": "Torval-Mastopolos Mining",
+      "suggested_zh": "托瓦尔-马斯托波洛斯矿业公司（Torval-Mastopolos Mining）"
+    },
+    {
+      "term": "Bonespire Publishing",
+      "suggested_zh": "骨峰出版社"
+    },
+    {
+      "term": "Cornelius-Lasky Convention",
+      "suggested_zh": "科尼利厄斯-拉斯基公约（Cornelius-Lasky Convention）"
+    },
+    {
+      "term": "House of Duval",
+      "suggested_zh": "杜瓦尔家族"
+    },
+    {
+      "term": "Imperial auxiliaries",
+      "suggested_zh": "帝国辅助部队（Imperial auxiliaries）"
+    },
+    {
+      "term": "Nemesis Failsafe",
+      "suggested_zh": "复仇女神保险机制"
+    },
+    {
+      "term": "PA912",
+      "suggested_zh": "PA912"
+    },
+    {
+      "term": "Zlota Federal Holdings",
+      "suggested_zh": "兹洛塔联邦控股公司"
+    },
+    {
+      "term": "anti-Guardian field",
+      "suggested_zh": "反守护者场"
+    },
+    {
+      "term": "Farragut-class Battlecruisers",
+      "suggested_zh": "法拉格特级战列巡洋舰"
+    },
+    {
+      "term": "Federal Grand Lottery",
+      "suggested_zh": "联邦大奖彩票"
+    },
+    {
+      "term": "Imperial Science Academy",
+      "suggested_zh": "帝国科学院"
+    },
+    {
+      "term": "Thargoid Sensors",
+      "suggested_zh": "异形传感器"
+    },
+    {
+      "term": "Upaniklis Vision Incorporated",
+      "suggested_zh": "乌帕尼克利斯愿景公司"
+    },
+    {
+      "term": "Yum Kamcabi Purple Life Industry",
+      "suggested_zh": "尤姆坎卡比紫色生命工业"
+    },
+    {
+      "term": "barnacles",
+      "suggested_zh": "藤壶"
+    },
+    {
+      "term": "Close Encounters Corps",
+      "suggested_zh": "近距离接触军团"
+    },
+    {
+      "term": "Colonia Co-operative",
+      "suggested_zh": "科洛尼亚合作社"
+    },
+    {
+      "term": "Darkwater Inc.",
+      "suggested_zh": "黑水公司"
+    },
+    {
+      "term": "Earth Defence Fleet",
+      "suggested_zh": "地球防卫舰队"
+    },
+    {
+      "term": "Omega Mining Corporation",
+      "suggested_zh": "欧米伽矿业公司"
+    },
+    {
+      "term": "Pleiades Concordat",
+      "suggested_zh": "昴宿星团协定组织（Pleiades Concordat）"
+    },
+    {
+      "term": "Probes",
+      "suggested_zh": "探测器"
+    },
+    {
+      "term": "Type-8",
+      "suggested_zh": "8型"
+    },
+    {
+      "term": "Unknown Probe",
+      "suggested_zh": "未知探测器"
+    },
+    {
+      "term": "Atlas Corporation",
+      "suggested_zh": "阿特拉斯公司"
+    },
+    {
+      "term": "Battle for Sol",
+      "suggested_zh": "太阳系之战"
+    },
+    {
+      "term": "Canonn Institute",
+      "suggested_zh": "卡农研究所"
+    },
+    {
+      "term": "Cartoq Purple Major Organisation",
+      "suggested_zh": "卡托克紫色主要组织"
+    },
+    {
+      "term": "Coalition of Othime",
+      "suggested_zh": "奥西姆联盟"
+    },
+    {
+      "term": "Federal Liberal Command",
+      "suggested_zh": "联邦自由军指挥部"
+    },
+    {
+      "term": "Future of Segovan",
+      "suggested_zh": "塞戈万未来党"
+    },
+    {
+      "term": "Glaive",
+      "suggested_zh": "镰刀"
+    },
+    {
+      "term": "Guardian artefacts",
+      "suggested_zh": "守护者遗物"
+    },
+    {
+      "term": "Imperial Court",
+      "suggested_zh": "帝国宫廷"
+    },
+    {
+      "term": "Imperial Mother",
+      "suggested_zh": "帝国太后"
+    },
+    {
+      "term": "Koontz Asylum",
+      "suggested_zh": "库恩茨精神病院"
+    },
+    {
+      "term": "Methanol Monohydrate Crystals",
+      "suggested_zh": "甲醇一水合物晶体"
+    },
+    {
+      "term": "Nemesis protocol",
+      "suggested_zh": "复仇女神协议"
+    },
+    {
+      "term": "Operation Andronicus",
+      "suggested_zh": "安德罗尼库斯行动"
+    },
+    {
+      "term": "Operation Wych Hunt",
+      "suggested_zh": "女巫狩猎行动"
+    },
+    {
+      "term": "Python Mk II",
+      "suggested_zh": "蟒蛇 Mk II"
+    },
+    {
+      "term": "Revolutionary Jotunheim Resistance",
+      "suggested_zh": "约顿海姆革命抵抗组织"
+    },
+    {
+      "term": "Tilbery Construction",
+      "suggested_zh": "蒂尔伯里建筑公司"
+    },
+    {
+      "term": "Titan Drive Component",
+      "suggested_zh": "泰坦驱动组件"
+    },
+    {
+      "term": "Trailblazer Echo",
+      "suggested_zh": "开拓者回声号"
+    },
+    {
+      "term": "Trailblazer fleet",
+      "suggested_zh": "开拓者舰队"
+    },
+    {
+      "term": "United Research Council",
+      "suggested_zh": "联合研究委员会"
+    },
+    {
+      "term": "Affiliated Counter-Terrorism unit",
+      "suggested_zh": "联合反恐部队（Affiliated Counter-Terrorism unit）"
+    },
+    {
+      "term": "Aida",
+      "suggested_zh": "艾达号"
+    },
+    {
+      "term": "Altair Purple Mob",
+      "suggested_zh": "牛郎星紫帮"
+    },
+    {
+      "term": "Autocracy of Jotunheim",
+      "suggested_zh": "约顿海姆独裁政权"
+    },
+    {
+      "term": "Brewer Corp",
+      "suggested_zh": "布鲁尔集团"
+    },
+    {
+      "term": "Caustic Sink Launcher",
+      "suggested_zh": "腐蚀汇发射器"
+    },
+    {
+      "term": "Cutter",
+      "suggested_zh": "切割者"
+    },
+    {
+      "term": "Defence Party of Nespeleve",
+      "suggested_zh": "内斯佩莱夫防务党"
+    },
+    {
+      "term": "Detailed Surface Scanner",
+      "suggested_zh": "详细地表扫描仪"
+    },
+    {
+      "term": "Drake-class Carrier",
+      "suggested_zh": "德拉克级航母（Drake-class Carrier）"
+    },
+    {
+      "term": "Free Marlinist Movement",
+      "suggested_zh": "自由马林主义运动（Free Marlinist Movement）"
+    },
+    {
+      "term": "Glaives",
+      "suggested_zh": "镰刀"
+    },
+    {
+      "term": "Hand in the Head",
+      "suggested_zh": "手中之头"
+    },
+    {
+      "term": "Imperial Cutter",
+      "suggested_zh": "帝国切割者"
+    },
+    {
+      "term": "Joint Security Taskforce",
+      "suggested_zh": "联合安全特遣队"
+    },
+    {
+      "term": "Mandalay",
+      "suggested_zh": "曼陀罗"
+    },
+    {
+      "term": "Meene General Industries",
+      "suggested_zh": "米恩通用工业"
+    },
+    {
+      "term": "nav beacon",
+      "suggested_zh": "导航信标"
+    },
+    {
+      "term": "People's Rakapila Progressive Party",
+      "suggested_zh": "拉卡皮拉人民进步党"
+    },
+    {
+      "term": "Secoya Emperor's Grace",
+      "suggested_zh": "塞科亚皇帝恩典"
+    },
+    {
+      "term": "Seeker Missile Rack",
+      "suggested_zh": "追踪导弹发射架（Seeker Missile Rack）"
+    },
+    {
+      "term": "Sigma Summit",
+      "suggested_zh": "西格玛峰会"
+    },
+    {
+      "term": "Sim Archive",
+      "suggested_zh": "模拟档案库"
+    },
+    {
+      "term": "Thargoid Scout",
+      "suggested_zh": "异形侦察机"
+    },
+    {
+      "term": "Unknown Artefacts and Probes",
+      "suggested_zh": "未知神器与探测器"
+    },
+    {
+      "term": "Yupini Limited",
+      "suggested_zh": "尤皮尼有限公司"
+    },
+    {
+      "term": "Acheron Interface",
+      "suggested_zh": "阿刻戎接口"
+    },
+    {
+      "term": "Allied News Service",
+      "suggested_zh": "联盟新闻社"
+    },
+    {
+      "term": "bounty hunting",
+      "suggested_zh": "赏金狩猎"
+    },
+    {
+      "term": "Citizens Chronicle",
+      "suggested_zh": "公民纪事报"
+    },
+    {
+      "term": "civil war",
+      "suggested_zh": "内战"
+    },
+    {
+      "term": "Congressional Oversight Committee",
+      "suggested_zh": "国会监督委员会"
+    },
+    {
+      "term": "Dervish-Foss Literary Agency",
+      "suggested_zh": "德尔维什-福斯文学经纪公司"
+    },
+    {
+      "term": "Distant Worlds Initiative",
+      "suggested_zh": "遥远世界计划"
+    },
+    {
+      "term": "Drevlyada League",
+      "suggested_zh": "德雷夫利亚达联盟"
+    },
+    {
+      "term": "Elite Racers",
+      "suggested_zh": "精英赛车手协会"
+    },
+    {
+      "term": "famine",
+      "suggested_zh": "饥荒"
+    },
+    {
+      "term": "Federal Republican Party",
+      "suggested_zh": "联邦共和党"
+    },
+    {
+      "term": "Galactic Welfare Trust",
+      "suggested_zh": "银河福利信托基金"
+    },
+    {
+      "term": "Gateway Laboratories",
+      "suggested_zh": "门户实验室"
+    },
+    {
+      "term": "Imperial Fleet Admiral",
+      "suggested_zh": "帝国舰队上将"
+    },
+    {
+      "term": "Imperial justice system",
+      "suggested_zh": "帝国司法体系"
+    },
+    {
+      "term": "Kraken Shield Specialists",
+      "suggested_zh": "海妖护盾专家"
+    },
+    {
+      "term": "Kuiper Mining Inc.",
+      "suggested_zh": "柯伊伯矿业公司"
+    },
+    {
+      "term": "Lady of the Empire",
+      "suggested_zh": "帝国女爵"
+    },
+    {
+      "term": "Namab Purple Brothers",
+      "suggested_zh": "纳马布紫兄弟会"
+    },
+    {
+      "term": "Old World Hustle",
+      "suggested_zh": "旧世界竞速赛"
+    },
+    {
+      "term": "Orulas Blue Hand Gang",
+      "suggested_zh": "奥鲁拉斯蓝手帮"
+    },
+    {
+      "term": "Point Defence",
+      "suggested_zh": "点防御"
+    },
+    {
+      "term": "Prism Hall of Justice",
+      "suggested_zh": "棱镜司法大厅"
+    },
+    {
+      "term": "Rescue Rangers",
+      "suggested_zh": "救援游骑兵"
+    },
+    {
+      "term": "Task Force Athena",
+      "suggested_zh": "雅典娜特遣队"
+    },
+    {
+      "term": "Zlota Executive Council",
+      "suggested_zh": "兹洛塔执行委员会"
+    },
+    {
+      "term": "Keltim Empire League",
+      "suggested_zh": "凯尔廷帝国联盟"
+    },
+    {
+      "term": "Lynx Highliner",
+      "suggested_zh": "猞猁高级客轮"
+    },
+    {
+      "term": "Hogan-class",
+      "suggested_zh": "霍根级"
+    },
+    {
+      "term": "Wreaken Corporation",
+      "suggested_zh": "雷肯集团"
+    },
+    {
+      "term": "Wreaken Mining",
+      "suggested_zh": "雷肯矿业"
+    },
+    {
+      "term": "Zero Squared",
+      "suggested_zh": "零平方"
+    },
+    {
+      "term": "Agronomic Treatment",
+      "suggested_zh": "农艺治疗剂"
+    },
+    {
+      "term": "Beyond Top Secret",
+      "suggested_zh": "绝密之外"
+    },
+    {
+      "term": "Copperhead",
+      "suggested_zh": "铜头蛇"
+    },
+    {
+      "term": "Dodec Station",
+      "suggested_zh": "十二面体空间站"
+    },
+    {
+      "term": "Duval banner",
+      "suggested_zh": "杜瓦尔旗帜"
+    },
+    {
+      "term": "DW3",
+      "suggested_zh": "远征世界三号"
+    },
+    {
+      "term": "Emissions Sink Stabiliser",
+      "suggested_zh": "排放池稳定器"
+    },
+    {
+      "term": "Eternal Vigilance",
+      "suggested_zh": "永恒警戒号"
+    },
+    {
+      "term": "Homeland Scientific Council",
+      "suggested_zh": "homeland 科学委员会"
+    },
+    {
+      "term": "Javelin",
+      "suggested_zh": "标枪"
+    },
+    {
+      "term": "Lance XG",
+      "suggested_zh": "长枪XG"
+    },
+    {
+      "term": "Lave Fortune Organization",
+      "suggested_zh": "拉维财富组织"
+    },
+    {
+      "term": "Manifest Scan Neutraliser",
+      "suggested_zh": "货单扫描中和器"
+    },
+    {
+      "term": "Mining Multi-Limpet Controller",
+      "suggested_zh": "采矿多无人机控制器"
+    },
+    {
+      "term": "Mk II Class Passenger Cabins",
+      "suggested_zh": "Mk II 级客舱"
+    },
+    {
+      "term": "Mk II Plasma Shock Accelerator",
+      "suggested_zh": "Mk II 等离子冲击加速器"
+    },
+    {
+      "term": "Mk II Sensor",
+      "suggested_zh": "Mk II 传感器"
+    },
+    {
+      "term": "On/Off Switch",
+      "suggested_zh": "开关频道"
+    },
+    {
+      "term": "Rescue Megaship",
+      "suggested_zh": "救援巨型飞船"
+    }
+  ]
+}
